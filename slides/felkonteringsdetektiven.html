@@ -78,9 +78,17 @@ table.finds td.r,table.finds th.r{text-align:right;white-space:nowrap}
 .pts li{font-size:25px;line-height:1.35;color:var(--dark)}
 .pts b{font-weight:600}
 .amber .linkrow{margin-top:auto}
+.years{border-collapse:collapse;margin-top:40px;width:1664px}
+.years th,.years td{font-size:24px;padding:8px 16px;text-align:left;color:var(--softd);border-bottom:1px solid #2E4062}
+.years th{color:var(--accd);font-weight:600}
+.years td:first-child{color:var(--light)}
+.years .r{text-align:right}
+.years tr:last-child td{border-bottom:none}
+#cover h1{font-size:104px}
+#cover .lead{margin-top:24px}
 
 html,body{margin:0;background:#2a2f38}
-section{width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;position:relative;margin:0 auto 24px;transform-origin:top left}
+section{width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;position:relative;margin:0 auto 24px}
 section *{box-sizing:border-box}
 ul{list-style:disc}
 @media print{@page{size:1920px 1080px;margin:0} body{background:none} section{margin:0;page-break-after:always;break-after:page} *{animation:none!important}}
@@ -88,16 +96,22 @@ ul{list-style:disc}
 <section id="cover" class="dark">
 <p class="eyebrow">Södertälje kommun · leverantörsfakturor 2023–sep 2026</p>
 <h1>Felkonterings&shy;detektiven</h1>
-<p class="lead">630 000 fakturarader. Ingen hinner granska alla. Jev pekar ut var granskningen gör mest nytta.</p>
+<p class="lead">375 000 fakturor. Ingen hinner granska alla. Jev pekar ut var granskningen gör mest nytta.</p>
+<table class="years">
+<tr><th>Underlaget</th><th class="r">2023</th><th class="r">2024</th><th class="r">2025</th><th class="r">jan–sep 2026</th><th class="r">Totalt</th></tr>
+<tr><td>Fakturor</td><td class="r">101 673</td><td class="r">97 824</td><td class="r">97 962</td><td class="r">77 576</td><td class="r">375 035</td></tr>
+<tr><td>Fakturarader</td><td class="r">153 837</td><td class="r">155 205</td><td class="r">161 852</td><td class="r">125 895</td><td class="r">596 789</td></tr>
+<tr><td>Belopp</td><td class="r">2,4 mdkr</td><td class="r">2,3 mdkr</td><td class="r">2,5 mdkr</td><td class="r">1,9 mdkr</td><td class="r">9,0 mdkr</td></tr>
+</table>
 <div class="stats">
-<div class="stat"><p class="num">630 000</p><p class="lbl">fakturarader i underlaget</p></div>
+<div class="stat"><p class="num">4 034</p><p class="lbl">leverantörer</p></div>
 <div class="stat"><p class="num">24 000</p><p class="lbl">kombinationer av leverantör, konto och förvaltning</p></div>
 <div class="stat"><p class="num">92 %</p><p class="lbl">av beloppet ligger i de 1 000 största</p></div>
 </div>
 
 </section>
 
-<!-- Talarmanus bild 1: Problemet: vi bokför hundratusentals leverantörsfakturor per år, och granskningen bygger i dag på stickprov och erfarenhet. Felkonteringar ger fel uppföljning per konto och förvaltning, och syns ofta först vid bokslut eller revision. Frågan vi ställde: kan AI hjälpa oss att peka ut var vi ska titta först? Underlaget är Södertälje kommuns publicerade leverantörsfakturor från januari 2023 till september 2026. 34 000 exakta dubbletter är borttagna. -->
+<!-- Talarmanus bild 1: Problemet: vi bokför runt 100 000 leverantörsfakturor per år från drygt 4 000 leverantörer, och granskningen bygger i dag på stickprov och erfarenhet. Felkonteringar ger fel uppföljning per konto och förvaltning, och syns ofta först vid bokslut eller revision. Frågan vi ställde: kan AI hjälpa oss att peka ut var vi ska titta först? Underlaget är Södertälje kommuns publicerade leverantörsfakturor från januari 2023 till september 2026: 375 035 fakturor med 596 789 fakturarader och 9,0 miljarder kronor, efter att 34 154 exakta dubbletter tagits bort. En faktura räknas som ett unikt fakturanummer per leverantör, och en leverantör som ett unikt organisationsnummer. -->
 <section id="losning">
 <p class="eyebrow">Lösningen</p>
 <h2>Jev bedömer varje kombination, inte varje faktura</h2>
