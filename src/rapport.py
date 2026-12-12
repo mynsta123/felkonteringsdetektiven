@@ -35,6 +35,7 @@ def main():
     p.add_argument("--indata", default="data/resultat.csv")
     p.add_argument("--fordjupning", default="data/fordjupning.json")
     p.add_argument("--utdata", default="docs/index.html")
+    p.add_argument("--om-datan", dest="om_datan", default="data/om_datan.json")
     p.add_argument("--jamforelse", default="data/jamforelse.csv")
     p.add_argument("--leverantorer", default="data/leverantorer.json")
     a = p.parse_args()
@@ -63,7 +64,8 @@ def main():
     komb = [[int(r.id), r.leverantor, int(r.konto_nr), r.konto_text, r.forvaltning, round(r.totalbelopp),
              int(r.antal_fakturor), round(r.misstanke, 2), round(r.konfidens, 3), bool(not r.orimlig),
              round(r.rimlig_sannolikhet, 3), *efter(r.id)] for r in df.itertuples()]
-    data = {"komb": komb, "fordj": fordj, "lev": lev,
+    om = json.load(open(a.om_datan, encoding="utf-8")) if os.path.exists(a.om_datan) else None
+    data = {"om": om, "komb": komb, "fordj": fordj, "lev": lev,
             "total": float(df.totalbelopp.sum()), "mock": bool((df.get("kalla") == "mock").any()),
             "datum": str(date.today()),
             "granser": [GRANS_FLAGGA, GRANS_SANNOLIK, GRANS_KONFIDENS]}
