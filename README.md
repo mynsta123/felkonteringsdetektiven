@@ -43,7 +43,7 @@ python src/rapport.py                   # -> docs/index.html
 | `src/berika.py` | Hämtar leverantörens verksamhet från hemsidan (LLM med webbsök via OpenRouter), frågar Jev igen och skriver `data/jamforelse.csv` och `data/leverantorer.json` |
 | `src/rapport.py` + `src/rapport_mall.html` | Bygger HTML-rapporten för GitHub Pages (nyckeltal i kronor, diagram, fakturavy, i-knappar) |
 | `DEMO.md` | Manus för demon |
-| `slides/` | Slidedeck för business controllers (PDF och HTML) |
+| `slides/` | Slidedeck för business controllers (PDF och HTML, 7 bilder) |
 
 ## Status
 
