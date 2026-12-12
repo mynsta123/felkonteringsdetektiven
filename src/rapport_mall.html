@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Felkonteringsdetektiven</title>
+<meta name="claude:search" content="Rapport över leverantörsfakturor där AI-modellen Jev bedömer att konteringen kan vara fel. Nyckeltal i kronor, ett punktdiagram över misstanke mot konfidens och listor där varje kombination kan öppnas ner till fakturarader. Liknar en revisionsrapport eller avvikelselista för controllers.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#10131c,#e8ebf5);--mut:light-dark(#5a6072,#9aa1b8);--line:light-dark(#dfe3ee,#262c40);--zone:light-dark(#eef2ff,#141a2e);--cob:#1240e0;--fel:light-dark(#d1281f,#ff6b5e);--granska:light-dark(#c77700,#ffb340);--ok:light-dark(#8a93ab,#5c6580)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Space Grotesk",Inter,sans-serif}
+.strip{background:var(--cob);color:#fff}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.strip .wrap{padding-block:14px;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.strip b{font-family:"Space Grotesk";font-size:18px}.strip span{opacity:.85;font-size:14px}
+h1{font-size:clamp(30px,4.6vw,48px);line-height:1.05;margin:28px 0 8px;max-width:22ch}
+.lead{color:var(--mut);max-width:70ch;margin:0 0 20px}
+h2{font-size:26px;line-height:1.1;margin:40px 0 6px;display:flex;gap:8px;align-items:center}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px;align-items:start}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}}
+.kpis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.kpi{background:var(--zone);padding:14px;border-top:4px solid var(--ok)}
+.kpi.fel{border-color:var(--fel)}.kpi.granska{border-color:var(--granska)}.kpi.tot{border-color:var(--cob)}
+.kpi .big{font-size:clamp(22px,6vw,30px);font-weight:700;line-height:1.1;display:block;font-variant-numeric:tabular-nums}
+.kpi .lbl{display:flex;justify-content:space-between;gap:6px;font-weight:600;font-size:14px}
+.kpi small{color:var(--mut);font-size:13px}
+.chart{background:var(--zone);padding:14px}
+.chart .lbl{display:flex;justify-content:space-between;font-weight:600;font-size:14px}
+svg{display:block;width:100%;height:360px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+details.info{display:inline-block;position:relative;font:400 14px/1.5 Inter,sans-serif}
+details.info summary{list-style:none;cursor:pointer;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--cob);color:var(--cob);font:700 13px/19px Georgia,serif;text-align:center;font-style:italic}
+details.info summary::-webkit-details-marker{display:none}
+details.info summary:focus-visible{outline:2px solid var(--cob);outline-offset:2px}
+details.info[open] summary{background:var(--cob);color:#fff}
+details.info>div{position:absolute;z-index:5;top:28px;left:-8px;width:min(320px,80vw);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--cob);padding:10px 12px;box-shadow:0 6px 24px #0003;font-weight:400;text-align:left}
+th details.info>div,.right>div{left:auto;right:-8px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:13px;color:var(--mut);white-space:nowrap}
+th .h{display:inline-flex;gap:5px;align-items:center}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tbody tr.rad{cursor:pointer}tbody tr.rad:hover{background:var(--zone)}
+tbody tr.rad:focus-visible{outline:2px solid var(--cob)}
+.chip{display:inline-block;padding:1px 8px;font-size:12px;font-weight:600;color:light-dark(#fff,#10131c);white-space:nowrap}
+.chip.fel{background:var(--fel)}.chip.granska{background:var(--granska)}.chip.ok{background:var(--ok)}
+.bar{height:6px;background:var(--line);margin-top:4px}.bar i{display:block;height:6px;background:var(--cob)}
+.mut{color:var(--mut)}
+#panel{position:fixed;inset:0;background:#0007;display:none;z-index:20;padding:20px;overflow:auto}
+#panel.on{display:block}
+#panel .box{background:var(--bg);max-width:900px;margin:0 auto;padding:20px;border-top:6px solid var(--cob)}
+#panel h3{font-size:24px;line-height:1.15;margin:0 0 4px}
+.motiv{background:var(--zone);padding:12px 14px;border-left:4px solid var(--cob);margin:14px 0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0}
+.facts div{border-top:1px solid var(--line);padding-top:6px;font-size:13px;color:var(--mut)}
+.facts b{display:block;color:var(--ink);font-size:18px;font-family:"Space Grotesk"}
+button{font:inherit}
+.stang{float:right;min-height:44px;min-width:44px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.scroll{overflow-x:auto}
+.varning{background:#fff4ce;color:#5a4300;padding:10px 14px}
+footer{margin:48px 0 0;padding:18px 0 30px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+@media(max-width:600px){details.info>div,th details.info>div,.right>div{position:fixed;left:12px;right:12px;top:auto;bottom:12px;width:auto;z-index:30}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style></head><body>
+<div class=strip><div class=wrap><b>Felkonteringsdetektiven</b><span id=sub>Leverantörsfakturor Södertälje kommun 2023-01 – 2026-09, bedömda av Jev (Typesafe AI)</span></div></div>
+<main class=wrap>
+<p id=mock class=varning hidden>Obs: rapporten bygger på låtsassvar (mock), inte riktiga Jev-svar.</p>
+<h1 id=rubrik>Felkonteringsdetektiven</h1>
+<p class=lead id=ingress></p>
+
+<div class=top>
+ <div class=kpis id=kpis></div>
+ <div class=chart>
+  <div class=lbl><span>Misstanke mot konfidens, alla analyserade kombinationer</span>
+   <details class="info right"><summary aria-label="Om diagrammet">i</summary><div>Varje punkt är en kombination av leverantör, konto och förvaltning. Vågrätt: hur misstänkt Jev tycker konteringen är (1 = helt normal, 5 = nästan säkert fel). Lodrätt: hur säker Jev är på sitt svar. Punktens storlek visar beloppet. Uppe till höger finns det som både är misstänkt och säkert bedömt: börja där. Nere till höger är misstänkt men osäkert: där behövs en människa. Klicka på en färgad punkt för att se detaljer.</div></details></div>
+  <svg id=svg role=img aria-label="Punktdiagram över misstanke och konfidens"></svg>
+  <div class=legend><span><i class=dot style="background:var(--fel)"></i>Sannolikt felkonterat</span><span><i class=dot style="background:var(--granska)"></i>Granska manuellt</span><span><i class=dot style="background:var(--ok)"></i>Bedömt rimligt</span></div>
+ </div>
+</div>
+
+<h2>Högst sannolik felkontering <details class=info><summary aria-label="Om listan">i</summary><div>Kombinationer som Jev flaggar, sorterade på prioritet: misstanke gånger konfidens gånger belopp. Det som står överst är alltså stort, misstänkt och tydligt bedömt. Klicka på en rad för Jevs motivering och fakturaraderna bakom.</div></details></h2>
+<p class="mut">Klicka på en rad för att se motivering och fakturarader.</p>
+<div id=t1></div>
+
+<h2>Mest osäkra fall <details class=info><summary aria-label="Om listan">i</summary><div>Här har Jev lägst konfidens, oftast för att leverantören eller kontot är tvetydigt. Låg konfidens betyder inte att något är fel, utan att modellen inte vågar säga. Det är här en controllers kunskap gör mest nytta.</div></details></h2>
+<p class="mut">Sorterat på lägst konfidens, därefter belopp.</p>
+<div id=t2></div>
+
+<footer>
+<p><b>Så här är rapporten gjord.</b> Fakturorna (630 943 rader) rensades från 34 154 exakta dubbletter och summerades per leverantör, konto och förvaltning. De 1 000 största kombinationerna, 92 % av beloppet, skickades till Jev med två frågor: är konteringen rimlig, och hur sannolik är en felkontering på en skala 1–5. För flaggade och osäkra kombinationer ställdes två följdfrågor: vilken typ av fel det troligen är, och vilket av leverantörens konton Jev väljer när den inte ser det nuvarande. Jev skriver ingen fritext. Motiveringarna är meningar som byggts av dessa val och sannolikheter.</p>
+<p id=fot></p>
+</footer>
+</main>
+
+<div id=panel role=dialog aria-modal=true aria-labelledby=ptitel><div class=box id=pbox></div></div>
+
+<script id=data type=application/json>/*DATA*/</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const K=new Map(D.komb.map(k=>[k[0],{id:k[0],lev:k[1],nr:k[2],kt:k[3],forv:k[4],bel:k[5],fakt:k[6],m:k[7],konf:k[8],rimlig:k[9],p:k[10],niva:k[11]}]));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const kr=x=>Math.round(x).toLocaleString('sv-SE')+' kr';
+const mkr=x=>Math.abs(x)>=1e9?(x/1e9).toLocaleString('sv-SE',{maximumFractionDigits:1})+' mdkr':(x/1e6).toLocaleString('sv-SE',{maximumFractionDigits:1})+' Mkr';
+const pct=x=>Math.round(x*100)+' %';
+const NIVA={fel:'Sannolikt fel',granska:'Granska',ok:'Rimligt'};
+const info=(t,r)=>`<details class="info${r?' right':''}"><summary aria-label="Förklaring">i</summary><div>${t}</div></details>`;
+const [GF,GS,GK]=D.granser;
+const S=D.summa;
+
+if(D.mock)document.getElementById('mock').hidden=false;
+document.getElementById('rubrik').textContent=`${mkr(S.fel[1])} ser sannolikt felkonterat ut, ${mkr(S.granska[1])} behöver granskas`;
+document.getElementById('ingress').textContent=`Jev har bedömt de ${D.komb.length.toLocaleString('sv-SE')} största kombinationerna av leverantör, konto och förvaltning, totalt ${mkr(D.total)}. ${S.fel[0]} kombinationer är både misstänkta och tydligt bedömda. ${S.granska[0]} är flaggade men osäkra och behöver en controllers ögon.`;
+document.getElementById('fot').textContent=`Genererad ${D.datum}. Modell typesafe/jev-1.14 via OpenRouter. Data: Södertälje kommuns öppna leverantörsreskontra.`;
+
+const kpi=(cls,lbl,val,sub,t)=>`<div class="kpi ${cls}"><div class=lbl><span>${lbl}</span>${info(t,cls==='granska'||cls==='ok')}</div><span class=big>${val}</span><small>${sub}</small></div>`;
+document.getElementById('kpis').innerHTML=
+ kpi('fel','Sannolikt felkonterat',mkr(S.fel[1]),`${S.fel[0]} kombinationer`,`Kombinationer där Jev säger att konteringen inte är rimlig eller ger misstanke ${GS.toString().replace('.',',')} eller högre, och samtidigt har minst ${pct(GK)} konfidens. Beloppet är summan av alla fakturor i dessa kombinationer, inte ett bekräftat fel.`)+
+ kpi('granska','Att granska manuellt',mkr(S.granska[1]),`${S.granska[0]} kombinationer`,`Kombinationer som Jev flaggar (misstanke ${GF.toString().replace('.',',')} eller högre, eller bedömd som orimlig) men där Jev är osäker. Här behövs en controllers bedömning.`)+
+ kpi('ok','Bedömt rimligt',mkr(S.ok[1]),`${S.ok[0]} kombinationer`,'Kombinationer som Jev inte flaggar. De kan fortfarande innehålla enstaka fel fakturor, eftersom bedömningen görs per kombination och inte per faktura.')+
+ kpi('tot','Analyserat belopp',mkr(D.total),'92 % av allt fakturerat belopp','Summan av de 1 000 största kombinationerna efter att exakta dubbletter tagits bort. Resterande cirka 23 000 små kombinationer står för 8 % av beloppet och är inte analyserade.');
+
+// Tabeller
+const H=[['Leverantör',''],['Konto',''],['Förvaltning',''],['Belopp','Summan av alla fakturor i kombinationen.'],['Misstanke','Jevs bedömning av hur sannolik en felkontering är, 1 = helt normal, 5 = nästan säkert fel. Värdet är ett sannolikhetsviktat medel, därför decimaler.'],['Konfidens','Hur säker Jev är på sina svar, 0–100 %. Den lägsta av konfidensen för de två frågorna används.'],['Bedömning','Sannolikt fel, Granska eller Rimligt, enligt gränserna i nyckeltalen överst.']];
+function tabell(ids,el){
+ const head=H.map(([t,i],j)=>`<th class="${j>=3&&j<=5?'n':''}"><span class=h>${t}${i?info(i,j>=4):''}</span></th>`).join('');
+ const rows=ids.map(id=>{const k=K.get(id);return `<tr class=rad tabindex=0 data-id="${k.id}"><td><b>${esc(k.lev)}</b></td><td>${k.nr} ${esc(k.kt)}</td><td>${esc(k.forv)}</td><td class=n>${kr(k.bel)}</td><td class=n>${k.m.toFixed(1).replace('.',',')}</td><td class=n>${pct(k.konf)}<div class=bar><i style="width:${k.konf*100}%"></i></div></td><td><span class="chip ${k.niva}">${NIVA[k.niva]}</span></td></tr>`}).join('');
+ document.getElementById(el).innerHTML=`<table class=stack><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table>`;
+}
+tabell(D.misstankta,'t1');tabell(D.osakra,'t2');
+
+// Detaljpanel
+const panel=document.getElementById('panel'),pbox=document.getElementById('pbox');
+let tillbaka=null;
+function oppna(id){
+ const k=K.get(+id),f=D.fordj[String(id)];
+ tillbaka=document.activeElement;
+ const rader=f?f.rader.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td class=n>${kr(r[3])}</td></tr>`).join(''):'';
+ pbox.innerHTML=`<button class=stang id=stang aria-label="Stäng">✕</button>
+ <span class="chip ${k.niva}">${NIVA[k.niva]}</span>
+ <h3 id=ptitel>${esc(k.lev)}</h3>
+ <div class=mut>Konto ${k.nr} ${esc(k.kt)} · ${esc(k.forv)}</div>
+ <div class=facts>
+  <div><b>${kr(k.bel)}</b>${k.fakt} fakturor</div>
+  <div><b>${k.m.toFixed(1).replace('.',',')} av 5</b>misstanke</div>
+  <div><b>${pct(k.p)}</b>sannolikhet att konteringen är rimlig</div>
+  <div><b>${pct(k.konf)}</b>konfidens</div>
+ </div>
+ <div class=motiv><b>Jevs motivering</b> ${info('Jev svarar inte med fritext. Meningen är byggd av två följdfrågor: om konteringen är fel, vilken typ av fel som stämmer bäst (med sannolikhet), och vilket av leverantörens vanligaste konton Jev väljer när den inte får se det nuvarande kontot. Andelen visar hur stor del av leverantörens totala belopp som redan ligger på det föreslagna kontot.')}<br>${f?esc(f.motivering):'Ingen fördjupning gjord: kombinationen är varken flaggad eller bland de mest osäkra.'}</div>
+ ${f?`<h3 style="font-size:18px;margin-top:18px">Fakturarader ${info('De enskilda fakturaraderna i kombinationen, största belopp först. Verifikationsnumret är det du söker på i ekonomisystemet. Negativa belopp är krediteringar.')}</h3>
+ <p class=mut>${f.rader.length<f.rader_totalt?`Visar de ${f.rader.length} största av ${f.rader_totalt} rader.`:`${f.rader_totalt} rader.`}</p>
+ <div class=scroll><table class=stack><thead><tr><th>Verifikation</th><th>Fakturanummer</th><th>Datum</th><th class=n>Belopp</th></tr></thead><tbody>${rader}</tbody></table></div>`:''}`;
+ panel.classList.add('on');document.body.style.overflow='hidden';
+ document.getElementById('stang').focus();
+}
+function stang(){panel.classList.remove('on');document.body.style.overflow='';tillbaka?.focus()}
+panel.addEventListener('click',e=>{if(e.target===panel||e.target.id==='stang')stang()});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&panel.classList.contains('on'))stang();
+ const tr=e.target.closest?.('tr.rad');if(tr&&(e.key==='Enter'||e.key===' ')){e.preventDefault();oppna(tr.dataset.id)}
+});
+document.addEventListener('click',e=>{
+ if(e.target.closest('details.info'))return;
+ for(const d of document.querySelectorAll('details.info[open]'))d.open=false;
+ const tr=e.target.closest('tr.rad');if(tr)oppna(tr.dataset.id);
+});
+document.addEventListener('toggle',e=>{if(e.target.matches?.('details.info')&&e.target.open)for(const d of document.querySelectorAll('details.info[open]'))if(d!==e.target)d.open=false},true);
+
+// Diagram
+const svg=document.getElementById('svg');
+const maxBel=Math.max(...D.komb.map(k=>Math.abs(k[5])));
+function rita(){
+ const W=svg.clientWidth||600,Hh=svg.clientHeight||360,ml=44,mr=12,mt=10,mb=34;
+ const x=m=>ml+(m-1)/4*(W-ml-mr),y=c=>mt+(1-c)*(Hh-mt-mb);
+ let s=`<rect x="${x(GF)}" y="${y(1)}" width="${x(5)-x(GF)}" height="${y(GK)-y(1)}" fill="var(--fel)" opacity=".07"/>
+ <rect x="${x(GF)}" y="${y(GK)}" width="${x(5)-x(GF)}" height="${y(0)-y(GK)}" fill="var(--granska)" opacity=".09"/>`;
+ for(let m=1;m<=5;m++)s+=`<line x1="${x(m)}" x2="${x(m)}" y1="${y(0)}" y2="${y(1)}" stroke="var(--line)"/><text x="${x(m)}" y="${Hh-mb+16}" text-anchor=middle font-size=12 fill="var(--mut)">${m}</text>`;
+ for(const c of [0,.25,.5,.75,1])s+=`<line x1="${ml}" x2="${W-mr}" y1="${y(c)}" y2="${y(c)}" stroke="var(--line)"/><text x="${ml-6}" y="${y(c)+4}" text-anchor=end font-size=12 fill="var(--mut)">${c*100} %</text>`;
+ s+=`<text x="${(ml+W-mr)/2}" y="${Hh-2}" text-anchor=middle font-size=12 fill="var(--mut)">Misstanke (1 = normal, 5 = nästan säkert fel)</text>`;
+ s+=`<text transform="translate(11 ${(mt+Hh-mb)/2}) rotate(-90)" text-anchor=middle font-size=12 fill="var(--mut)">Konfidens</text>`;
+ const ord={ok:0,granska:1,fel:2};
+ const pts=[...K.values()].sort((a,b)=>ord[a.niva]-ord[b.niva]||Math.abs(b.bel)-Math.abs(a.bel));
+ for(const k of pts){
+  const r=2.5+Math.sqrt(Math.abs(k.bel)/maxBel)*16;
+  const klick=k.niva!=='ok'?` data-id="${k.id}" style="cursor:pointer"`:'';
+  s+=`<circle cx="${x(k.m).toFixed(1)}" cy="${y(k.konf).toFixed(1)}" r="${r.toFixed(1)}" fill="var(--${k.niva})" fill-opacity="${k.niva==='ok'?.35:.75}" stroke="var(--bg)" stroke-width=.6${klick}><title>${esc(k.lev)} · ${k.nr} ${esc(k.kt)} · ${esc(k.forv)} · ${kr(k.bel)}</title></circle>`;
+ }
+ s+=`<text x="${W-mr-6}" y="${y(1)+16}" text-anchor=end font-size=12 font-weight=600 fill="var(--fel)">Misstänkt och säkert</text><text x="${W-mr-6}" y="${y(0)-8}" text-anchor=end font-size=12 font-weight=600 fill="var(--granska)">Misstänkt men osäkert</text>`;
+ svg.innerHTML=s;
+}
+svg.addEventListener('click',e=>{const c=e.target.closest('circle[data-id]');if(c)oppna(c.dataset.id)});
+const ro=new ResizeObserver(rita);ro.observe(svg);
+}
+</script>
+</body></html>

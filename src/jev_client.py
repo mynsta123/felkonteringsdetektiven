@@ -96,7 +96,13 @@ class JevKlient:
         r = random.Random(frö)
         ut = {}
         for namn, q in fragor.items():
-            if q["type"] == "noul":
+            if q["type"] == "choice":
+                nycklar = list(q["criteria"])
+                vikter = [r.random() for _ in nycklar]
+                p = {k: round(v / sum(vikter), 3) for k, v in zip(nycklar, vikter)}
+                ut[namn] = {"type": "choice", "choice": max(p, key=p.get), "probabilities": p,
+                            "confidence": round(r.uniform(0.3, 0.9), 2)}
+            elif q["type"] == "noul":
                 ut[namn] = {"type": "noul", "noul": round(r.betavariate(5, 1.2), 3)}
             else:
                 n = len(q["criteria"])
