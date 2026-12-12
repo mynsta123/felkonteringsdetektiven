@@ -86,6 +86,13 @@ table.finds td.r,table.finds th.r{text-align:right;white-space:nowrap}
 .years tr:last-child td{border-bottom:none}
 #cover h1{font-size:104px}
 #cover .lead{margin-top:24px}
+section.hook{justify-content:center}
+.hook .hq{font-family:'Space Grotesk',Arial,sans-serif;font-size:72px;line-height:1.15;font-weight:600;color:var(--dark);width:1500px;margin-top:16px}
+.hook .hl{background:var(--accd);padding:0 8px}
+.hook .hask{font-family:'Space Grotesk',Arial,sans-serif;font-size:56px;line-height:1.2;font-weight:700;color:var(--acc);margin-top:48px}
+.hans{margin-top:64px;border-left:6px solid var(--dark);padding-left:28px;display:flex;flex-direction:column;gap:8px;animation:rise .5s ease-out .6s both}
+.hans .hk{font-size:32px;font-weight:600;color:var(--dark)}
+.hans p{font-size:28px}
 
 html,body{margin:0;background:#2a2f38}
 section{width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;position:relative;margin:0 auto 24px}
@@ -93,6 +100,18 @@ section *{box-sizing:border-box}
 ul{list-style:disc}
 @media print{@page{size:1920px 1080px;margin:0} body{background:none} section{margin:0;page-break-after:always;break-after:page} *{animation:none!important}}
 </style></head><body>
+<section id="hook" class="hook">
+<p class="eyebrow">Du är granskande controller. Det är dags för bokslut.</p>
+<p class="hq">Någonstans bland 374 956 fakturor har en <span class="hl">guldsmed</span> fakturerat 0,86 Mkr på <span class="hl">intern representation</span>.</p>
+<p class="hask">Hur hittar du den, innan revisorn gör det?</p>
+<div class="hans">
+<p class="hk">Felkonteringsdetektiven hittade den på 3,5 minuter, för under 30 öre.</p>
+<p>Den säger också hur säker den är, så att du vet vilka fall du ska titta på först.</p>
+</div>
+
+</section>
+
+<!-- Talarmanus bild 1: Öppna med frågan och låt den hänga kvar en stund. Alla controllers känner igen situationen: det finns för många fakturor för att granska alla, och det man hittar hittar man ofta av en slump. Exemplet är på riktigt. Södertälje Guldsmedsaffär har fakturerat kommunstyrelsen 0,86 Mkr på kontot intern representation. Det kan finnas en förklaring, men det är precis den sortens fall man vill se. Poängen med demon är inte att AI ska ersätta granskningen. Poängen är att den pekar ut var din tid gör mest nytta, och är ärlig med hur säker den är. -->
 <section id="cover" class="dark">
 <p class="eyebrow">Södertälje kommun · leverantörsfakturor 2023–sep 2026</p>
 <h1>Felkonterings&shy;detektiven</h1>
@@ -111,7 +130,7 @@ ul{list-style:disc}
 
 </section>
 
-<!-- Talarmanus bild 1: Problemet: vi bokför runt 100 000 leverantörsfakturor per år från drygt 4 000 leverantörer, och granskningen bygger i dag på stickprov och erfarenhet. Felkonteringar ger fel uppföljning per konto och förvaltning, och syns ofta först vid bokslut eller revision. Frågan vi ställde: kan AI hjälpa oss att peka ut var vi ska titta först? Underlaget är Södertälje kommuns publicerade leverantörsfakturor från januari 2023 till september 2026: 374 956 fakturor med 596 789 fakturarader och 9,0 miljarder kronor, efter att 34 154 exakta dubbletter tagits bort. En faktura räknas som ett unikt fakturanummer per leverantör, och en leverantör som ett unikt organisationsnummer. -->
+<!-- Talarmanus bild 2: Problemet: vi bokför runt 100 000 leverantörsfakturor per år från drygt 4 000 leverantörer, och granskningen bygger i dag på stickprov och erfarenhet. Felkonteringar ger fel uppföljning per konto och förvaltning, och syns ofta först vid bokslut eller revision. Frågan vi ställde: kan AI hjälpa oss att peka ut var vi ska titta först? Underlaget är Södertälje kommuns publicerade leverantörsfakturor från januari 2023 till september 2026: 374 956 fakturor med 596 789 fakturarader och 9,0 miljarder kronor, efter att 34 154 exakta dubbletter tagits bort. En faktura räknas som ett unikt fakturanummer per leverantör, och en leverantör som ett unikt organisationsnummer. -->
 <section id="losning">
 <p class="eyebrow">Lösningen</p>
 <h2>Jev bedömer varje kombination, inte varje faktura</h2>
@@ -124,7 +143,7 @@ ul{list-style:disc}
 
 </section>
 
-<!-- Talarmanus bild 2: Jev är byggd för beslut: den ger ett ja eller nej och en skala, och talar om hur säker den är. Vi ställer två frågor i samma anrop för varje kombination. Det handlar inte om att ersätta granskaren, utan om att ge granskaren en prioriterad lista. Kostnaden är försumbar: hela körningen kostade under 30 öre. -->
+<!-- Talarmanus bild 3: Jev är byggd för beslut: den ger ett ja eller nej och en skala, och talar om hur säker den är. Vi ställer två frågor i samma anrop för varje kombination. Det handlar inte om att ersätta granskaren, utan om att ge granskaren en prioriterad lista. Kostnaden är försumbar: hela körningen kostade under 30 öre. -->
 <section id="fynd">
 <p class="eyebrow">Fynden · Jev ser bara leverantörens namn</p>
 <h2>19 kombinationer är sannolikt felkonterade</h2>
@@ -144,7 +163,7 @@ ul{list-style:disc}
 
 </section>
 
-<!-- Talarmanus bild 3: Rapporten delar in fallen i tre nivåer. 19 kombinationer, sammanlagt 65,6 Mkr, är sannolikt felkonterade: hög misstanke och tillräcklig säkerhet. 143 kombinationer, 1,2 miljarder kronor, är flaggade men Jev är osäker, så de går till manuell granskning. Resten bedöms rimliga. Beloppen är det som fakturerats på kombinationerna, inte bekräftade fel. I rapporten finns en motivering per fall och man kan klicka sig ner till fakturaraderna. -->
+<!-- Talarmanus bild 4: Rapporten delar in fallen i tre nivåer. 19 kombinationer, sammanlagt 65,6 Mkr, är sannolikt felkonterade: hög misstanke och tillräcklig säkerhet. 143 kombinationer, 1,2 miljarder kronor, är flaggade men Jev är osäker, så de går till manuell granskning. Resten bedöms rimliga. Beloppen är det som fakturerats på kombinationerna, inte bekräftade fel. I rapporten finns en motivering per fall och man kan klicka sig ner till fakturaraderna. -->
 <section id="verksamhet">
 <p class="eyebrow">När Jev även ser verksamheten</p>
 <h2>Med verksamheten blir Jev säkrare</h2>
@@ -162,7 +181,7 @@ ul{list-style:disc}
 
 </section>
 
-<!-- Talarmanus bild 4: I första körningen ser Jev bara leverantörens namn, kontot och förvaltningen. Då gissar den utifrån namnet, och är därför ofta osäker. I andra körningen gav vi Jev en kort beskrivning av vad leverantören gör, hämtad från hemsidan. Resultatet: konfidensen steg från i snitt 8 till 31 procent för de 176 kombinationer vi berikade. 52 larm försvann, till exempel Humly Edtech, som låter som IT men förmedlar skolvikarier. 9 larm blev skarpare, till exempel OneMed på livsmedel. Listan för manuell granskning halverades, från 143 till 74 kombinationer. Det betyder färre timmar på falsklarm. Kostnaden för beskrivningarna var cirka 2,3 dollar. -->
+<!-- Talarmanus bild 5: I första körningen ser Jev bara leverantörens namn, kontot och förvaltningen. Då gissar den utifrån namnet, och är därför ofta osäker. I andra körningen gav vi Jev en kort beskrivning av vad leverantören gör, hämtad från hemsidan. Resultatet: konfidensen steg från i snitt 8 till 31 procent för de 176 kombinationer vi berikade. 52 larm försvann, till exempel Humly Edtech, som låter som IT men förmedlar skolvikarier. 9 larm blev skarpare, till exempel OneMed på livsmedel. Listan för manuell granskning halverades, från 143 till 74 kombinationer. Det betyder färre timmar på falsklarm. Kostnaden för beskrivningarna var cirka 2,3 dollar. -->
 <section id="arbetssatt">
 <p class="eyebrow">Arbetssättet</p>
 <h2>Konfidensen avgör vad som händer med varje fall</h2>
@@ -174,7 +193,7 @@ ul{list-style:disc}
 
 </section>
 
-<!-- Talarmanus bild 5: Det här är kärnan för oss som controllers. En vanlig regelmotor säger bara ja eller nej. Jev säger också hur säker den är. Två tredjedelar av de 1 000 kombinationerna har en konfidens under 0,5, och 143 flaggade fall är så osäkra att de går till manuell granskning, så verktyget är ärligt med sina begränsningar. Vi använder det för att lägga våra timmar där nyttan är störst: tydliga fall åtgärdas direkt, osäkra fall går till den som kan verksamheten. -->
+<!-- Talarmanus bild 6: Det här är kärnan för oss som controllers. En vanlig regelmotor säger bara ja eller nej. Jev säger också hur säker den är. Två tredjedelar av de 1 000 kombinationerna har en konfidens under 0,5, och 143 flaggade fall är så osäkra att de går till manuell granskning, så verktyget är ärligt med sina begränsningar. Vi använder det för att lägga våra timmar där nyttan är störst: tydliga fall åtgärdas direkt, osäkra fall går till den som kan verksamheten. -->
 <section id="nasta" class="amber">
 <p class="eyebrow">Nästa steg</p>
 <h2>Bättre leverantörsunderlag, sedan pilot</h2>
@@ -204,5 +223,5 @@ ul{list-style:disc}
 
 </section>
 
-<!-- Talarmanus bild 6: Hemsidan räckte för att halvera den manuella listan. Nästa steg är att ge Jev ännu bättre underlag. SNI-koden från SCB ger en officiell bransch. Årsredovisningen beskriver verksamheten med bolagets egna ord. Produktkategorier visar vad som faktiskt säljs. Den historiska kontofördelningen visar hur vi själva brukar bokföra leverantören, så att avvikelser syns. Avtalsfältet kopplar fakturan till det upphandlade avtalsområdet. Artikelraderna på fakturan är den mest exakta källan, men kräver data från e-fakturan. Parallellt föreslår vi att börja litet: en förvaltning, en månad, och mät träffsäkerheten. -->
+<!-- Talarmanus bild 7: Hemsidan räckte för att halvera den manuella listan. Nästa steg är att ge Jev ännu bättre underlag. SNI-koden från SCB ger en officiell bransch. Årsredovisningen beskriver verksamheten med bolagets egna ord. Produktkategorier visar vad som faktiskt säljs. Den historiska kontofördelningen visar hur vi själva brukar bokföra leverantören, så att avvikelser syns. Avtalsfältet kopplar fakturan till det upphandlade avtalsområdet. Artikelraderna på fakturan är den mest exakta källan, men kräver data från e-fakturan. Parallellt föreslår vi att börja litet: en förvaltning, en månad, och mät träffsäkerheten. -->
 </body></html>
