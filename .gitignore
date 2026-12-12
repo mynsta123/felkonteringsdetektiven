@@ -1,0 +1,13 @@
+# Rådata committas inte (publikt repo)
+data/raw/
+*.csv
+!data/kombinationer_top1000.csv
+!data/resultat.csv
+# Hemligheter
+.env
+# Python
+__pycache__/
+.venv/
+
+# Mock-/testresultat
+cache/*.jsonl

@@ -1,0 +1,1001 @@
+id,leverantor,konto_nr,konto_text,forvaltning,totalbelopp,antal_rader,antal_fakturor,forsta_datum,sista_datum,andel_av_leverantor,leverantor_antal_konton
+1,Telge Fastigheter AB,6010,Hyra för verksamhetslokaler med moms,Utbildningsnämnden,1302984423.29,4479,3552,2023-01-20,2026-09-17,0.3594,89
+2,Telge Fastigheter AB,6010,Hyra för verksamhetslokaler med moms,Kultur-Fritidsnämnden,431233416.0,1961,1955,2023-01-24,2026-09-28,0.119,89
+3,Skandikon Administration AB,5732,"Pensionsutbetalningar, avtalspension intjänat tom 1997",Kassaföretaget,431158359.0,46,46,2023-02-08,2026-09-03,0.4727,8
+4,Skandikon Administration AB,5750,"Pensionskostnad avgiftsbestämd del,",Kassaföretaget,299428080.0,41,41,2023-03-02,2026-09-29,0.3283,8
+5,Telge Fastigheter AB,6010,Hyra för verksamhetslokaler med moms,Äldreomsorgsnämnden,299330397.0,1322,1322,2023-01-18,2026-09-16,0.0826,89
+6,Telge Fastigheter AB,6011,Hyra för verksamhetslokaler utan moms,Äldreomsorgsnämnden,255761850.0,549,549,2023-01-18,2026-09-13,0.0706,89
+7,Skanska Sverige AB,6186,Anläggningsentreprenader (Investering),Kassaföretaget,192657244.71,339,109,2023-02-09,2026-10-01,0.7453,3
+8,Telge Fastigheter AB,6010,Hyra för verksamhetslokaler med moms,Kommunstyrelsen,170735777.4,288,284,2023-01-16,2026-09-14,0.0471,89
+9,Telge Fastigheter AB,6010,Hyra för verksamhetslokaler med moms,Järna kommundel,142377568.0,510,483,2023-01-13,2026-09-28,0.0393,89
+10,Telge Fastigheter AB,6010,Hyra för verksamhetslokaler med moms,Socialnämnd SK-IFO,140688290.5,1329,1201,2023-01-17,2026-09-28,0.0388,89
+11,Telge Fastigheter AB,6131,Lokalvård,Utbildningsnämnden,136284956.54,4431,3587,2023-01-20,2026-10-07,0.0376,89
+12,Södertälje Taxi AB,7013,Taxi skolskjutsar,Utbildningsnämnden,109584796.62,987,413,2023-02-17,2026-10-07,0.988,14
+13,Fujitsu Sweden AB,7432,Datadrift,Kommunstyrelsen,103757121.46,976,86,2023-10-05,2026-10-07,0.8154,32
+14,Skandikon Administration AB,5633,Särskild löneskatt på utbetalda pensioner/pensionsavgifter,Kassaföretaget,95932584.7,69,45,2023-02-08,2025-01-13,0.1052,8
+15,Atea Sverige AB,7431,Anskaffning av licenser/applikationer,Kommunstyrelsen,91731730.72,155,81,2023-02-09,2026-08-06,0.7036,31
+16,Järfälla Va- & Byggentreprenad AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,91085275.19,133,133,2024-11-25,2026-09-24,0.9434,6
+17,Telge Fastigheter AB,6010,Hyra för verksamhetslokaler med moms,Omsorgsnämnden,90708698.75,1764,1684,2023-01-16,2026-10-02,0.025,89
+18,Telge  AB (I Södertälje),7453,Konsultarvoden,Kommunstyrelsen,88244776.02,933,102,2023-02-09,2026-09-30,0.5131,38
+19,Martin & Servera Restauranghandel AB,6441,Livsmedel,Utbildningsnämnden,86396103.66,12121,11847,2023-01-17,2026-01-15,0.3839,47
+20,Advania Sverige AB,4021,"Inköp datorer, skrivare, datorutrustning (Investering)",Kommunstyrelsen,73494545.89,346,298,2023-03-01,2026-02-25,0.5659,41
+21,Telge Fastigheter AB,6010,Hyra för verksamhetslokaler med moms,Hölö/Mörkö kommundel,69611119.35,242,178,2023-01-16,2026-09-22,0.0192,89
+22,Telge Fastigheter AB,6011,Hyra för verksamhetslokaler utan moms,Omsorgsnämnden,62271142.0,1114,1114,2023-01-16,2026-10-02,0.0172,89
+23,Södertörns Brandförsvarsförbund,4641,Köp av huvudverksamhet från kommunförbund,Kommunstyrelsen,58209969.0,7,7,2023-01-12,2024-01-03,0.8048,29
+24,Skandikon Administration AB,5633,Särskild löneskatt på avgiftsbestämd ålderspension,Kassaföretaget,51642623.05,36,28,2025-02-12,2026-09-29,0.0566,8
+25,Telge Fastigheter AB,6010,Hyra för verksamhetslokaler med moms,Vårdinge kommundel,51610096.0,211,207,2023-01-16,2026-09-17,0.0142,89
+26,IT Consulting Network Nordic AB,7453,Konsultarvoden,Kommunstyrelsen,48024562.06,519,407,2023-01-23,2026-10-07,0.6484,11
+27,Telge Fastigheter AB,6010,Hyra för verksamhetslokaler med moms,Arbets- och näringslivsnämnden,46769479.17,316,246,2023-12-21,2026-09-20,0.0129,89
+28,Telge Fastigheter AB,6010,Hyra för verksamhetslokaler med moms,Enhörna kommundel,46405132.0,223,207,2023-01-16,2026-09-23,0.0128,89
+29,Martin & Servera Restauranghandel AB,6440,Livsmedel,Utbildningsnämnden,43684650.47,6637,6495,2023-01-13,2024-01-10,0.1941,47
+30,Markum Entreprenad AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,42707316.1,4,4,2026-05-08,2026-09-07,1.0,1
+31,NCC Industry AB,6180,Asfaltbeläggningar (Investering),Tekniska nämnden,42122949.53,83,83,2023-08-29,2026-01-09,0.605,14
+32,Menigo Foodservice AB,6441,Livsmedel,Utbildningsnämnden,40270456.93,10783,10648,2025-11-20,2026-10-08,0.5996,25
+33,Telge Fastigheter AB,6011,Hyra för verksamhetslokaler utan moms,Kultur-Fritidsnämnden,39607627.0,524,522,2023-02-01,2026-09-28,0.0109,89
+34,Nordea Finans Sverige AB,4028,Finansiell leasing fordon 50 % momsavdrag,Tekniska nämnden,39241768.99,7119,7115,2023-01-19,2026-09-26,0.5618,8
+35,KB Luna 8 & 9,6010,Hyra för verksamhetslokaler med moms,Kultur-Fritidsnämnden,38490302.0,247,145,2023-02-01,2026-10-07,0.8774,14
+36,Lestra Entrepenad Sverige AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,37588369.2,99,95,2023-03-02,2026-01-08,0.5131,11
+37,Skanska Sverige AB,7453,Konsultarvoden,Kassaföretaget,36406488.94,68,23,2023-02-09,2024-02-08,0.1408,3
+38,Martin & Servera Restauranghandel AB,6441,Livsmedel,Äldreomsorgsnämnden,34656942.89,4546,3876,2023-01-26,2026-05-04,0.154,47
+39,Tieto Sweden AB,7432,Datadrift,Kommunstyrelsen,34261287.62,220,72,2023-02-09,2024-02-06,0.5038,28
+40,Telge Nät AB,6210,"El, konsumtionsel",Tekniska nämnden,33471384.66,2957,2884,2023-01-13,2026-10-08,0.4117,42
+41,Telge Fastigheter AB,6011,Hyra för verksamhetslokaler utan moms,Socialnämnd SK-IFO,33326384.38,458,436,2023-01-17,2026-09-14,0.0092,89
+42,LäroMedia Bokhandel Örebro AB,6430,Böcker och läroböcker,Utbildningsnämnden,31579781.54,11079,5324,2023-01-12,2026-10-07,0.7597,29
+43,SVEAB Järnväg AB,6186,Anläggningsentreprenader (Investering),Järna kommundel,30705434.0,52,47,2023-02-02,2025-03-27,0.9326,3
+44,Telge  AB (I Södertälje),7510,Administrativa tjänster (bemanningstjänster),Kommunstyrelsen,30651077.0,16,10,2024-04-02,2026-08-24,0.1782,38
+45,Peab Asfalt AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,29990786.96,55,55,2023-02-06,2026-10-02,0.4353,12
+46,Skandikon Administration AB,5634,Särskild löneskatt på utbetalda pensioner,Kassaföretaget,29940557.0,24,12,2025-10-07,2026-09-03,0.0328,8
+47,Nordea Finans Sverige AB,4027,Finansiell leasing fordon fullt momsavdrag,Tekniska nämnden,29733140.35,5045,5037,2023-01-19,2026-09-26,0.4257,8
+48,Peab Asfalt AB,6180,Asfaltbeläggningar (Investering),Tekniska nämnden,29577824.53,56,55,2023-02-06,2026-10-05,0.4293,12
+49,Telge Fastigheter AB,6811,Datakommunikation/Bredband,Kommunstyrelsen,27878679.0,111,109,2023-02-09,2026-09-30,0.0077,89
+50,Telge Fastigheter AB,6010,Hyra för verksamhetslokaler med moms,Tekniska nämnden,27324160.0,391,378,2023-01-13,2026-09-11,0.0075,89
+51,Securitas Sverige AB,7333,Bevakningsronder,Kommunstyrelsen,25577757.11,65,61,2023-01-17,2026-09-28,0.7361,19
+52,Telge Fastigheter AB,6131,Lokalvård,Äldreomsorgsnämnden,25278470.0,1125,1114,2023-01-18,2026-09-13,0.007,89
+53,Telge Inköp AB,7436,Övriga administrativa tjänster,Kommunstyrelsen,24522000.0,6,6,2023-01-25,2026-04-02,0.9839,4
+54,Skolon AB,7431,Anskaffning av licenser/applikationer,Utbildningsnämnden,23897555.82,538,457,2023-01-19,2026-10-07,0.7834,15
+55,OK-Q8 AB,6910,"Drivmedel (bränsle, olja, laddning av elbilar mm)",Tekniska nämnden,22819530.9,73,73,2023-01-19,2026-09-26,0.9978,7
+56,Sodexo AB,6441,Livsmedel,Äldreomsorgsnämnden,22046937.39,675,675,2023-02-10,2026-10-05,0.6379,25
+57,Telge Fastigheter AB,6131,Lokalvård,Kultur-Fritidsnämnden,21891522.2,1898,1887,2023-02-01,2026-10-06,0.006,89
+58,Mälardalens Spår och Anläggning AB,6186,Anläggningsentreprenader (Investering),Kassaföretaget,21747194.52,33,32,2023-03-10,2024-07-21,0.9455,2
+59,Skanska Sverige AB,6175,Byggkonsultationer (Investering),Kassaföretaget,21072578.52,5,3,2023-12-04,2024-01-04,0.0815,3
+60,Fujitsu Sweden AB,7452,Data-/teknikkonsulter,Kommunstyrelsen,20052853.1,799,269,2024-05-08,2026-10-07,0.1576,32
+61,Sweco Sverige AB,7453,Konsultarvoden,Tekniska nämnden,19368729.41,243,239,2023-01-18,2026-09-25,0.7025,11
+62,Kinnarps AB,6414,"Inköp av Möbler, textilier, inredningar m m (förbrukningsinventarier)",Utbildningsnämnden,19339722.22,656,610,2024-01-22,2026-10-07,0.422,24
+63,NCC Industry AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,18872289.95,50,47,2023-09-07,2026-01-09,0.271,14
+64,Svefa AB,7453,Konsultarvoden,Kassaföretaget,18442240.59,999,743,2023-02-09,2026-09-25,0.4523,6
+65,JM Entreprenad AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,18308444.04,5,5,2025-09-03,2026-01-09,0.4961,4
+66,Orca Entreprenad AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Tekniska nämnden,16597832.37,52,51,2024-12-27,2026-09-29,0.7149,20
+67,Söderhamns Entreprenad AB,6174,Elarbeten (Investering),Tekniska nämnden,16465612.27,305,304,2023-01-23,2026-10-05,0.8477,6
+68,Lestra Entrepenad Sverige AB,6180,Asfaltbeläggningar (Investering),Tekniska nämnden,16382612.0,61,61,2024-10-02,2025-10-07,0.2236,11
+69,Tieto Sweden AB,7452,Data-/teknikkonsulter,Kommunstyrelsen,16166975.25,256,255,2023-01-16,2024-01-09,0.2377,28
+70,Menigo Foodservice AB,6441,Livsmedel,Äldreomsorgsnämnden,16089370.96,3890,3448,2025-11-20,2026-10-06,0.2396,25
+71,Martin & Servera Restauranghandel AB,6440,Livsmedel,Äldreomsorgsnämnden,15670284.91,2591,2276,2023-01-13,2024-01-08,0.0696,47
+72,Dipart Entreprenad AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,15510730.65,78,78,2024-05-27,2026-01-08,0.979,2
+73,JM AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,15333689.0,6,6,2026-01-08,2026-04-09,0.9455,3
+74,Stockholmsregionens Försäkring AB,7312,Försäkring (transportmedel),Tekniska nämnden,15016753.28,4,4,2023-02-06,2026-02-06,0.54,13
+75,Telge Fastigheter AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Kultur-Fritidsnämnden,14529775.0,17,5,2024-01-09,2026-01-13,0.004,89
+76,Telge Bostäder AB,6011,Hyra för verksamhetslokaler utan moms,Socialnämnd SK-IFO,14419760.0,2106,2104,2023-01-16,2026-09-28,0.3676,28
+77,Telge Fastigheter AB,4110,Byggnads- och anläggningsmaterial (Investering),Kultur-Fritidsnämnden,14230593.0,6,4,2023-07-10,2025-12-19,0.0039,89
+78,OneMed Sverige AB,6464,"Hygienartiklar (blöjor, toapapper våtservetter odyl)",Äldreomsorgsnämnden,13785873.1,2688,1571,2023-01-19,2026-10-07,0.3649,25
+79,Bygg- & Markplanering i Mariefred AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Tekniska nämnden,13722748.03,101,100,2023-02-06,2025-10-07,0.7172,16
+80,Telge Fastigheter AB,6131,Lokalvård,Socialnämnd SK-IFO,13155035.5,1225,1130,2023-01-17,2026-09-16,0.0036,89
+81,Svefa AB,7453,Konsultarvoden,Stadsbyggnadsnämnden,13061624.32,601,567,2023-02-09,2026-10-07,0.3204,6
+82,Procurator AB,6464,"Hygienartiklar (blöjor, toapapper våtservetter odyl)",Utbildningsnämnden,12511504.88,7468,2689,2023-01-12,2026-10-07,0.206,31
+83,Lekolar AB,6463,Hobby lekmateriel & idrott,Utbildningsnämnden,12500314.91,13905,3787,2023-01-12,2026-10-07,0.3866,31
+84,Tele2 Sverige AB,6812,Telefonitjänster,Kommunstyrelsen,12486949.25,325,262,2023-01-14,2026-09-30,0.6105,22
+85,Anläggningsbolaget Öst AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,12372880.12,16,16,2026-03-31,2026-10-01,1.0,1
+86,Humly Edtech AB,7512,"Förskola, skola, (bemanningstjänster)",Utbildningsnämnden,12159234.96,1944,1628,2023-01-12,2026-10-07,0.9177,11
+87,Telge Fastigheter AB,6131,Lokalvård,Omsorgsnämnden,11332819.4,1541,1538,2023-01-16,2026-10-02,0.0031,89
+88,Telge Fastigheter AB,6191,"Övriga fastighetskostnader tex radonmätning, vattenprovtagning",Kassaföretaget,11042622.0,2,2,2025-01-31,2026-01-23,0.003,89
+89,Telge Nät AB,6182,VA-ledningstjänster (Investering),Tekniska nämnden,10883561.32,4,4,2023-05-29,2024-11-08,0.1339,42
+90,OneMed Sverige AB,6450,"Laboratoriematerial, läkemedel och sjukvårdsartiklar",Äldreomsorgsnämnden,10875411.13,10462,2113,2023-01-12,2026-10-07,0.2879,25
+91,Telge Nät AB,6280,Vatten och avlopp,Tekniska nämnden,10524816.04,621,616,2023-01-19,2026-10-07,0.1295,42
+92,IT Consulting Network Nordic AB,4041,Inköp av immateriella anläggningstillgångar,Kommunstyrelsen,10385211.55,54,54,2023-05-17,2025-09-11,0.1402,11
+93,Transportstyrelsen - Fordonsskatt,6920,Fordonskatt,Tekniska nämnden,10327798.2,3782,3772,2023-01-19,2026-10-07,0.9966,6
+94,Saltex AB,4032,Inköp av byggnader och tekniska anläggningar,Kultur-Fritidsnämnden,10254680.0,9,9,2025-09-03,2025-11-18,0.3489,15
+95,Tom Tits Experiment AB,7656,Övriga kostnader (Utbildning av personal),Utbildningsnämnden,10035644.46,54,53,2023-02-06,2026-10-06,0.5661,15
+96,Telge  AB (I Södertälje),7452,Data-/teknikkonsulter,Kommunstyrelsen,9921870.0,51,17,2023-03-07,2026-09-30,0.0577,38
+97,Vattenresurs Sverige AB,7491,Övriga främmande tjänster,Miljönämnden,9820000.0,5,5,2024-10-01,2025-11-26,0.5008,2
+98,Vattenresurs Sverige AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Miljönämnden,9790005.0,6,6,2023-10-06,2023-11-07,0.4992,2
+99,Swedlock AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Äldreomsorgsnämnden,9735951.0,16,16,2023-12-05,2025-01-08,0.7368,9
+100,Telge Bostäder AB,7491,Övriga främmande tjänster,Tekniska nämnden,9690885.0,20,20,2023-01-23,2026-07-20,0.247,28
+101,Betong och stålteknik i Stockholm AB,6175,Byggkonsultationer (Investering),Tekniska nämnden,9647217.35,423,420,2023-01-23,2026-09-24,0.7722,4
+102,AB Storstockholms Lokaltrafik,7018,"SL-kort, ej anställda och förtroendevalda",Utbildningsnämnden,9508463.93,1254,1172,2023-01-13,2026-10-06,0.8311,18
+103,Telge Fastigheter AB,4114,Övrigt anläggnings och underhållsmaterial (Investering),Kultur-Fritidsnämnden,9502070.0,5,3,2023-09-06,2025-01-07,0.0026,89
+104,Atea Sverige AB,4021,"Inköp datorer, skrivare, datorutrustning (Investering)",Kommunstyrelsen,9477811.43,122,76,2026-03-31,2026-10-07,0.0727,31
+105,Everon Sverige AB,7496,Trygghetslarm,Äldreomsorgsnämnden,9455369.62,370,313,2023-02-03,2025-11-03,0.9299,5
+106,Telge Bostäder AB,6011,Hyra för verksamhetslokaler utan moms,Omsorgsnämnden,9142585.0,1279,1279,2023-01-16,2026-10-02,0.2331,28
+107,Procurator AB,6468,Övrigt förbrukningsmaterial,Utbildningsnämnden,8968382.53,5771,2856,2023-01-12,2026-10-07,0.1476,31
+108,Telge Återvinning AB,7613,"Avgift, behandling omhändertagande av avfall",Tekniska nämnden,8950669.67,514,476,2023-01-13,2026-09-25,0.4246,36
+109,Telge Fastigheter AB,6171,Byggnation (Investering),Kultur-Fritidsnämnden,8838876.0,5,3,2023-11-07,2024-12-30,0.0024,89
+110,Ernst & Young AB,7450,Revisionstjänster,Politisk ledning,8709047.25,30,30,2023-04-06,2026-09-12,0.9118,2
+111,Språkservice Sverige AB,7492,Tolktjänster,Socialnämnd SK-IFO,8701718.35,940,837,2023-01-18,2026-09-23,0.6779,9
+112,Adlibris AB,6430,Böcker och läroböcker,Kultur-Fritidsnämnden,8606862.9,935,915,2023-02-10,2026-10-07,0.7346,11
+113,IT Consulting Network Nordic AB,7452,Data-/teknikkonsulter,Kommunstyrelsen,8576058.86,120,71,2023-04-11,2026-09-30,0.1158,11
+114,Tengbomgruppen AB,7453,Konsultarvoden,Tekniska nämnden,8569864.98,50,50,2025-09-16,2026-10-01,0.8826,2
+115,JM Entreprenad AB,6175,Byggkonsultationer (Investering),Tekniska nämnden,8528879.4,3,3,2025-03-27,2025-06-05,0.2311,4
+116,Telge Energi AB,6210,"El, konsumtionsel",Tekniska nämnden,8438802.19,1092,1056,2023-01-13,2024-12-06,0.7009,11
+117,Skanska Sverige AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,8331754.5,22,11,2025-08-29,2026-09-07,0.0322,3
+118,Svefa AB,7453,Konsultarvoden,Tekniska nämnden,8286245.96,255,236,2023-02-09,2026-09-16,0.2032,6
+119,AU Utbildning AB,7651,Avgifter kurser,Äldreomsorgsnämnden,8148368.54,63,57,2023-01-21,2026-10-06,0.7818,4
+120,OH P20 AB,6010,Hyra för verksamhetslokaler med moms,Kommunstyrelsen,7991581.0,3,3,2023-12-04,2024-12-16,0.982,2
+121,Telge Återvinning AB,6130,"Yttre renhållning inkl sotning, återvinning",Tekniska nämnden,7892811.19,309,307,2023-01-20,2026-10-07,0.3744,36
+122,Telge Fastigheter AB,6131,Lokalvård,Kommunstyrelsen,7876109.0,298,298,2023-01-16,2026-09-14,0.0022,89
+123,Telge  AB (I Södertälje),7010,Frakt och flytt av varor och inventarier,Äldreomsorgsnämnden,7785940.5,118,116,2023-02-10,2026-10-05,0.0453,38
+124,Telge Fastigheter AB,6172,Rivning och sanering,Kassaföretaget,7699786.0,5,5,2025-06-26,2026-06-29,0.0021,89
+125,InfraMind AB,7453,Konsultarvoden,Tekniska nämnden,7678279.0,188,84,2024-07-11,2026-10-07,0.6571,5
+126,WilleCenter i Stockholm AB,4025,Inköp maskiner (Investering),Tekniska nämnden,7550000.0,7,7,2023-10-20,2026-03-30,0.8942,8
+127,Visma PubliTech AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Kommunstyrelsen,7543938.76,49,49,2023-02-01,2025-01-09,0.4445,6
+128,Scania Sverige AB,4024,"Inköp lastbilar, personbilar, bussar, övriga fordon (Investering)",Tekniska nämnden,7428000.0,2,2,2024-07-08,2024-07-08,0.7949,9
+129,Telge  AB (I Södertälje),7430,Support- underhållsavgifter för applikationer - licensavgifter,Kommunstyrelsen,7338640.13,52,36,2025-02-05,2026-08-24,0.0427,38
+130,Martin & Servera Restauranghandel AB,6441,Livsmedel,Järna kommundel,7322765.81,1228,1211,2023-05-03,2025-12-08,0.0325,47
+131,Sodexo AB,6321,Operationell leasing/hyra möbler och inredning,Äldreomsorgsnämnden,7258887.51,1511,695,2023-02-03,2026-10-07,0.21,25
+132,Pulsen Omsorg AB,7431,Anskaffning av licenser/applikationer,Omsorgsnämnden,7236032.06,51,50,2023-02-07,2026-04-10,0.3015,11
+133,Arla Foods AB,6441,Livsmedel,Utbildningsnämnden,7198323.23,2512,2512,2023-12-22,2026-10-07,0.5448,3
+134,Pulsen Omsorg AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Omsorgsnämnden,7132988.34,105,90,2025-01-20,2026-09-28,0.2972,11
+135,Salinity Trading AB,4110,Byggnads- och anläggningsmaterial (Investering),Tekniska nämnden,7066231.44,126,126,2023-01-18,2026-03-11,0.9868,2
+136,Telge Fastigheter AB,6131,Lokalvård,Hölö/Mörkö kommundel,7026959.77,262,203,2023-01-16,2026-09-29,0.0019,89
+137,DAB Group AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,6974723.0,16,16,2023-09-06,2024-05-27,1.0,1
+138,Södertörns Brandförsvarsförbund,7339,Övrig larm och bevakning,Socialnämnd SK-IFO,6908779.22,111,91,2023-07-14,2026-09-04,0.0955,29
+139,FORIA AB (publ),7491,Övriga främmande tjänster,Tekniska nämnden,6756357.76,118,117,2023-02-16,2025-12-23,0.3199,34
+140,Lektus Sweden AB,7453,Konsultarvoden,Tekniska nämnden,6715178.84,159,157,2023-08-24,2026-10-06,0.5751,6
+141,Lyreco Advantage Sweden AB,6510,Kontorsmaterial,Utbildningsnämnden,6710105.14,13178,3851,2023-01-12,2026-10-07,0.5104,31
+142,Lekolar AB,6414,"Inköp av Möbler, textilier, inredningar m m (förbrukningsinventarier)",Utbildningsnämnden,6701671.26,613,549,2024-01-17,2026-10-07,0.2073,31
+143,Kinnarps AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Utbildningsnämnden,6647476.48,64,61,2023-02-28,2026-09-21,0.145,24
+144,Stockholmsregionens Försäkring AB,7315,Olycksfallsförsäkring,Kommunstyrelsen,6641356.0,4,4,2023-01-18,2026-02-03,0.2388,13
+145,Visma PubliTech AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Kommunstyrelsen,6598115.8,83,83,2025-02-04,2026-09-30,0.3888,6
+146,Telge Fastigheter AB,7453,Konsultarvoden,Kommunstyrelsen,6565656.0,51,51,2023-01-12,2026-01-12,0.0018,89
+147,Telge Fastigheter AB,6191,"Övriga fastighetskostnader tex radonmätning, vattenprovtagning",Kommunstyrelsen,6380569.0,3,3,2024-01-25,2024-01-31,0.0018,89
+148,Nordiqus Pyramiden 20 AB,6010,Hyra för verksamhetslokaler med moms,Arbets- och näringslivsnämnden,6336850.0,7,7,2025-07-30,2026-09-04,0.7331,2
+149,Atea Sverige AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Kommunstyrelsen,6010006.66,44,44,2023-03-07,2025-01-08,0.0461,31
+150,Be My Compensation Management AB,7112,Intern representation,Kommunstyrelsen,5990980.0,5,5,2025-04-21,2026-08-17,1.022,2
+151,Swedol AB,6480,"Arbetskläder, skyddskläder, skyddsmaterial",Utbildningsnämnden,5958799.35,693,676,2023-01-12,2026-10-07,0.3211,53
+152,Tieto Sweden AB,6320,Operationell leasing/hyra IT-utrustning,Kommunstyrelsen,5855261.76,26,26,2023-01-20,2024-01-09,0.0861,28
+153,Saltex AB,6186,Anläggningsentreprenader (Investering),Kultur-Fritidsnämnden,5819000.0,3,3,2026-08-10,2026-08-10,0.198,15
+154,Sveriges Kommuner och Regioner,7612,"Avgifter,  tillsynsavgifter, betalning grundad på taxa o dyl",Politisk ledning,5806500.0,8,4,2023-07-06,2025-01-13,0.4729,15
+155,G:ssons El AB,6174,Elarbeten (Investering),Tekniska nämnden,5793971.36,120,120,2023-02-22,2026-10-08,0.2831,41
+156,Procurator AB,6468,Övrigt förbrukningsmaterial,Äldreomsorgsnämnden,5680382.72,5482,2010,2023-01-12,2026-10-07,0.0935,31
+157,Telge Fastigheter AB,7491,Övriga främmande tjänster,Tekniska nämnden,5679469.0,32,32,2023-01-13,2026-04-30,0.0016,89
+158,Atea Sverige AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Kommunstyrelsen,5652106.62,52,42,2025-02-06,2026-09-30,0.0434,31
+159,Telge  AB (I Södertälje),7010,Frakt och flytt av varor och inventarier,Utbildningsnämnden,5596389.99,358,358,2023-01-17,2026-10-01,0.0325,38
+160,Waade Consulting AB,7453,Konsultarvoden,Tekniska nämnden,5592915.0,96,96,2023-04-12,2026-04-08,0.4069,3
+161,Careium Sweden AB,7496,Trygghetslarm,Äldreomsorgsnämnden,5555664.0,35,35,2024-10-22,2026-09-11,0.9996,2
+162,Fortum Markets AB,6210,"El, konsumtionsel",Tekniska nämnden,5528363.41,734,713,2024-11-21,2026-10-07,0.7157,9
+163,"Bonus Copyright Access, ek. för.",6430,Böcker och läroböcker,Utbildningsnämnden,5460847.63,25,5,2023-01-19,2026-01-25,0.8333,3
+164,Telge Nät AB,6230,Värme & kyla,Tekniska nämnden,5446910.8,349,349,2023-01-13,2026-09-16,0.067,42
+165,Rejlers Sverige AB,7453,Konsultarvoden,Stadsbyggnadsnämnden,5439084.45,78,78,2023-01-18,2026-09-17,0.8402,9
+166,Swecon Anläggningsmaskiner AB,4025,Inköp maskiner (Investering),Tekniska nämnden,5375600.0,2,2,2026-09-26,2026-10-07,0.8294,5
+167,UNIT4 AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Kommunstyrelsen,5316441.54,74,73,2023-01-20,2025-01-08,0.4076,12
+168,UNIT4 AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Kommunstyrelsen,5309486.2,75,75,2025-02-01,2026-08-18,0.4071,12
+169,Securitas Sverige AB,7339,Övrig larm och bevakning,Äldreomsorgsnämnden,5269805.92,11,11,2024-04-17,2026-09-17,0.1517,19
+170,Telge Fastigheter AB,6131,Lokalvård,Arbets- och näringslivsnämnden,5259681.04,330,250,2023-12-21,2026-09-20,0.0015,89
+171,Tietoevry AB,7432,Datadrift,Utbildningsnämnden,5235244.55,60,48,2023-07-30,2026-04-02,0.8824,10
+172,Fritzell & Pantzar Arkitektur AB,7453,Konsultarvoden,Kassaföretaget,5211178.02,18,18,2025-08-25,2026-09-07,1.0,1
+173,Storsthlm,7612,"Tillsyns- och medlemsavgifter, inträden m.m.",Politisk ledning,5157386.0,2,2,2025-02-07,2026-02-06,0.351,11
+174,Telge Tillväxt AB,7519,Övriga bemanningstjänster,Tekniska nämnden,5097981.0,73,70,2023-01-18,2026-09-14,0.3022,45
+175,JM Entreprenad AB,7453,Konsultarvoden,Tekniska nämnden,5094535.77,5,5,2025-04-11,2025-12-08,0.138,4
+176,Strengbergs Däck AB,6600,Reparation och underhåll av maskiner och inventarier,Tekniska nämnden,5073477.53,2314,2313,2023-01-27,2026-09-30,0.8049,13
+177,Procurator AB,6464,"Hygienartiklar (blöjor, toapapper våtservetter odyl)",Äldreomsorgsnämnden,5009272.84,4461,1583,2023-01-12,2026-10-07,0.0825,31
+178,JM Entreprenad AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Tekniska nämnden,4972845.4,1,1,2025-08-04,2025-08-04,0.1347,4
+179,Storsthlm,7612,"Avgifter,  tillsynsavgifter, betalning grundad på taxa o dyl",Politisk ledning,4933600.0,2,2,2023-02-27,2024-01-29,0.3358,11
+180,Advania Sverige AB,4025,Inköp maskiner (Investering),Kultur-Fritidsnämnden,4867105.46,4,4,2026-05-08,2026-07-28,0.0375,41
+181,KFS Anläggningskonstruktörer AB,7453,Konsultarvoden,Tekniska nämnden,4858960.5,64,64,2023-02-01,2026-09-21,0.7999,1
+182,Lestra Entrepenad Sverige AB,6186,Anläggningsentreprenader (Investering),Kassaföretaget,4845176.0,6,6,2026-08-06,2026-08-06,0.0661,11
+183,Telge Nät AB,6174,Elarbeten (Investering),Tekniska nämnden,4792752.52,38,38,2023-02-20,2026-10-08,0.059,42
+184,Waade Consulting AB,7453,Konsultarvoden,Kassaföretaget,4670594.0,78,72,2023-03-10,2025-12-09,0.3398,3
+185,Unisport Sverige AB,4114,Övrigt anläggnings och underhållsmaterial (Investering),Kultur-Fritidsnämnden,4653904.97,7,7,2023-03-28,2026-04-10,0.3685,22
+186,Telge Fastigheter AB,6010,Hyra för verksamhetslokaler med moms,Kassaföretaget,4642248.0,45,45,2025-02-14,2026-09-11,0.0013,89
+187,Telge Fastigheter AB,7453,Konsultarvoden,Kassaföretaget,4614286.4,23,19,2025-04-07,2026-10-05,0.0013,89
+188,Advania Sverige AB,6413,"Inköp av Datorer, skrivare och tillbehör - (förbrukningsinventarier)",Utbildningsnämnden,4603199.39,643,590,2024-01-18,2026-09-24,0.0354,41
+189,Tälje Mark AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,4556664.16,33,33,2023-03-02,2026-01-14,0.8392,2
+190,Jacksons Trädvård AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Tekniska nämnden,4545068.5,203,203,2023-03-02,2026-09-01,0.9053,10
+191,Lestra Entrepenad Sverige AB,6180,Asfaltbeläggningar (Investering),Järna kommundel,4544824.0,14,14,2023-10-05,2024-12-16,0.062,11
+192,Volkswagen Service Sverige AB,6600,Reparation och underhåll av maskiner och inventarier,Tekniska nämnden,4536839.05,3497,3497,2023-02-06,2026-10-07,0.9966,5
+193,Volkswagen Group Sverige AB,4024,"Inköp lastbilar, personbilar, bussar, övriga fordon (Investering)",Tekniska nämnden,4530013.6,6,6,2024-10-07,2026-01-08,1.0,2
+194,Nursesnet AB,7511,"Vård och omsorg, (bemanningstjänster)",Äldreomsorgsnämnden,4528577.86,149,73,2023-01-16,2024-05-06,1.0,1
+195,Saltex AB,4114,Övrigt anläggnings och underhållsmaterial (Investering),Järna kommundel,4509420.75,4,4,2025-07-08,2026-08-27,0.1534,15
+196,Heidelberg Materials Ballast Sverige AB,4110,Byggnads- och anläggningsmaterial (Investering),Tekniska nämnden,4495015.33,369,350,2023-02-06,2026-08-24,0.918,6
+197,Stratsys AB,7453,Konsultarvoden,Kommunstyrelsen,4494566.0,19,19,2025-01-02,2026-05-06,0.6186,4
+198,Telge  AB (I Södertälje),7432,Datadrift,Kommunstyrelsen,4490951.47,120,18,2023-03-31,2026-08-13,0.0261,38
+199,Sveriges Kommuner och Regioner,7612,"Tillsyns- och medlemsavgifter, inträden m.m.",Politisk ledning,4437000.0,6,3,2025-07-14,2026-07-09,0.3614,15
+200,Pulsen Omsorg AB,7431,Anskaffning av licenser/applikationer,Socialnämnd SK-IFO,4420656.0,26,26,2023-02-18,2025-01-08,0.1842,11
+201,Kinnarps AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Socialnämnd SK-IFO,4404360.22,34,32,2023-02-01,2026-09-15,0.0961,24
+202,MarkförvaltningsABet Tornstaden,6021,"Markhyror, arrenden",Tekniska nämnden,4396944.0,5,4,2023-01-20,2026-01-14,1.0,1
+203,Byggteknik i Tumba Produktion AB,7362,Viten,Tekniska nämnden,4339772.0,1,1,2024-01-25,2024-01-25,0.6818,3
+204,Skolon AB,7432,Datadrift,Utbildningsnämnden,4333460.96,20,17,2023-05-22,2026-07-02,0.1421,15
+205,Din Bil Sverige AB,6600,Reparation och underhåll av maskiner och inventarier,Tekniska nämnden,4308848.81,838,838,2023-01-19,2026-09-01,0.5503,9
+206,Tom Tits Experiment AB,7497,"Studiebesök, kulturaktiviteter mm",Utbildningsnämnden,4278053.34,59,56,2023-02-06,2026-10-06,0.2413,15
+207,Stockholmsregionens Försäkring AB,7314,Ansvarsförsäkring,Kommunstyrelsen,4267619.0,4,4,2023-02-03,2025-03-03,0.1535,13
+208,Skäggesta Skog & Mark AB,6188,Entreprenadmaskiner (Investering),Miljönämnden,4263651.6,46,46,2023-02-02,2025-09-03,0.892,6
+209,Meetly AB,7652,Konferenser och informationsträffar,Utbildningsnämnden,4246207.31,350,243,2023-10-17,2026-10-07,0.2267,34
+210,Telge Fastigheter AB,6159,Övriga reparationer och underhåll av fastigheter,Utbildningsnämnden,4232147.0,325,317,2023-01-12,2026-10-06,0.0012,89
+211,Bygg & Miljö Stockholm AB,6186,Anläggningsentreprenader (Investering),Järna kommundel,4146366.87,22,22,2025-12-02,2026-03-20,0.9345,2
+212,Lektus Sweden AB,6175,Byggkonsultationer (Investering),Tekniska nämnden,4144474.08,80,80,2024-08-12,2026-10-05,0.3549,6
+213,Martin & Servera Restauranghandel AB,6440,Livsmedel,Järna kommundel,4075214.92,585,580,2023-01-16,2023-12-28,0.0181,47
+214,Norconsult AB,7453,Konsultarvoden,Stadsbyggnadsnämnden,3982570.18,187,186,2023-01-18,2026-08-31,0.4744,7
+215,Procurator AB,6480,"Arbetskläder, skyddskläder, skyddsmaterial",Äldreomsorgsnämnden,3969870.33,2479,1291,2023-01-12,2026-10-06,0.0653,31
+216,KPA Pensionsförsäkring AB (publ),5713,Familjeskydd (efterlevandeskydd),Kassaföretaget,3958087.0,2,2,2024-03-21,2025-03-12,0.7275,2
+217,Pulsen Omsorg AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Socialnämnd SK-IFO,3934616.26,45,45,2025-02-21,2026-09-10,0.1639,11
+218,G:ssons El AB,6157,Elarbeten (mindre rep o u-håll fastgh o lokaler),Tekniska nämnden,3930773.64,181,181,2023-03-02,2026-10-07,0.1921,41
+219,Advania Sverige AB,6413,"Datorer, skrivare och tillbehör - (förbrukningsinventarier)",Utbildningsnämnden,3923035.44,417,382,2023-01-16,2024-01-10,0.0302,41
+220,Rekal Svenska AB,6465,Rengöringsmateriel,Utbildningsnämnden,3901099.31,2232,1233,2023-01-17,2026-10-06,0.6591,15
+221,Pontarius AB,7453,Konsultarvoden,Kassaföretaget,3888587.5,142,142,2023-02-09,2026-09-07,0.3068,14
+222,JVAB Infra AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,3874583.0,2,2,2023-02-22,2023-02-22,1.0,1
+223,Trafikverket,6171,Byggnation (Investering),Tekniska nämnden,3858706.5,3,2,2025-02-07,2026-01-12,0.3709,12
+224,ABet Styrhytten,7453,Konsultarvoden,Kassaföretaget,3849333.44,10,10,2025-05-08,2026-04-14,0.4905,9
+225,Sensio Care AB,7496,Trygghetslarm,Äldreomsorgsnämnden,3827476.25,457,282,2024-07-02,2026-09-30,0.8401,9
+226,Softronic AB,7432,Datadrift,Utbildningsnämnden,3811731.42,46,46,2023-01-31,2026-09-14,0.9744,2
+227,Telge Fastigheter AB,6131,Lokalvård,Vårdinge kommundel,3810123.0,230,224,2023-01-16,2026-09-24,0.0011,89
+228,Martin & Servera Restauranghandel AB,6441,Livsmedel,Kommunstyrelsen,3798918.99,261,261,2023-09-27,2025-12-05,0.0169,47
+229,Intersonic AB,4021,"Inköp datorer, skrivare, datorutrustning (Investering)",Kultur-Fritidsnämnden,3702355.5,8,8,2023-03-30,2023-12-22,0.9322,4
+230,Saltex AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Kultur-Fritidsnämnden,3689400.0,2,2,2025-04-17,2025-07-10,0.1255,15
+231,Martin & Servera Restauranghandel AB,6441,Livsmedel,Hölö/Mörkö kommundel,3663703.62,558,549,2024-01-08,2025-12-09,0.0163,47
+232,Flowbird Sverige AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Tekniska nämnden,3658750.42,34,34,2023-01-16,2024-12-19,0.6856,5
+233,Inhouse AB,7510,Administrativa tjänster (bemanningstjänster),Kommunstyrelsen,3649983.7,26,26,2023-02-10,2024-04-09,0.6086,4
+234,Telge Fastigheter AB,6131,Lokalvård,Järna kommundel,3643840.0,526,498,2023-01-13,2026-10-07,0.001,89
+235,Johan´s Entreprenad Sion AB,7491,Övriga främmande tjänster,Tekniska nämnden,3582390.5,9,9,2024-03-27,2024-07-10,0.4144,4
+236,Inredningshuset Södertörn AB /Kinnarps Södertörn AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Utbildningsnämnden,3580214.13,25,25,2023-04-11,2024-01-10,0.2724,14
+237,E-Schakt Entreprenad AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,3569431.0,9,9,2026-08-11,2026-09-28,0.6883,3
+238,Telge Fastigheter AB,6175,Byggkonsultationer (Investering),Kultur-Fritidsnämnden,3543551.0,6,4,2024-05-07,2026-10-06,0.001,89
+239,Mark & Transport i Södertälje AB,7491,Övriga främmande tjänster,Tekniska nämnden,3539527.75,15,15,2024-04-02,2024-07-10,1.0,1
+240,Pontarius AB,7453,Konsultarvoden,Tekniska nämnden,3501111.5,135,132,2023-02-03,2026-10-07,0.2762,14
+241,Telge Fastigheter AB,7453,Konsultarvoden,Kultur-Fritidsnämnden,3478977.0,8,6,2023-10-13,2026-06-04,0.001,89
+242,Optio AB,7453,Konsultarvoden,Överförmyndarnämnd-kansli,3448601.26,70,70,2023-02-03,2026-10-05,1.0,1
+243,Telge Bostäder AB,6159,Övriga reparationer och underhåll av fastigheter,Socialnämnd SK-IFO,3436305.0,139,139,2023-05-08,2026-08-28,0.0876,28
+244,Telge Nät AB,6210,"El, konsumtionsel",Kultur-Fritidsnämnden,3395337.66,822,822,2023-01-31,2026-10-06,0.0418,42
+245,Psykologpartners W & W AB,7654,"Föreläsare, personalutbildning",Kommunstyrelsen,3358500.0,26,26,2023-03-28,2026-05-13,0.3798,14
+246,Lekolar AB,6414,"Möbler, textilier, inredningar m m (förbrukningsinventarier)",Utbildningsnämnden,3350051.55,257,212,2023-01-18,2024-01-08,0.1036,31
+247,Almedahls Alingsås AB,6480,"Arbetskläder, skyddskläder, skyddsmaterial",Äldreomsorgsnämnden,3348346.29,891,396,2023-01-14,2026-10-06,0.7065,12
+248,Språkservice Sverige AB,7492,Tolktjänster,Utbildningsnämnden,3338020.57,1155,1085,2023-01-18,2026-09-23,0.2601,9
+249,KB Luna 8 & 9,6131,Lokalvård,Kultur-Fritidsnämnden,3332012.0,208,114,2023-01-30,2026-10-07,0.076,14
+250,Portify AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Tekniska nämnden,3308634.0,29,29,2023-02-06,2025-01-07,0.5256,4
+251,G:ssons El AB,6174,Elarbeten (Investering),Kultur-Fritidsnämnden,3306151.12,44,44,2023-01-24,2026-06-16,0.1616,41
+252,InfraCom Connect AB,7433,Installation av IT-utrustning,Kultur-Fritidsnämnden,3295012.0,4,4,2023-01-17,2023-06-08,0.2331,29
+253,NCC Industry AB,6174,Elarbeten (Investering),Tekniska nämnden,3270626.64,10,10,2023-09-07,2026-01-09,0.047,14
+254,WSP Sverige AB,6186,Anläggningsentreprenader (Investering),Kassaföretaget,3232619.19,78,61,2023-02-03,2026-09-25,0.3622,7
+255,Martin & Servera Restauranghandel AB,6441,Livsmedel,Enhörna kommundel,3218104.67,416,416,2024-01-08,2025-12-05,0.0143,47
+256,Expenses Benify AB,7112,Intern representation,Kommunstyrelsen,3196500.0,1,1,2024-01-18,2024-01-18,1.0,1
+257,Meritmind AB,7453,Konsultarvoden,Omsorgsnämnden,3187632.75,20,20,2023-02-06,2024-10-02,1.0,1
+258,W - Tech Entreprenad AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,3179700.2,11,11,2025-06-25,2026-01-27,1.0191,2
+259,Peab Asfalt AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Tekniska nämnden,3177301.96,4,3,2024-01-10,2026-10-05,0.0461,12
+260,Peab Asfalt AB,6174,Elarbeten (Investering),Tekniska nämnden,3169469.47,9,9,2023-02-06,2026-06-05,0.046,12
+261,Trafikverket,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,3146135.0,2,2,2023-03-17,2026-08-12,0.3024,12
+262,Telge Tillväxt AB,7453,Konsultarvoden,Tekniska nämnden,3134762.25,26,22,2023-04-20,2024-12-06,0.1858,45
+263,Svensk e-identitet AB,7432,Datadrift,Kommunstyrelsen,3131436.24,186,172,2023-03-07,2026-09-30,0.5866,5
+264,Svevia AB (publ),6181,Vägmålning (Investering),Tekniska nämnden,3093086.4,37,36,2023-01-23,2026-09-25,0.4421,16
+265,Telge  AB (I Södertälje),7430,Support- underhållsavgifter för applikationer (licensavgifter),Kommunstyrelsen,3065657.37,16,14,2023-04-28,2024-11-29,0.0178,38
+266,SYSTRA AB,7453,Konsultarvoden,Tekniska nämnden,3056435.47,47,47,2023-02-01,2026-07-13,0.5213,3
+267,Nordvara Nordisk Råvara AB,6441,Livsmedel,Kommunstyrelsen,3052190.0,2,2,2025-12-31,2026-01-02,0.5661,5
+268,Carl Söderberg Fastighetsförvaltning AB,7453,Konsultarvoden,Miljönämnden,3046250.48,9,9,2025-10-21,2026-01-20,1.0,1
+269,Nova Software AB,7432,Datadrift,Utbildningsnämnden,2995705.8,6,6,2023-01-31,2026-01-21,0.8652,5
+270,Skandikon Administration AB,5741,Avgifter för löpande pensionsadministration,Kassaföretaget,2990777.0,52,51,2023-02-17,2026-09-14,0.0033,8
+271,Structor Mark Södertälje AB,7453,Konsultarvoden,Stadsbyggnadsnämnden,2989925.25,99,31,2025-06-19,2026-09-17,1.0,1
+272,Telge  AB (I Södertälje),7431,Anskaffning av licenser/applikationer,Kommunstyrelsen,2981210.7,47,16,2023-08-14,2026-09-30,0.0173,38
+273,Advania Sverige AB,6412,Inköp av Mobiltelefoner (Förbrukningsinventarier),Utbildningsnämnden,2974781.82,214,185,2024-01-24,2026-03-13,0.0229,41
+274,LäroMedia Bokhandel Örebro AB,6430,Böcker och läroböcker,Järna kommundel,2974292.29,895,455,2023-01-18,2026-10-05,0.0715,29
+275,Menigo Foodservice AB,6441,Livsmedel,Järna kommundel,2965222.75,1012,993,2025-11-19,2026-10-06,0.0441,25
+276,Comfort System Scandinavia AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Äldreomsorgsnämnden,2951123.45,33,32,2023-07-07,2026-10-06,0.686,11
+277,BVA Group AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,2918723.1,15,13,2023-10-06,2024-07-15,0.9812,2
+278,Procurator AB,6480,"Arbetskläder, skyddskläder, skyddsmaterial",Utbildningsnämnden,2893193.31,2780,2000,2023-01-12,2026-10-07,0.0476,31
+279,Bro Underhåll & Service BUS AB,6152,Byggnadsarbeten (mindre rep o u-håll fastgh o lokaler),Tekniska nämnden,2870175.01,53,53,2023-12-06,2026-10-05,0.6322,5
+280,Precio Fishbone AB,7432,Datadrift,Kommunstyrelsen,2867879.5,56,39,2023-01-23,2026-06-15,0.4353,10
+281,IT Consulting Network Nordic AB,7510,Administrativa tjänster (bemanningstjänster),Kommunstyrelsen,2864599.51,19,19,2023-02-01,2026-03-20,0.0387,11
+282,Telge Fastigheter AB,6131,Lokalvård,Tekniska nämnden,2854256.0,290,290,2023-01-13,2026-09-11,0.0008,89
+283,Inredningshuset Södertörn AB /Kinnarps Södertörn AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Kommunstyrelsen,2849283.21,9,9,2023-05-08,2023-12-27,0.2168,14
+284,Martin & Servera Restauranghandel AB,6441,Livsmedel,Kultur-Fritidsnämnden,2843389.61,765,646,2023-01-18,2025-12-12,0.0126,47
+285,Lestra Entrepenad Sverige AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Kultur-Fritidsnämnden,2839216.52,6,6,2025-04-07,2025-05-23,0.0388,11
+286,Sweco Sverige AB,7453,Konsultarvoden,Kassaföretaget,2832579.9,140,105,2024-04-16,2026-09-25,0.1027,11
+287,Inredningshuset Södertörn AB /Kinnarps Södertörn AB,6414,"Möbler, textilier, inredningar m m (förbrukningsinventarier)",Utbildningsnämnden,2814541.82,127,115,2023-01-16,2024-01-08,0.2142,14
+288,FORIA AB (publ),6186,Anläggningsentreprenader (Investering),Miljönämnden,2809010.42,13,13,2023-02-07,2023-10-06,0.133,34
+289,TEPES Anläggning AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,2800748.62,12,12,2026-04-28,2026-09-04,1.0,2
+290,WSP Sverige AB,7453,Konsultarvoden,Stadsbyggnadsnämnden,2798222.79,106,19,2023-03-06,2026-08-13,0.3136,7
+291,WAADE Holding AB,7453,Konsultarvoden,Tekniska nämnden,2794822.25,48,48,2024-10-07,2026-10-07,0.7782,4
+292,Betong och stålteknik i Stockholm AB,7453,Konsultarvoden,Tekniska nämnden,2773496.4,143,143,2024-04-17,2026-09-21,0.222,4
+293,Nordic Aigis AB,7453,Konsultarvoden,Kommunstyrelsen,2772100.0,6,6,2023-04-05,2024-04-30,1.0,1
+294,Jiben AB,6186,Anläggningsentreprenader (Investering),Järna kommundel,2767934.0,4,4,2023-01-27,2023-02-10,0.4787,5
+295,Arla Foods AB,6440,Livsmedel,Utbildningsnämnden,2755053.32,879,879,2023-01-13,2024-01-11,0.2085,3
+296,Kinnarps AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Äldreomsorgsnämnden,2752770.45,27,26,2023-11-06,2026-10-06,0.0601,24
+297,Telge Fastigheter AB,6159,Övriga reparationer och underhåll av fastigheter,Äldreomsorgsnämnden,2732396.42,198,171,2023-01-18,2026-10-05,0.0008,89
+298,Bilia Center Metro AB,4024,"Inköp lastbilar, personbilar, bussar, övriga fordon (Investering)",Tekniska nämnden,2727848.0,5,5,2024-06-17,2025-04-07,0.9069,3
+299,Christina Löwenborg AB,7454,"Handledning, extern konsulthandledare",Socialnämnd SK-IFO,2726705.0,247,246,2023-01-17,2026-09-15,0.9617,3
+300,NCC Industry AB,6180,Asfaltbeläggningar (Investering),Järna kommundel,2715575.19,7,7,2023-12-14,2025-09-04,0.039,14
+301,Kinnarps AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Järna kommundel,2705685.59,41,41,2025-02-07,2025-12-18,0.059,24
+302,Portify AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Tekniska nämnden,2705558.0,49,49,2025-01-31,2026-09-26,0.4298,4
+303,Coop Sverige AB,6441,Livsmedel,Äldreomsorgsnämnden,2688373.18,1517,1407,2023-01-16,2026-10-06,0.2673,32
+304,Swedol AB,6480,"Arbetskläder, skyddskläder, skyddsmaterial",Tekniska nämnden,2680712.24,2049,2046,2023-01-18,2026-10-06,0.1445,53
+305,Advania Sverige AB,6413,"Datorer, skrivare och tillbehör - (förbrukningsinventarier)",Kommunstyrelsen,2667528.34,104,99,2023-01-16,2024-01-08,0.0205,41
+306,Telge Fastigheter AB,6131,Lokalvård,Enhörna kommundel,2662843.0,232,215,2023-01-16,2026-10-01,0.0007,89
+307,FORIA AB (publ),6910,"Drivmedel (bränsle, olja, laddning av elbilar mm)",Tekniska nämnden,2656093.74,482,56,2024-06-25,2026-09-30,0.1258,34
+308,Järfälla Va- & Byggentreprenad AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Tekniska nämnden,2639863.88,8,8,2025-06-04,2026-09-04,0.0273,6
+309,ViaDesign AB,6175,Byggkonsultationer (Investering),Tekniska nämnden,2624699.75,17,17,2025-12-08,2026-10-05,0.8822,2
+310,Advania Sverige AB,6412,Mobiltelefoner (Förbrukningsinventarier),Socialnämnd SK-IFO,2623919.12,175,169,2023-01-19,2023-11-30,0.0202,41
+311,Victoriahem Ronna AB,6011,Hyra för verksamhetslokaler utan moms,Socialnämnd SK-IFO,2623759.0,331,330,2023-02-17,2026-10-02,0.7909,9
+312,Telge Fastigheter AB,6010,Hyra för verksamhetslokaler med moms,Miljönämnden,2623303.0,156,152,2023-01-17,2026-09-11,0.0007,89
+313,Mathem i Sverige AB,7010,Frakt och flytt av varor och inventarier,Äldreomsorgsnämnden,2605953.47,81,35,2024-05-06,2026-09-30,0.813,3
+314,Procurator AB,6465,Rengöringsmateriel,Äldreomsorgsnämnden,2582105.69,5549,1853,2023-01-12,2026-10-07,0.0425,31
+315,Schakt och transport i Sörmland Aktiebolag,6159,Övriga reparationer och underhåll av fastigheter,Tekniska nämnden,2578500.0,4,4,2026-05-08,2026-05-08,0.4585,6
+316,Advania Sverige AB,6540,"IT-förbrukningsmaterial (t.ex. toner, lagringsmedia, kablar )",Utbildningsnämnden,2578118.92,785,710,2023-01-17,2026-01-08,0.0199,41
+317,Topia Landskapsarkitekter AB,7453,Konsultarvoden,Tekniska nämnden,2574863.0,12,12,2025-11-07,2026-09-21,1.0,1
+318,Täckdikningstjänst Johansson & Söner AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,2566721.16,7,6,2023-11-02,2026-07-31,0.8199,2
+319,Lestra Entrepenad Sverige AB,6186,Anläggningsentreprenader (Investering),Hölö/Mörkö kommundel,2544762.0,7,7,2024-12-06,2026-01-08,0.0347,11
+320,Advania Sverige AB,6412,Inköp av Mobiltelefoner (Förbrukningsinventarier),Omsorgsnämnden,2542757.87,121,106,2024-01-30,2026-03-13,0.0196,41
+321,Samordningsförbund för Rehabilitering i Södertälje,7612,"Avgifter,  tillsynsavgifter, betalning grundad på taxa o dyl",Socialnämnd SK-IFO,2537000.0,4,4,2023-02-01,2023-10-13,1.0,1
+322,One Nordic AB,6174,Elarbeten (Investering),Tekniska nämnden,2525961.9,126,126,2023-03-07,2026-10-08,0.6858,6
+323,Bjerking AB,7453,Konsultarvoden,Stadsbyggnadsnämnden,2519473.57,83,41,2023-02-07,2026-10-07,0.5664,2
+324,Telge Fastigheter AB,6171,Byggnation (Investering),Tekniska nämnden,2497436.0,2,2,2026-01-07,2026-06-24,0.0007,89
+325,IKEA Svenska Försäljnings AB,6414,"Inköp av Möbler, textilier, inredningar m m (förbrukningsinventarier)",Utbildningsnämnden,2491658.32,2581,696,2024-01-15,2026-10-07,0.2684,27
+326,Swedlock AB,6159,Övriga reparationer och underhåll av fastigheter,Äldreomsorgsnämnden,2471199.0,36,36,2023-10-03,2024-12-04,0.187,9
+327,Tieto Sweden AB,7453,Konsultarvoden,Kommunstyrelsen,2470218.5,22,22,2023-01-17,2023-10-27,0.0363,28
+328,[Kan inneh?lla personuppgifter],7112,Intern representation,Kommunstyrelsen,2448150.0,16,16,2023-01-30,2024-03-26,0.2746,49
+329,FÖRENINGEN SAMBRUK,7432,Datadrift,Överförmyndarnämnd-kansli,2428595.0,44,44,2023-01-18,2026-10-05,0.4133,10
+330,Tiits Trädgård AB,6467,Blommor,Tekniska nämnden,2418180.4,19,18,2023-03-02,2026-07-19,0.8875,5
+331,PostNord Strålfors AB,6850,Porto,Kommunstyrelsen,2397446.18,60,60,2023-02-03,2026-10-03,0.9141,3
+332,Coop Sverige AB,6441,Livsmedel,Socialnämnd SK-IFO,2380961.37,1555,1194,2023-01-18,2026-10-07,0.2368,32
+333,Adecco Sweden AB,7510,Administrativa tjänster (bemanningstjänster),Kommunstyrelsen,2377557.0,36,36,2023-01-18,2026-06-11,0.9244,4
+334,Rudsjön Entreprenad AB,6186,Anläggningsentreprenader (Investering),Kassaföretaget,2371264.75,3,2,2023-04-12,2023-11-23,1.0,1
+335,Prorenata AB,7432,Datadrift,Utbildningsnämnden,2346676.71,47,47,2023-01-25,2026-09-14,1.0,1
+336,ABet Styrhytten,6186,Anläggningsentreprenader (Investering),Kassaföretaget,2329331.6,11,11,2025-11-12,2026-08-21,0.2968,9
+337,Preem AB,6910,"Drivmedel (bränsle, olja, laddning av elbilar mm)",Tekniska nämnden,2308538.51,55,54,2023-02-06,2026-10-06,0.9943,2
+338,Lekolar AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Utbildningsnämnden,2287790.9,124,59,2023-03-09,2026-10-01,0.0708,31
+339,[inneh?ller personuppgifter],7493,"Föreläsare, artister mfl (gager, arvoden till egna företagare)",Kultur-Fritidsnämnden,2218363.85,130,116,2023-01-20,2025-01-07,0.1885,96
+340,FORIA AB (publ),6187,Transporttjänst lastbil (Investering),Tekniska nämnden,2210001.5,34,34,2023-01-16,2023-08-29,0.1046,34
+341,Tyresö kommun,7430,Support- underhållsavgifter för applikationer (licensavgifter),Stadsbyggnadsnämnden,2205381.55,8,8,2023-05-22,2025-01-06,0.5864,7
+342,Nordiqus Pyramiden 20 AB,6010,Hyra för verksamhetslokaler med moms,Kommunstyrelsen,2200109.0,1,1,2025-04-07,2025-04-07,0.2545,2
+343,Telge Nät AB,6210,"El, konsumtionsel",Järna kommundel,2172859.41,178,178,2023-01-16,2026-09-15,0.0267,42
+344,InfraMind AB,6175,Byggkonsultationer (Investering),Tekniska nämnden,2155600.0,36,15,2025-08-22,2026-10-01,0.1845,5
+345,Sodexo AB,6321,Operationell leasing/hyra möbler och inredning,Omsorgsnämnden,2120297.91,133,133,2023-02-06,2026-10-07,0.0614,25
+346,Din Bil Sverige AB,4024,"Inköp lastbilar, personbilar, bussar, övriga fordon (Investering)",Tekniska nämnden,2117513.6,4,4,2023-02-28,2023-06-28,0.2704,9
+347,Entelios AB,6210,"El, konsumtionsel",Tekniska nämnden,2112722.84,928,544,2026-02-13,2026-10-07,0.7011,10
+348,Eveo AB,7654,"Föreläsare, personalutbildning",Äldreomsorgsnämnden,2109500.0,4,4,2023-01-16,2025-01-08,0.6566,4
+349,Advania Sverige AB,6412,Mobiltelefoner (Förbrukningsinventarier),Utbildningsnämnden,2102126.19,277,227,2023-01-19,2024-01-09,0.0162,41
+350,Sweco Sverige AB,7453,Konsultarvoden,Järna kommundel,2100124.23,80,80,2023-10-18,2026-01-26,0.0762,11
+351,Tieto Sweden AB,6320,Operationell leasing/hyra IT-utrustning,Utbildningsnämnden,2097074.08,1002,874,2023-01-13,2024-01-09,0.0308,28
+352,Hiak AB,6186,Anläggningsentreprenader (Investering),Kassaföretaget,2096700.0,2,2,2026-03-25,2026-08-20,0.7782,2
+353,Södertälje kommun,7612,"Avgifter,  tillsynsavgifter, betalning grundad på taxa o dyl",Utbildningsnämnden,2083072.68,381,377,2023-02-06,2025-01-08,0.1813,62
+354,Saand Service & Omsorg AB,7656,Övriga kostnader (Utbildning av personal),Äldreomsorgsnämnden,2066400.0,4,3,2025-07-31,2026-09-02,0.689,4
+355,Procurator AB,6465,Rengöringsmateriel,Utbildningsnämnden,2063693.54,4762,2358,2023-01-12,2026-10-07,0.034,31
+356,Event City Sweden KB,7493,"Föreläsare, artister mfl - gager, arvoden till egna företagare",Kultur-Fritidsnämnden,2057730.0,9,9,2025-07-07,2026-09-28,0.2333,22
+357,Circle K Sverige AB,6910,"Drivmedel (bränsle, olja, laddning av elbilar mm)",Tekniska nämnden,2024953.92,20,20,2023-02-06,2024-09-03,0.9923,2
+358,Advania Sverige AB,6412,Mobiltelefoner (Förbrukningsinventarier),Omsorgsnämnden,2014236.09,112,101,2023-01-13,2024-01-04,0.0155,41
+359,Södertälje Science Park AB,8519,Värdereglering finansiella anläggningstillgångar,Kommunstyrelsen,2000000.0,1,1,2025-02-17,2025-02-17,0.5625,5
+360,Nexbib AB,4025,Inköp maskiner (Investering),Kultur-Fritidsnämnden,1999400.0,5,5,2026-05-08,2026-08-14,1.0,1
+361,Tele2 Sverige AB,6812,Telefonitjänster,Utbildningsnämnden,1998185.8,975,781,2023-01-13,2024-02-09,0.0977,22
+362,Coop Butiker & Stormarknader AB,6441,Livsmedel,Socialnämnd SK-IFO,1992351.92,1414,921,2024-02-05,2026-10-08,0.2876,48
+363,Advania Sverige AB,6413,"Inköp av Datorer, skrivare och tillbehör - (förbrukningsinventarier)",Kommunstyrelsen,1983767.78,131,126,2024-01-15,2026-04-20,0.0153,41
+364,Unisport Sverige AB,6463,Hobby lekmateriel & idrott,Kultur-Fritidsnämnden,1982181.19,163,142,2023-02-02,2026-09-30,0.1569,22
+365,S&P Global Ratings Europe Ltd,8524,"Räntekostnad, avgifter",Kassaföretaget,1971399.84,9,9,2023-08-17,2025-12-30,0.5014,3
+366,Jiben AB,6171,Byggnation (Investering),Järna kommundel,1965000.0,1,1,2023-04-06,2023-04-06,0.3398,5
+367,Apotekstjänst Sverige AB,6450,"Laboratoriematerial, läkemedel och sjukvårdsartiklar",Äldreomsorgsnämnden,1955680.0,2211,2208,2023-04-17,2026-09-17,1.0,1
+368,Jurek Rekrytering och Bemanning AB,7453,Konsultarvoden,Kommunstyrelsen,1942135.22,27,27,2023-01-23,2024-03-08,0.6387,2
+369,NT Skolmateriel AB,6468,Övrigt förbrukningsmaterial,Utbildningsnämnden,1934088.02,23,21,2023-01-26,2026-09-29,0.6497,6
+370,Menigo Foodservice AB,6441,Livsmedel,Kommunstyrelsen,1933875.71,411,410,2025-11-26,2026-10-05,0.0288,25
+371,Nordvara Nordisk Råvara AB,7453,Konsultarvoden,Kommunstyrelsen,1930210.0,1,1,2026-01-02,2026-01-02,0.358,5
+372,Etac Sverige AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Äldreomsorgsnämnden,1928943.0,27,25,2023-07-07,2026-10-02,0.3666,20
+373,Aebi Schmidt Sweden AB,4025,Inköp maskiner (Investering),Tekniska nämnden,1923800.0,3,1,2025-07-19,2025-07-19,0.5389,7
+374,TäljeRevyn AB,7493,"Föreläsare, artister mfl - gager, arvoden till egna företagare",Kultur-Fritidsnämnden,1917122.0,8,8,2025-01-21,2026-09-28,0.6101,4
+375,Johan´s Entreprenad Sion AB,6132,Vinterväghållning,Järna kommundel,1910197.69,17,17,2023-04-05,2026-03-30,0.221,4
+376,Crayon AB,7432,Datadrift,Utbildningsnämnden,1891572.5,9,5,2026-04-02,2026-09-02,0.9988,2
+377,Göteborgs IT Konsult Gotit AB,7432,Datadrift,Arbets- och näringslivsnämnden,1873731.41,139,36,2023-12-27,2026-09-07,0.8036,3
+378,Stockholms Stadsbyggare Entreprenad AB,6171,Byggnation (Investering),Tekniska nämnden,1872805.37,15,15,2023-05-08,2026-09-07,0.2833,29
+379,Martin & Servera Restauranghandel AB,6419,Inköp av Övriga förbrukningsinventarier,Kommunstyrelsen,1865778.06,41,41,2024-01-19,2026-08-20,0.0083,47
+380,Pontarius AB,7453,Konsultarvoden,Stadsbyggnadsnämnden,1865573.1,71,70,2023-01-30,2026-03-31,0.1472,14
+381,AB Ilmonte,4025,Inköp maskiner (Investering),Kultur-Fritidsnämnden,1852419.0,6,6,2024-02-12,2024-08-13,0.5953,10
+382,Evidens BLW AB,7453,Konsultarvoden,Tekniska nämnden,1850170.0,16,16,2023-03-02,2026-07-13,0.9966,2
+383,Tieto Sweden AB,7432,Datadrift,Utbildningsnämnden,1841872.16,47,29,2023-01-25,2024-01-22,0.0271,28
+384,Qlosr AB,6320,Operationell leasing/hyra IT-utrustning,Utbildningsnämnden,1838560.42,152,111,2023-01-12,2024-11-05,0.596,15
+385,Breccia Konsult AB,7453,Konsultarvoden,Stadsbyggnadsnämnden,1837617.4,71,64,2023-02-21,2026-06-01,0.8017,3
+386,OneMed Sverige AB,6464,"Hygienartiklar (blöjor, toapapper våtservetter odyl)",Omsorgsnämnden,1817693.21,605,409,2023-01-13,2026-10-07,0.0481,25
+387,IT Consulting Network Nordic AB,7452,Data-/teknikkonsulter,Överförmyndarnämnd-kansli,1805419.0,44,44,2024-06-07,2026-10-05,0.0244,11
+388,Peab Anläggning AB,6175,Byggkonsultationer (Investering),Tekniska nämnden,1799137.0,1,1,2023-04-18,2023-04-18,0.5016,4
+389,Nasdaq Stockholm AB,8524,"Räntekostnad, avgifter",Kassaföretaget,1787750.0,15,15,2023-06-09,2026-07-07,0.8882,1
+390,Martin & Servera Restauranghandel AB,6440,Livsmedel,Hölö/Mörkö kommundel,1787520.83,277,277,2023-01-16,2023-12-22,0.0079,47
+391,Psykologpartners W & W AB,7454,"Handledning, extern konsulthandledare",Socialnämnd SK-IFO,1783322.0,141,141,2023-01-30,2026-07-28,0.2017,14
+392,Westbay Solutions AB,4024,"Inköp lastbilar, personbilar, bussar, övriga fordon (Investering)",Kultur-Fritidsnämnden,1770410.0,1,1,2024-03-25,2024-03-25,0.9911,2
+393,OptiPlan AB,7432,Datadrift,Utbildningsnämnden,1763700.0,37,37,2023-01-31,2025-03-07,0.8777,5
+394,Södertälje kommun,6011,Hyra för verksamhetslokaler utan moms,Kommunstyrelsen,1761552.2,44,44,2023-01-14,2026-09-11,0.1533,62
+395,Peab Anläggning AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,1757141.0,6,6,2023-02-13,2024-12-17,0.4899,4
+396,Procurator AB,6464,"Hygienartiklar (blöjor, toapapper våtservetter odyl)",Kultur-Fritidsnämnden,1749498.34,337,324,2023-02-27,2026-10-07,0.0288,31
+397,Martin & Servera Restauranghandel AB,6440,Livsmedel,Kommunstyrelsen,1731762.6,323,321,2023-01-17,2024-01-08,0.0077,47
+398,Coop Butiker & Stormarknader AB,6441,Livsmedel,Utbildningsnämnden,1728369.19,1080,705,2023-12-05,2026-10-07,0.2495,48
+399,Meetly AB,7652,Konferenser och informationsträffar,Socialnämnd SK-IFO,1724890.13,163,118,2023-10-23,2026-10-07,0.0921,34
+400,Saltå Kvarn AB,6441,Livsmedel,Kommunstyrelsen,1722184.0,2,2,2023-01-20,2026-01-14,0.9282,4
+401,Event City Sweden KB,7491,Övriga främmande tjänster,Kultur-Fritidsnämnden,1714540.0,22,22,2023-12-13,2026-09-03,0.1944,22
+402,Martin & Servera Restauranghandel AB,6419,Inköp av Övriga förbrukningsinventarier,Utbildningsnämnden,1708693.62,1563,1559,2024-01-11,2026-10-07,0.0076,47
+403,Veteranpoolen AB,7519,Övriga bemanningstjänster,Tekniska nämnden,1708265.18,33,33,2023-01-16,2026-05-04,0.9676,3
+404,Södertälje kommun,7612,"Tillsyns- och medlemsavgifter, inträden m.m.",Utbildningsnämnden,1707314.0,263,261,2025-01-22,2026-10-07,0.1486,62
+405,Atea Sverige AB,7432,Datadrift,Utbildningsnämnden,1682779.81,16,14,2024-10-09,2026-10-06,0.0129,31
+406,Södertörns Brandförsvarsförbund,7349,Övrigt brandskydd,Kommunstyrelsen,1668187.0,321,321,2023-02-03,2026-07-15,0.0231,29
+407,Dedicare Sverige AB,7519,Övriga bemanningstjänster,Socialnämnd SK-IFO,1666612.4,18,18,2023-01-17,2025-10-14,0.461,5
+408,[Kan inneh?lla personuppgifter],7431,Anskaffning av licenser/applikationer,Kommunstyrelsen,1666053.79,13,13,2023-03-09,2025-01-03,0.1869,49
+409,Waade Consulting AB,6186,Anläggningsentreprenader (Investering),Kassaföretaget,1649623.45,37,36,2024-03-09,2026-01-30,0.12,3
+410,Event City Sweden KB,7453,Konsultarvoden,Arbets- och näringslivsnämnden,1647772.0,7,7,2024-02-20,2026-05-20,0.1868,22
+411,Berendsen Textil Service AB,6321,Operationell leasing/hyra möbler och inredning,Utbildningsnämnden,1643878.47,2582,2548,2023-01-12,2026-10-07,0.4419,21
+412,Huddinge kommun,7436,Övriga administrativa tjänster,Kommunstyrelsen,1642512.0,4,4,2023-03-21,2026-03-23,0.7227,9
+413,Projektledarteam1 AB,7453,Konsultarvoden,Tekniska nämnden,1641915.0,7,7,2025-12-05,2026-05-08,0.6945,2
+414,InfraMind AB,7453,Konsultarvoden,Kassaföretaget,1641000.0,19,18,2024-10-09,2026-09-25,0.1404,5
+415,Martin & Servera Restauranghandel AB,6440,Livsmedel,Enhörna kommundel,1639483.23,217,217,2023-01-16,2024-01-08,0.0073,47
+416,Unisport Sverige AB,6463,Hobby lekmateriel & idrott,Utbildningsnämnden,1637596.21,721,334,2023-01-16,2026-10-06,0.1297,22
+417,BTJ Sverige AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Kultur-Fritidsnämnden,1636553.0,14,12,2023-03-24,2024-12-19,0.3509,14
+418,Meetly AB,7652,Konferenser och informationsträffar,Äldreomsorgsnämnden,1603462.05,127,93,2023-12-06,2026-10-01,0.0856,34
+419,Flowbird Sverige AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Tekniska nämnden,1595444.33,40,40,2025-01-15,2026-09-03,0.299,5
+420,Telge Fastigheter AB,6159,Övriga reparationer och underhåll av fastigheter,Omsorgsnämnden,1593959.0,128,128,2023-01-13,2026-09-29,0.0004,89
+421,Atea Sverige AB,6413,"Inköp av Datorer, skrivare och tillbehör - (förbrukningsinventarier)",Utbildningsnämnden,1593434.92,149,119,2026-03-17,2026-10-06,0.0122,31
+422,SYSTRA AB,6175,Byggkonsultationer (Investering),Tekniska nämnden,1589784.17,31,31,2023-01-31,2025-12-05,0.2711,3
+423,Arbocura Trädvård AB,6130,"Yttre renhållning inkl sotning, återvinning",Miljönämnden,1580490.0,129,21,2023-06-27,2026-08-12,1.0,1
+424,Prospero Samhällssäkerhet AB,7652,Konferenser och informationsträffar,Kommunstyrelsen,1574482.28,12,12,2025-07-04,2026-07-09,0.7153,4
+425,GVM Gräsvårdsmaskiner AB,4025,Inköp maskiner (Investering),Tekniska nämnden,1572000.0,2,2,2025-06-24,2026-08-19,0.8097,6
+426,Trafikverket,7453,Konsultarvoden,Tekniska nämnden,1570575.4,25,25,2023-11-20,2026-09-25,0.151,12
+427,Trafikverket,6175,Byggkonsultationer (Investering),Tekniska nämnden,1562639.0,5,4,2023-02-06,2025-06-18,0.1502,12
+428,Telge Fastigheter AB,6014,Korttidshyra med moms (t ex tillfälliga möteslokaler),Vårdinge kommundel,1560297.0,3,3,2023-01-24,2023-03-13,0.0004,89
+429,TJ Fordonservice AB,6600,Reparation och underhåll av maskiner och inventarier,Tekniska nämnden,1537981.51,125,121,2023-01-19,2026-08-27,0.9938,1
+430,Järfälla Va- & Byggentreprenad AB,6171,Byggnation (Investering),Tekniska nämnden,1535035.2,2,2,2026-07-20,2026-07-20,0.0159,6
+431,Bjerking AB,7453,Konsultarvoden,Tekniska nämnden,1518085.5,17,17,2026-01-27,2026-10-02,0.3413,2
+432,Winn Marketing AB,4025,Inköp maskiner (Investering),Tekniska nämnden,1518000.0,2,2,2023-12-29,2023-12-29,0.9843,2
+433,Atea Sverige AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Tekniska nämnden,1517676.14,6,6,2025-02-26,2026-09-28,0.0116,31
+434,Telge Energi AB,6210,"El, konsumtionsel",Järna kommundel,1500661.12,64,64,2023-01-16,2024-10-22,0.1246,11
+435,Orca Entreprenad AB,6186,Anläggningsentreprenader (Investering),Järna kommundel,1500000.0,1,1,2026-06-24,2026-06-24,0.0646,20
+436,Inhouse AB,7453,Konsultarvoden,Kommunstyrelsen,1499966.0,17,17,2023-01-23,2025-02-27,0.2501,4
+437,Schakt och transport i Sörmland Aktiebolag,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,1499419.0,8,8,2026-06-05,2026-09-07,0.2666,6
+438,Junnifast Fastighetsförvaltning AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,1497982.92,13,13,2023-01-16,2024-01-08,0.3608,27
+439,Orca Entreprenad AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,1496315.58,8,8,2025-03-07,2026-09-21,0.0644,20
+440,Menigo Foodservice AB,6441,Livsmedel,Hölö/Mörkö kommundel,1493042.77,508,500,2025-11-24,2026-10-06,0.0222,25
+441,Telge  AB (I Södertälje),6850,Porto,Omsorgsnämnden,1488946.03,46,45,2023-02-08,2026-10-06,0.0087,38
+442,OneMed Sverige AB,6441,Livsmedel,Äldreomsorgsnämnden,1487970.42,1776,414,2023-07-05,2026-10-06,0.0394,25
+443,Byggteknik i Tumba Produktion AB,4110,Byggnads- och anläggningsmaterial (Investering),Tekniska nämnden,1484965.0,1,1,2024-01-25,2024-01-25,0.2333,3
+444,Telge Energi AB,6210,"El, konsumtionsel",Kultur-Fritidsnämnden,1483810.79,351,351,2023-01-30,2024-10-16,0.1232,11
+445,Pontarius AB,6175,Byggkonsultationer (Investering),Tekniska nämnden,1477578.6,80,77,2023-01-20,2026-08-07,0.1166,14
+446,Event City Sweden KB,7497,"Studiebesök, kulturaktiviteter mm",Kultur-Fritidsnämnden,1475548.0,3,3,2026-08-03,2026-08-17,0.1673,22
+447,OneMed Sverige AB,6450,"Laboratoriematerial, läkemedel och sjukvårdsartiklar",Omsorgsnämnden,1475439.78,832,399,2023-01-18,2026-10-07,0.0391,25
+448,[innehåller personuppgifter],7493,"Föreläsare, artister mfl - gager, arvoden till egna företagare",Kultur-Fritidsnämnden,1474649.04,75,70,2025-03-10,2026-10-06,0.1901,92
+449,Menigo Foodservice AB,6441,Livsmedel,Kultur-Fritidsnämnden,1473734.31,505,444,2025-11-26,2026-10-06,0.0219,25
+450,Boservice 24 AB,7512,"Förskola, skola, (bemanningstjänster)",Utbildningsnämnden,1473540.0,5,5,2023-03-16,2023-07-06,1.0,1
+451,LäroMedia Bokhandel Örebro AB,6432,Facklitteratur och tidningar,Utbildningsnämnden,1470666.55,383,342,2024-01-15,2026-10-06,0.0354,29
+452,Atea Sverige AB,6413,"Inköp av Datorer, skrivare och tillbehör - (förbrukningsinventarier)",Kommunstyrelsen,1466373.0,47,46,2024-11-05,2026-10-06,0.0112,31
+453,Tyréns AB,7453,Konsultarvoden,Tekniska nämnden,1462483.55,31,31,2023-02-20,2025-03-10,0.5893,8
+454,Lestra Entrepenad Sverige AB,7453,Konsultarvoden,Tekniska nämnden,1458747.0,1,1,2024-12-20,2024-12-20,0.0199,11
+455,MASKINRING SÖRMLAND EKONOMISK FÖRENING,7491,Övriga främmande tjänster,Tekniska nämnden,1449930.1,11,11,2024-04-15,2024-07-04,1.0,1
+456,S&P Global Ratings Europe Ltd,7453,Konsultarvoden,Kommunstyrelsen,1447923.83,5,5,2023-01-25,2025-12-30,0.3682,3
+457,Martin & Servera Restauranghandel AB,6441,Livsmedel,Vårdinge kommundel,1446253.68,195,195,2024-01-09,2025-12-03,0.0064,47
+458,Sweco Sverige AB,7453,Konsultarvoden,Stadsbyggnadsnämnden,1442887.26,88,73,2023-01-24,2026-09-23,0.0523,11
+459,Lestra Entrepenad Sverige AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Kultur-Fritidsnämnden,1440468.16,2,2,2025-05-22,2025-06-10,0.0197,11
+460,FÖRENINGEN SAMBRUK,7452,Data-/teknikkonsulter,Kommunstyrelsen,1431046.0,17,13,2023-01-20,2026-07-03,0.2435,10
+461,Atea Sverige AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Tekniska nämnden,1421786.75,14,9,2023-02-22,2024-12-19,0.0109,31
+462,Region Stockholm,6010,Hyra för verksamhetslokaler med moms,Socialnämnd SK-IFO,1420609.75,61,61,2023-02-13,2026-09-21,0.3466,29
+463,Hygien Bygg Telge AB,6159,Övriga reparationer och underhåll av fastigheter,Tekniska nämnden,1419386.19,3,3,2026-05-06,2026-05-06,0.3543,6
+464,Sigma Civil AB,6186,Anläggningsentreprenader (Investering),Kassaföretaget,1411918.0,22,22,2023-02-09,2025-05-05,0.5132,3
+465,Euroclear Sweden AB,8524,"Räntekostnad, avgifter",Kassaföretaget,1408324.15,64,42,2023-06-07,2026-09-11,0.9439,2
+466,Torsk Produktion AB,6171,Byggnation (Investering),Kultur-Fritidsnämnden,1407930.0,3,3,2023-03-16,2023-06-26,0.9604,2
+467,Annsam AB,7511,"Vård och omsorg, (bemanningstjänster)",Äldreomsorgsnämnden,1405574.87,110,110,2023-01-16,2024-10-15,1.0,1
+468,InfraCom Connect AB,4114,Övrigt anläggnings och underhållsmaterial (Investering),Kultur-Fritidsnämnden,1405437.0,2,2,2023-09-07,2023-11-03,0.0994,29
+469,LP Byggentreprenad AB,4032,Inköp av byggnader och tekniska anläggningar,Kultur-Fritidsnämnden,1400838.08,3,3,2025-11-04,2025-12-02,0.3851,20
+470,Ergo-Nova Sweden AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Äldreomsorgsnämnden,1399500.0,2,2,2023-12-19,2023-12-19,0.945,3
+471,WRS Water Revival Systems Uppsala AB,7453,Konsultarvoden,Miljönämnden,1396980.37,53,53,2023-02-14,2026-10-07,0.9926,2
+472,Stockholmsregionens Försäkring AB,7319,Övriga försäkringar,Kommunstyrelsen,1396171.0,2,2,2023-02-09,2025-03-03,0.0502,13
+473,Esencial AB,7453,Konsultarvoden,Stadsbyggnadsnämnden,1383450.0,30,30,2025-10-02,2026-10-01,1.0,1
+474,Sokigo AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Stadsbyggnadsnämnden,1381849.18,73,51,2025-01-27,2026-10-07,0.2576,14
+475,Marimi AB,6600,Reparation och underhåll av maskiner och inventarier,Tekniska nämnden,1378535.55,56,56,2024-01-03,2026-05-18,0.9912,4
+476,Coop Sverige AB,6441,Livsmedel,Omsorgsnämnden,1376123.92,1427,1205,2023-04-11,2026-10-05,0.1368,32
+477,BTJ Sverige AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Kultur-Fritidsnämnden,1369858.92,9,9,2025-03-25,2026-09-28,0.2937,14
+478,Rikshem Blombacka AB,6011,Hyra för verksamhetslokaler utan moms,Socialnämnd SK-IFO,1356614.0,144,144,2023-01-20,2026-10-07,0.9337,5
+479,Telge  AB (I Södertälje),6850,Porto,Utbildningsnämnden,1354778.8,58,58,2023-01-17,2026-09-30,0.0079,38
+480,[Kan innehålla personuppgifter],7431,Anskaffning av licenser/applikationer,Kommunstyrelsen,1351851.39,7,7,2025-03-07,2026-09-16,0.2417,36
+481,Telge  AB (I Södertälje),6850,Porto,Socialnämnd SK-IFO,1339904.81,133,44,2023-02-07,2026-09-02,0.0078,38
+482,SGV Bygg AB,6171,Byggnation (Investering),Tekniska nämnden,1339400.0,3,3,2023-08-07,2026-06-24,0.2585,24
+483,Visma PubliTech AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Omsorgsnämnden,1337946.0,10,10,2025-03-04,2026-09-02,0.0788,6
+484,Sokigo AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Stadsbyggnadsnämnden,1334227.5,44,43,2023-02-24,2025-01-10,0.2487,14
+485,Swedol AB,6466,"Järn, trä, el materiel, färger, kemisk/tekniska produkter",Tekniska nämnden,1330079.04,2113,2105,2023-01-18,2026-10-06,0.0717,53
+486,Storsthlm,7431,Anskaffning av licenser/applikationer,Utbildningsnämnden,1320433.0,3,3,2023-02-28,2025-02-04,0.0899,11
+487,Stratsys AB,7431,Anskaffning av licenser/applikationer,Kommunstyrelsen,1315193.28,2,2,2025-04-08,2026-06-09,0.181,4
+488,Menigo Foodservice AB,6441,Livsmedel,Enhörna kommundel,1309633.09,345,342,2025-11-24,2026-10-05,0.0195,25
+489,Inredningshuset Södertörn AB /Kinnarps Södertörn AB,6414,"Möbler, textilier, inredningar m m (förbrukningsinventarier)",Kommunstyrelsen,1309012.61,33,31,2023-01-23,2023-12-20,0.0996,14
+490,Telge Fastigheter AB,7331,Larminstallationer som ej ingår i husbyggn.entreprenader,Omsorgsnämnden,1308933.0,10,10,2024-04-30,2025-03-24,0.0004,89
+491,Hygien Bygg Telge AB,6179,Övriga husbyggnadsentreprenader (Investering),Tekniska nämnden,1301490.7,3,3,2025-11-07,2026-03-05,0.3248,6
+492,Svevia AB (publ),6180,Asfaltbeläggningar (Investering),Tekniska nämnden,1299247.0,3,3,2023-06-09,2023-06-09,0.1857,16
+493,Telge Tillväxt AB,6130,"Yttre renhållning inkl sotning, återvinning",Tekniska nämnden,1298947.97,132,129,2023-02-06,2026-10-07,0.077,45
+494,OneMed Sverige AB,6468,Övrigt förbrukningsmaterial,Äldreomsorgsnämnden,1291917.99,725,379,2023-01-16,2026-08-03,0.0342,25
+495,Luna i Södertälje Fastighets AB,6010,Hyra för verksamhetslokaler med moms,Tekniska nämnden,1290322.0,24,24,2024-12-23,2026-09-09,0.8732,5
+496,Friggeråkers Verkstäder AB,4025,Inköp maskiner (Investering),Tekniska nämnden,1290000.0,2,2,2024-12-04,2024-12-04,0.9649,2
+497,Planacy AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Kommunstyrelsen,1284000.0,6,6,2026-01-13,2026-07-07,1.0,1
+498,Efecte AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Kommunstyrelsen,1276165.5,26,25,2023-02-10,2025-01-08,0.7821,5
+499,IKEA Svenska Försäljnings AB,6414,"Möbler, textilier, inredningar m m (förbrukningsinventarier)",Utbildningsnämnden,1276122.67,881,251,2023-01-23,2024-01-10,0.1375,27
+500,Kompetensutvecklingsinstitutet Sverige AB,7654,"Föreläsare, personalutbildning",Omsorgsnämnden,1269700.0,22,22,2023-12-06,2026-06-23,0.6205,3
+501,Meetly AB,7652,Konferenser och informationsträffar,Tekniska nämnden,1267833.62,132,84,2023-11-02,2026-10-07,0.0677,34
+502,Kinnarps AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Kommunstyrelsen,1262952.9,10,10,2023-05-08,2026-09-29,0.0276,24
+503,J.S. Transport AB,7010,Frakt och flytt av varor och inventarier,Äldreomsorgsnämnden,1261711.9,41,41,2023-02-03,2026-05-08,0.899,6
+504,Stratsys AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Kommunstyrelsen,1261322.0,4,3,2025-12-28,2026-09-28,0.1736,4
+505,Skolon AB,7431,Anskaffning av licenser/applikationer,Omsorgsnämnden,1260000.0,3,3,2023-04-11,2024-10-21,0.0413,15
+506,Hygien Bygg Telge AB,6171,Byggnation (Investering),Tekniska nämnden,1254866.67,3,3,2025-12-03,2026-02-06,0.3132,6
+507,Telge Fastigheter AB,6011,Hyra för verksamhetslokaler utan moms,Kommunstyrelsen,1254668.5,19,19,2023-03-29,2024-04-19,0.0003,89
+508,Mälardalens Spår och Anläggning AB,7453,Konsultarvoden,Kassaföretaget,1252976.0,2,2,2024-10-09,2024-12-05,0.0545,2
+509,Intrum Sverige AB,7436,Övriga administrativa tjänster,Kommunstyrelsen,1248892.88,1416,744,2024-02-07,2026-09-10,0.7882,10
+510,Sydpoolen Actic AB,6010,Hyra för verksamhetslokaler med moms,Kultur-Fritidsnämnden,1246972.78,2,2,2025-05-28,2025-11-11,0.4399,7
+511,Danone AB,6441,Livsmedel,Äldreomsorgsnämnden,1246754.36,1039,1036,2023-01-19,2025-07-14,0.9986,2
+512,KB Luna 8 & 9,6010,Hyra för verksamhetslokaler med moms,Tekniska nämnden,1246593.0,26,26,2023-01-13,2024-12-19,0.0284,14
+513,Telge Fastigheter AB,6191,"Övriga fastighetskostnader tex radonmätning, vattenprovtagning",Utbildningsnämnden,1246319.0,2,2,2023-12-13,2024-01-22,0.0003,89
+514,Telenor Sverige AB,6812,Telefonitjänster,Kommunstyrelsen,1240981.51,144,141,2023-01-20,2026-09-30,0.7964,15
+515,Telge Nät AB,6230,Värme & kyla,Järna kommundel,1235648.29,179,179,2023-01-16,2026-09-15,0.0152,42
+516,Tyresö kommun,7430,Support- underhållsavgifter för applikationer - licensavgifter,Stadsbyggnadsnämnden,1229744.06,9,7,2025-04-30,2026-08-15,0.327,7
+517,Söderhamns Entreprenad AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Tekniska nämnden,1228871.9,5,4,2023-11-07,2023-12-21,0.0633,6
+518,Stockholms Stadsbyggare Entreprenad AB,6152,Byggnadsarbeten (mindre rep o u-håll fastgh o lokaler),Miljönämnden,1228797.28,67,67,2023-03-15,2026-07-09,0.1859,29
+519,Åstboms Skogs Aktiebolag,4025,Inköp maskiner (Investering),Tekniska nämnden,1225000.0,1,1,2025-05-28,2025-05-28,0.9879,2
+520,Allblästring entreprenad Sverige AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,1220600.0,5,5,2025-11-06,2025-12-19,1.0,1
+521,KFS Anläggningskonstruktörer AB,7453,Konsultarvoden,Kassaföretaget,1215330.0,22,22,2023-02-09,2024-10-17,0.2001,1
+522,Leap AB,7512,"Förskola, skola, (bemanningstjänster)",Utbildningsnämnden,1214700.0,58,56,2023-04-03,2026-09-29,0.7315,3
+523,InfraCom Connect AB,6413,"Datorer, skrivare och tillbehör - (förbrukningsinventarier)",Utbildningsnämnden,1212341.7,83,69,2023-01-23,2024-01-10,0.0858,29
+524,Martin & Servera Restauranghandel AB,6441,Livsmedel,Arbets- och näringslivsnämnden,1211068.92,109,107,2024-01-18,2025-12-01,0.0054,47
+525,FyraEff Utbildning AB,7453,Konsultarvoden,Arbets- och näringslivsnämnden,1208300.0,29,28,2025-03-26,2026-10-02,0.9671,4
+526,Johan´s Entreprenad Sion AB,6132,Vinterväghållning,Hölö/Mörkö kommundel,1202699.77,18,18,2023-04-05,2026-03-30,0.1391,4
+527,BEESAB Bröderna Erikssons Entreprenad på Singö AB,6186,Anläggningsentreprenader (Investering),Enhörna kommundel,1199400.12,9,9,2024-11-18,2024-12-18,0.3316,4
+528,LäroMedia Bokhandel Örebro AB,6430,Böcker och läroböcker,Enhörna kommundel,1194484.95,384,175,2023-01-20,2026-10-07,0.0287,29
+529,Svevia AB (publ),6180,Asfaltbeläggningar (Investering),Järna kommundel,1192964.48,3,3,2026-08-06,2026-08-06,0.1705,16
+530,Meetly AB,7652,Konferenser och informationsträffar,Kommunstyrelsen,1184641.79,107,57,2023-10-25,2026-08-05,0.0633,34
+531,UNIT4 AB,7431,Anskaffning av licenser/applikationer,Kommunstyrelsen,1183664.39,9,9,2024-12-17,2025-03-21,0.0907,12
+532,Tieto Sweden AB,7433,Installation av IT-utrustning,Kommunstyrelsen,1182182.25,36,36,2023-02-09,2023-11-06,0.0174,28
+533,Liselott Lööf Entreprenad AB,7491,Övriga främmande tjänster,Tekniska nämnden,1182130.0,74,73,2023-01-18,2024-12-10,0.8969,8
+534,Kinnarps AB,6414,"Möbler, textilier, inredningar m m (förbrukningsinventarier)",Kommunstyrelsen,1178678.24,18,18,2023-02-01,2024-01-05,0.0257,24
+535,Martin & Servera Restauranghandel AB,6468,Övrigt förbrukningsmaterial,Utbildningsnämnden,1171902.37,918,905,2023-01-16,2026-10-07,0.0052,47
+536,Fastighets AB Bönpallen 3,6011,Hyra för verksamhetslokaler utan moms,Socialnämnd SK-IFO,1166982.0,34,23,2023-01-31,2026-09-28,0.9932,2
+537,Bygg- & Markplanering i Mariefred AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,1165623.31,15,15,2023-03-02,2024-07-11,0.0609,16
+538,Mekonomen BilLivet Södertälje AB,6600,Reparation och underhåll av maskiner och inventarier,Tekniska nämnden,1165309.42,280,280,2024-03-05,2025-01-13,0.8097,4
+539,Telge Fastigheter AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Järna kommundel,1159997.0,6,6,2023-12-19,2025-12-02,0.0003,89
+540,Orca Entreprenad AB,7453,Konsultarvoden,Tekniska nämnden,1157491.49,5,5,2025-11-06,2026-07-20,0.0499,20
+541,Johan´s Entreprenad Sion AB,6132,Vinterväghållning,Vårdinge kommundel,1156334.39,18,18,2023-04-05,2026-03-30,0.1338,4
+542,SVEAB Järnväg AB,6175,Byggkonsultationer (Investering),Järna kommundel,1147826.0,2,2,2024-08-01,2024-08-01,0.0349,3
+543,LEB System AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Tekniska nämnden,1147266.84,18,18,2023-02-17,2025-01-07,0.482,6
+544,Adlibris AB,6430,Böcker och läroböcker,Utbildningsnämnden,1142532.65,112,109,2023-01-12,2026-10-07,0.0975,11
+545,Thule Möbler AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Äldreomsorgsnämnden,1142389.0,10,10,2023-11-14,2026-01-08,0.6393,6
+546,Tengbomgruppen AB,6175,Byggkonsultationer (Investering),Tekniska nämnden,1139867.3,6,6,2026-02-02,2026-08-18,0.1174,2
+547,Saand Service & Omsorg AB,7654,"Föreläsare, personalutbildning",Äldreomsorgsnämnden,1139620.0,4,4,2024-01-17,2025-01-08,0.38,4
+548,Booky AB,7654,"Föreläsare, personalutbildning",Utbildningsnämnden,1139106.0,21,21,2024-02-16,2026-09-21,0.5759,9
+549,Telge Fastigheter AB,6159,Övriga reparationer och underhåll av fastigheter,Socialnämnd SK-IFO,1138168.34,63,60,2023-03-20,2026-10-07,0.0003,89
+550,Coop Sverige AB,6441,Livsmedel,Utbildningsnämnden,1127393.79,915,700,2023-01-12,2026-10-06,0.1121,32
+551,FORIA AB (publ),6130,"Yttre renhållning inkl sotning, återvinning",Tekniska nämnden,1127045.83,60,60,2023-04-10,2026-10-01,0.0534,34
+552,Specialfastigheter Sverige AB,6021,"Markhyror, arrenden",Tekniska nämnden,1125000.0,15,15,2023-03-01,2026-08-28,1.0,1
+553,Publizon AB,6431,E-böcker,Kultur-Fritidsnämnden,1120373.63,24,24,2024-03-13,2025-12-03,0.8901,4
+554,Advania Sverige AB,6412,Mobiltelefoner (Förbrukningsinventarier),Tekniska nämnden,1119098.02,48,46,2023-01-27,2024-01-03,0.0086,41
+555,Stockholms kommun,7491,Övriga främmande tjänster,Tekniska nämnden,1118500.0,6,6,2023-10-26,2025-12-08,0.2384,20
+556,Telge Nät AB,6230,Värme & kyla,Kultur-Fritidsnämnden,1117176.22,169,169,2023-01-31,2026-09-16,0.0137,42
+557,Meetly AB,7652,Konferenser och informationsträffar,Omsorgsnämnden,1116504.7,151,108,2023-11-10,2026-08-05,0.0596,34
+558,OneMed Sverige AB,6464,"Hygienartiklar (blöjor, toapapper våtservetter odyl)",Utbildningsnämnden,1111772.92,878,623,2023-01-18,2026-10-05,0.0294,25
+559,Kinnarps AB,6414,"Inköp av Möbler, textilier, inredningar m m (förbrukningsinventarier)",Kommunstyrelsen,1111585.32,44,43,2024-01-31,2026-09-21,0.0243,24
+560,Loxtore RFID Systems AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Äldreomsorgsnämnden,1110936.5,6,6,2023-07-06,2026-01-09,0.4296,20
+561,Tele2 Sverige AB,6812,Telefonitjänster,Äldreomsorgsnämnden,1109746.8,428,289,2023-01-13,2024-02-09,0.0543,22
+562,IT Consulting Network Nordic AB,7453,Konsultarvoden,Omsorgsnämnden,1105704.75,20,20,2023-02-07,2025-01-08,0.0149,11
+563,Atea Sverige AB,7431,Anskaffning av licenser/applikationer,Utbildningsnämnden,1103481.07,9,9,2023-05-02,2026-07-28,0.0085,31
+564,TäljeRevyn AB,7493,"Föreläsare, artister mfl (gager, arvoden till egna företagare)",Kultur-Fritidsnämnden,1103480.0,5,5,2023-02-21,2024-06-19,0.3512,4
+565,Norstedts Juridik AB,7431,Anskaffning av licenser/applikationer,Kommunstyrelsen,1102575.5,6,6,2023-06-26,2026-08-25,0.6676,6
+566,Jurek Rekrytering och Bemanning AB,7453,Konsultarvoden,Tekniska nämnden,1094800.0,7,7,2024-10-09,2025-04-07,0.3601,2
+567,Swecon Anläggningsmaskiner AB,6600,Reparation och underhåll av maskiner och inventarier,Tekniska nämnden,1085814.89,78,78,2023-01-27,2026-09-14,0.1675,5
+568,AU Utbildning AB,7453,Konsultarvoden,Äldreomsorgsnämnden,1082400.0,19,19,2025-01-23,2026-10-06,0.1038,4
+569,G:ssons El AB,6157,Elarbeten (mindre rep o u-håll fastgh o lokaler),Kultur-Fritidsnämnden,1081383.88,126,126,2023-01-24,2026-10-03,0.0528,41
+570,Procurator AB,6464,"Hygienartiklar (blöjor, toapapper våtservetter odyl)",Omsorgsnämnden,1074473.12,1759,886,2023-01-12,2026-10-02,0.0177,31
+571,Procurator AB,6468,Övrigt förbrukningsmaterial,Socialnämnd SK-IFO,1071686.18,920,512,2023-01-18,2026-10-07,0.0176,31
+572,Aebi Schmidt Sweden AB,6600,Reparation och underhåll av maskiner och inventarier,Tekniska nämnden,1071081.93,99,99,2023-01-24,2026-06-12,0.3,7
+573,E-Schakt Entreprenad AB,6152,Byggnadsarbeten (mindre rep o u-håll fastgh o lokaler),Tekniska nämnden,1070571.0,7,7,2026-06-02,2026-09-28,0.2064,3
+574,Precio Fishbone AB,7431,Anskaffning av licenser/applikationer,Kommunstyrelsen,1064312.5,29,25,2023-02-03,2025-07-19,0.1615,10
+575,Digital Interpretations Scandinavia AB,7492,Tolktjänster,Socialnämnd SK-IFO,1062328.65,87,84,2026-05-15,2026-10-05,0.8335,2
+576,Procurator AB,6464,"Hygienartiklar (blöjor, toapapper våtservetter odyl)",Järna kommundel,1060923.21,911,273,2023-01-16,2026-10-05,0.0175,31
+577,Järfälla Va- & Byggentreprenad AB,6172,Rivning och sanering,Tekniska nämnden,1058532.2,1,1,2026-03-30,2026-03-30,0.011,6
+578,Norconsult AB,6175,Byggkonsultationer (Investering),Tekniska nämnden,1057599.52,37,35,2023-01-23,2026-08-13,0.126,7
+579,TeknikAkademin Norden AB,7453,Konsultarvoden,Arbets- och näringslivsnämnden,1055750.0,17,17,2025-11-04,2026-06-23,1.0,1
+580,Orca Entreprenad AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Enhörna kommundel,1055000.0,3,3,2025-08-06,2025-11-04,0.0454,20
+581,Procurator AB,6450,"Laboratoriematerial, läkemedel och sjukvårdsartiklar",Äldreomsorgsnämnden,1053669.82,989,588,2023-01-12,2026-10-01,0.0173,31
+582,LP Byggentreprenad AB,6171,Byggnation (Investering),Kultur-Fritidsnämnden,1052457.97,12,12,2025-05-22,2026-05-05,0.2894,20
+583,Södertälje Science Park AB,7453,Konsultarvoden,Kommunstyrelsen,1050000.0,3,3,2025-01-07,2026-09-21,0.2953,5
+584,Bygg- & Markplanering i Mariefred AB,7491,Övriga främmande tjänster,Tekniska nämnden,1049301.0,35,35,2023-01-23,2024-08-12,0.0548,16
+585,OneMed Sverige AB,6480,"Arbetskläder, skyddskläder, skyddsmaterial",Omsorgsnämnden,1039179.56,305,150,2023-01-19,2026-09-11,0.0275,25
+586,Advania Sverige AB,4021,"Inköp datorer, skrivare, datorutrustning (Investering)",Utbildningsnämnden,1032389.73,18,18,2023-02-13,2026-06-26,0.0079,41
+587,Storsthlm,7436,Övriga administrativa tjänster,Utbildningsnämnden,1029112.0,1,1,2026-02-02,2026-02-02,0.07,11
+588,Martin & Servera Restauranghandel AB,6419,Övriga förbrukningsinventarier,Utbildningsnämnden,1024790.0,617,611,2023-01-13,2024-01-08,0.0046,47
+589,UNIT4 AB,7453,Konsultarvoden,Kommunstyrelsen,1023038.02,59,47,2023-04-27,2026-08-14,0.0784,12
+590,Fortum Markets AB,6210,"El, konsumtionsel",Kultur-Fritidsnämnden,1021654.55,233,231,2024-11-29,2026-01-16,0.1323,9
+591,Fem D Konsulterna AB,7453,Konsultarvoden,Tekniska nämnden,1019739.75,19,19,2023-10-06,2026-04-22,1.0,2
+592,Lantmännen ek för,7453,Konsultarvoden,Kassaföretaget,1018694.0,2,2,2024-04-15,2024-09-06,1.0,1
+593,Clockwork Skolbemanning & Rekrytering AB,7453,Konsultarvoden,Arbets- och näringslivsnämnden,1018250.0,27,27,2025-07-25,2026-10-06,0.9044,4
+594,KPA Pensionsförsäkring AB (publ),5633,Särskild löneskatt på avgiftsbestämd ålderspension,Kassaföretaget,1015434.0,2,2,2025-03-12,2026-03-13,0.1866,2
+595,Swedol AB,6480,"Arbetskläder, skyddskläder, skyddsmaterial",Äldreomsorgsnämnden,1011623.05,161,156,2023-03-24,2026-10-05,0.0545,53
+596,Depona AB,7453,Konsultarvoden,Kommunstyrelsen,1009750.5,1,1,2026-01-02,2026-01-02,1.0,1
+597,Visma PubliTech AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Omsorgsnämnden,1007774.0,13,13,2023-03-07,2024-12-04,0.0594,6
+598,Traktor Nord i Uppsala AB,4025,Inköp maskiner (Investering),Tekniska nämnden,1005500.0,2,2,2023-12-29,2026-06-22,0.9203,4
+599,InfraCom Connect AB,4021,"Inköp datorer, skrivare, datorutrustning (Investering)",Kultur-Fritidsnämnden,1003161.0,3,3,2023-03-28,2023-11-29,0.071,29
+600,BEESAB Bröderna Erikssons Entreprenad på Singö AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Tekniska nämnden,1002579.02,5,5,2024-11-05,2024-11-05,0.2772,4
+601,Meko Service Nordic AB,6600,Reparation och underhåll av maskiner och inventarier,Tekniska nämnden,1001548.15,240,235,2024-11-06,2026-08-25,0.4733,13
+602,Scania Sverige AB,6600,Reparation och underhåll av maskiner och inventarier,Utbildningsnämnden,1000480.34,213,213,2023-01-20,2026-10-05,0.1071,9
+603,Inredningshuset Södertörn AB /Kinnarps Södertörn AB,6414,"Inköp av Möbler, textilier, inredningar m m (förbrukningsinventarier)",Kommunstyrelsen,998695.35,15,15,2024-02-21,2024-06-07,0.076,14
+604,Kinnarps AB,6414,"Inköp av Möbler, textilier, inredningar m m (förbrukningsinventarier)",Järna kommundel,996917.94,20,18,2024-12-11,2026-09-28,0.0218,24
+605,OneMed Sverige AB,6480,"Arbetskläder, skyddskläder, skyddsmaterial",Äldreomsorgsnämnden,996910.24,178,40,2023-05-04,2026-10-05,0.0264,25
+606,Sokigo AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Tekniska nämnden,996112.0,17,16,2023-02-07,2025-01-12,0.1857,14
+607,Saltex AB,6187,Transporttjänst lastbil (Investering),Kultur-Fritidsnämnden,995662.5,2,2,2026-08-10,2026-08-10,0.0339,15
+608,Advania Sverige AB,6412,Inköp av Mobiltelefoner (Förbrukningsinventarier),Äldreomsorgsnämnden,995359.39,93,83,2024-01-17,2026-02-05,0.0077,41
+609,Martin & Servera Restauranghandel AB,6440,Livsmedel,Kultur-Fritidsnämnden,994601.47,308,304,2023-01-16,2023-12-18,0.0044,47
+610,"Bonus Copyright Access, ek. för.",6430,Böcker och läroböcker,Arbets- och näringslivsnämnden,992905.53,12,3,2024-02-13,2026-01-27,0.1515,3
+611,Telge  AB (I Södertälje),7430,Support- underhållsavgifter för applikationer (licensavgifter),Omsorgsnämnden,990000.0,2,2,2024-01-09,2024-07-23,0.0058,38
+612,Jiben AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Järna kommundel,988446.0,1,1,2023-09-25,2023-09-25,0.1709,5
+613,Lyreco Advantage Sweden AB,6468,Övrigt förbrukningsmaterial,Utbildningsnämnden,984430.31,989,555,2023-01-21,2026-10-07,0.0749,31
+614,Sydpoolen Actic AB,7497,"Studiebesök, kulturaktiviteter mm",Utbildningsnämnden,982325.0,16,16,2024-03-07,2026-04-28,0.3466,7
+615,Storsthlm,4641,Köp av huvudverksamhet från kommunförbund,Utbildningsnämnden,979846.0,1,1,2023-02-21,2023-02-21,0.0667,11
+616,Svensk e-identitet AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Kommunstyrelsen,978000.0,3,2,2026-04-09,2026-07-28,0.1832,5
+617,Lekolar AB,6468,Övrigt förbrukningsmaterial,Utbildningsnämnden,976840.9,456,302,2023-01-19,2026-10-01,0.0302,31
+618,Advania Sverige AB,6412,Inköp av Mobiltelefoner (Förbrukningsinventarier),Socialnämnd SK-IFO,972953.34,106,100,2024-01-29,2026-03-05,0.0075,41
+619,Telge Fastigheter AB,6014,Korttidshyra med moms (t ex tillfälliga möteslokaler),Hölö/Mörkö kommundel,972406.0,2,2,2023-03-29,2023-03-30,0.0003,89
+620,Söderhamns Entreprenad AB,6174,Elarbeten (Investering),Järna kommundel,971239.75,8,8,2023-08-29,2026-09-28,0.05,6
+621,IKEA Svenska Försäljnings AB,6414,"Inköp av Möbler, textilier, inredningar m m (förbrukningsinventarier)",Socialnämnd SK-IFO,970983.22,730,236,2024-01-22,2026-09-29,0.1046,27
+622,Precio Fishbone AB,7452,Data-/teknikkonsulter,Kommunstyrelsen,970134.5,32,25,2023-11-02,2026-10-07,0.1472,10
+623,Bro Underhåll & Service BUS AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,969408.27,3,3,2025-01-21,2025-05-08,0.2135,5
+624,Kinnarps AB,6414,"Möbler, textilier, inredningar m m (förbrukningsinventarier)",Utbildningsnämnden,966771.62,63,60,2023-01-17,2024-01-09,0.0211,24
+625,Schakt och transport i Sörmland Aktiebolag,4115,"VVS-, VA-material (Investering)",Tekniska nämnden,966493.0,2,2,2026-07-07,2026-07-07,0.1718,6
+626,MIAB AB,6131,Lokalvård,Kultur-Fritidsnämnden,965674.87,54,52,2023-02-21,2026-10-05,0.5246,12
+627,Atea Sverige AB,6412,Inköp av Mobiltelefoner (Förbrukningsinventarier),Socialnämnd SK-IFO,965394.5,33,33,2026-03-31,2026-09-21,0.0074,31
+628,Skolon AB,7431,Anskaffning av licenser/applikationer,Arbets- och näringslivsnämnden,952309.67,38,30,2024-01-23,2026-09-17,0.0312,15
+629,Swedol AB,6419,Inköp av Övriga förbrukningsinventarier,Tekniska nämnden,950831.08,230,229,2024-01-26,2026-10-05,0.0512,53
+630,Eveo AB,7656,Övriga kostnader (Utbildning av personal),Äldreomsorgsnämnden,943267.5,6,5,2025-07-31,2026-08-06,0.2936,4
+631,Securitas Sverige AB,7339,Övrig larm och bevakning,Socialnämnd SK-IFO,940138.44,60,58,2023-02-16,2026-09-10,0.0271,19
+632,Lestra Entrepenad Sverige AB,6180,Asfaltbeläggningar (Investering),Vårdinge kommundel,937456.0,4,4,2023-11-28,2024-12-16,0.0128,11
+633,Acceptus AB c/o WeWork,7453,Konsultarvoden,Äldreomsorgsnämnden,937290.0,7,7,2024-01-15,2024-11-05,0.4815,3
+634,LäroMedia Bokhandel Örebro AB,6430,Böcker och läroböcker,Hölö/Mörkö kommundel,936893.87,614,180,2023-01-23,2026-09-30,0.0225,29
+635,Hillstedts Sverige AB,6600,Reparation och underhåll av maskiner och inventarier,Tekniska nämnden,936494.0,217,161,2023-01-19,2026-09-30,0.7849,14
+636,Södertälje Taxi AB,7013,Taxi skolskjutsar,Socialnämnd SK-IFO,932518.84,53,53,2023-05-24,2026-10-07,0.0084,14
+637,Arstec AB,4110,Byggnads- och anläggningsmaterial (Investering),Tekniska nämnden,928955.75,35,34,2023-03-02,2026-08-24,0.8022,5
+638,Skandikon Administration AB,5196,Avgångsvederlag,Kassaföretaget,928506.0,44,44,2023-02-08,2026-09-03,0.001,8
+639,Ivarbo TT AB,6011,Hyra för verksamhetslokaler utan moms,Socialnämnd SK-IFO,927512.24,86,80,2023-01-19,2026-09-17,0.9719,5
+640,Roxx Communication Group AB,7453,Konsultarvoden,Kommunstyrelsen,926390.0,36,36,2023-01-20,2025-05-14,0.2833,18
+641,Telge  AB (I Södertälje),7010,Frakt och flytt av varor och inventarier,Kommunstyrelsen,925392.45,59,57,2023-03-06,2026-10-07,0.0054,38
+642,Tele2 Sverige AB,6812,Telefonitjänster,Socialnämnd SK-IFO,925343.29,420,264,2023-01-13,2024-11-26,0.0452,22
+643,Lekolar AB,6419,Inköp av Övriga förbrukningsinventarier,Utbildningsnämnden,924725.34,1970,494,2024-01-24,2026-10-07,0.0286,31
+644,Knowit Cybersecurity & Law AB,7453,Konsultarvoden,Kommunstyrelsen,922600.0,7,7,2025-01-27,2025-07-15,1.0,1
+645,Advania Sverige AB,6419,Inköp av Övriga förbrukningsinventarier,Kultur-Fritidsnämnden,922361.42,128,124,2024-02-01,2026-10-01,0.0071,41
+646,Bonliva AB,7511,"Vård och omsorg, (bemanningstjänster)",Äldreomsorgsnämnden,922333.65,73,72,2023-02-15,2026-08-18,0.6053,3
+647,Norconsult AB,7453,Konsultarvoden,Miljönämnden,920946.19,31,31,2023-01-17,2025-07-09,0.1097,7
+648,Green Deer AB,6600,Reparation och underhåll av maskiner och inventarier,Tekniska nämnden,920798.86,103,101,2023-05-17,2026-09-30,0.7514,5
+649,InfraCom Connect AB,6419,Övriga förbrukningsinventarier,Kultur-Fritidsnämnden,917327.2,37,37,2023-02-21,2024-01-02,0.0649,29
+650,Ivarsson Bostäder i Södertälje AB,6011,Hyra för verksamhetslokaler utan moms,Socialnämnd SK-IFO,911155.3,177,162,2023-01-16,2026-09-17,0.5934,5
+651,Telge Nät AB,6280,Vatten och avlopp,Kultur-Fritidsnämnden,910645.44,216,215,2023-01-31,2026-09-16,0.0112,42
+652,Inspektionen för Vård och Omsorg,7640,Offentliga avgifter och skatter,Äldreomsorgsnämnden,910000.0,1,1,2023-08-25,2023-08-25,0.7697,4
+653,ACTIC Sverige AB,7497,"Studiebesök, kulturaktiviteter mm",Utbildningsnämnden,909817.27,39,38,2023-02-15,2026-07-05,0.692,5
+654,Telge Fastigheter AB,6152,Byggnadsarbeten (mindre rep o u-håll fastgh o lokaler),Utbildningsnämnden,905800.0,67,61,2023-01-12,2026-10-05,0.0002,89
+655,Mhub SAAS AB Timecut,7221,Annonsering,Stadsbyggnadsnämnden,904973.56,127,117,2023-02-13,2026-08-14,0.9455,3
+656,AB Sjömaskiner i Trosa,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,899753.0,2,2,2023-06-27,2024-06-04,1.0,1
+657,Ensolution AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Omsorgsnämnden,899016.0,6,6,2023-02-07,2024-04-18,0.4433,6
+658,Telge  AB (I Södertälje),7491,Övriga främmande tjänster,Arbets- och näringslivsnämnden,898922.0,4,4,2024-11-11,2025-10-23,0.0052,38
+659,Svensk Storköksservice AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Utbildningsnämnden,898131.2,5,3,2023-07-04,2024-11-21,0.4728,7
+660,Danfo AB,6321,Operationell leasing/hyra möbler och inredning,Tekniska nämnden,896317.25,24,15,2023-03-07,2026-09-04,1.0,1
+661,Svensk e-identitet AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Kommunstyrelsen,894585.06,43,43,2023-02-09,2024-06-24,0.1676,5
+662,Stockholms kommun,7496,Trygghetslarm,Äldreomsorgsnämnden,894399.17,6,3,2023-04-06,2025-04-02,0.1906,20
+663,Senior Life AB,7222,Rekryteringsannonser,Omsorgsnämnden,892000.0,56,56,2023-02-07,2026-10-02,0.9773,5
+664,Spindelfin AB,7453,Konsultarvoden,Arbets- och näringslivsnämnden,890820.0,17,17,2025-01-13,2026-04-23,0.5515,4
+665,Telge Fastigheter AB,6016,Hyra av garage/parkeringsplats med moms,Socialnämnd SK-IFO,890263.2,472,472,2023-01-13,2026-09-25,0.0002,89
+666,Axiell Sverige AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Kultur-Fritidsnämnden,889936.41,15,15,2023-03-24,2024-12-06,0.4057,10
+667,Mashie FoodTech Solutions AB,7431,Anskaffning av licenser/applikationer,Utbildningsnämnden,888605.37,30,30,2023-07-17,2026-09-15,0.5644,3
+668,ius innovation AB,4110,Byggnads- och anläggningsmaterial (Investering),Tekniska nämnden,887917.0,5,5,2025-11-19,2026-01-27,0.9724,3
+669,Advokatfirman Glimstedt Jönköping AB,7451,Advokat och rättegångskostnader (konsultkostnader),Kommunstyrelsen,886430.97,26,26,2023-09-22,2024-11-25,0.4399,2
+670,Wasa Kredit AB,6321,Operationell leasing/hyra möbler och inredning,Utbildningsnämnden,886347.75,86,55,2023-01-27,2026-08-05,0.5247,11
+671,FÖRENINGEN SAMBRUK,7432,Datadrift,Kommunstyrelsen,881711.0,40,35,2024-07-03,2026-09-30,0.15,10
+672,Stiftelsen Johannesdalsinitiativet,7656,Övriga kostnader (Utbildning av personal),Utbildningsnämnden,876000.0,2,2,2023-10-12,2023-10-30,1.0,1
+673,Tälje Mark AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Tekniska nämnden,873156.0,6,6,2023-09-06,2024-06-07,0.1608,2
+674,WSP Sverige AB,7453,Konsultarvoden,Kassaföretaget,872934.4,21,17,2023-02-09,2024-09-26,0.0978,7
+675,Telge Fastigheter AB,7496,Trygghetslarm,Äldreomsorgsnämnden,871403.0,6,6,2025-12-19,2026-01-08,0.0002,89
+676,Vinterväghållning,4643,Interna köp av huvudverksamhet,Järna kommundel,861673.0,1,1,2026-04-28,2026-04-28,0.6416,2
+677,Infracontrol AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Tekniska nämnden,860903.9,38,31,2025-01-28,2026-10-02,0.5514,4
+678,Saltex AB,6463,Hobby lekmateriel & idrott,Vårdinge kommundel,860050.0,1,1,2025-08-18,2025-08-18,0.0293,15
+679,Södertälje Guldsmedsaffär AB,7112,Intern representation,Kommunstyrelsen,860000.0,4,4,2023-04-21,2026-04-20,0.9893,1
+680,Psykologpartners W & W AB,7652,Konferenser och informationsträffar,Socialnämnd SK-IFO,856900.0,1,1,2024-02-12,2024-02-12,0.0969,14
+681,OneMed Sverige AB,6450,"Laboratoriematerial, läkemedel och sjukvårdsartiklar",Utbildningsnämnden,854037.97,1252,637,2023-01-16,2026-10-08,0.0226,25
+682,Advania Sverige AB,6412,Inköp av Mobiltelefoner (Förbrukningsinventarier),Tekniska nämnden,853175.19,117,112,2024-02-05,2026-03-09,0.0066,41
+683,Fortum Markets AB,6210,"El, konsumtionsel",Järna kommundel,848193.82,66,65,2024-11-26,2026-02-05,0.1098,9
+684,Leaseright Kommanditbolag,7436,Övriga administrativa tjänster,Kommunstyrelsen,846058.0,45,45,2023-02-03,2026-10-05,1.0,1
+685,Inhouse AB,7519,Övriga bemanningstjänster,Kommunstyrelsen,844526.25,10,10,2025-02-27,2025-10-20,0.1408,4
+686,Lantmäteriet,7430,Support- underhållsavgifter för applikationer (licensavgifter),Stadsbyggnadsnämnden,841900.0,2,2,2023-02-06,2024-02-20,0.3063,8
+687,Bröderna Hanssons i Göteborg export AB,6441,Livsmedel,Utbildningsnämnden,841582.94,290,290,2023-12-14,2025-06-27,0.3077,5
+688,Neolar AB,6174,Elarbeten (Investering),Järna kommundel,840000.0,3,3,2024-09-23,2024-11-07,1.0,1
+689,Procurator AB,6464,"Hygienartiklar (blöjor, toapapper våtservetter odyl)",Hölö/Mörkö kommundel,839806.13,508,171,2023-01-19,2026-10-05,0.0138,31
+690,Advania Sverige AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Kommunstyrelsen,839479.81,5,5,2023-02-09,2025-01-08,0.0065,41
+691,Etac Sverige AB,4114,Övrigt anläggnings och underhållsmaterial (Investering),Äldreomsorgsnämnden,836804.0,1,1,2023-05-22,2023-05-22,0.159,20
+692,Antura AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Tekniska nämnden,836050.0,12,12,2025-02-04,2026-08-21,0.4938,2
+693,Norconsult AB,7453,Konsultarvoden,Tekniska nämnden,834045.8,42,42,2023-01-31,2026-01-23,0.0993,7
+694,Dedicare Sverige AB,7511,"Vård och omsorg, (bemanningstjänster)",Utbildningsnämnden,832066.1,8,8,2025-12-03,2026-06-23,0.2302,5
+695,Procurator AB,6468,Övrigt förbrukningsmaterial,Järna kommundel,831266.89,502,245,2023-01-16,2026-10-05,0.0137,31
+696,Rengörare Näslund AB,6131,Lokalvård,Kultur-Fritidsnämnden,830992.59,157,149,2023-05-05,2026-09-18,0.3953,9
+697,JM AB,6175,Byggkonsultationer (Investering),Tekniska nämnden,829656.0,2,2,2026-01-08,2026-02-16,0.0512,3
+698,Antura AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Tekniska nämnden,827670.0,29,29,2023-02-01,2024-12-04,0.4888,2
+699,Telge Fastigheter AB,6191,"Övriga fastighetskostnader tex radonmätning, vattenprovtagning",Tekniska nämnden,825729.84,20,16,2024-06-05,2026-09-15,0.0002,89
+700,Advania Sverige AB,4021,"Inköp datorer, skrivare, datorutrustning (Investering)",Järna kommundel,824382.0,6,6,2025-03-31,2025-12-16,0.0063,41
+701,Swedol AB,6480,"Arbetskläder, skyddskläder, skyddsmaterial",Kultur-Fritidsnämnden,817439.04,292,291,2023-01-24,2026-09-30,0.0441,53
+702,Telge Fastigheter AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Socialnämnd SK-IFO,813190.0,3,3,2023-12-22,2025-01-08,0.0002,89
+703,BTJ Sverige AB,6430,Böcker och läroböcker,Kultur-Fritidsnämnden,813161.18,502,447,2023-01-17,2026-09-28,0.1743,14
+704,Sodexo AB,6310,Operationell leasing/hyra maskiner,Äldreomsorgsnämnden,812807.99,202,63,2023-12-06,2026-03-27,0.0235,25
+705,Edsvikens El AB,6159,Övriga reparationer och underhåll av fastigheter,Tekniska nämnden,808496.0,9,9,2023-09-26,2026-03-30,0.3999,20
+706,Car Rental i Södertälje AB,6951,"Korttidshyra personbilar (50% momsavdrag) ex MABI, Car Rental",Äldreomsorgsnämnden,808436.21,84,83,2023-01-19,2026-07-28,0.8765,10
+707,Sigma Civil AB,7453,Konsultarvoden,Kassaföretaget,802578.5,31,28,2023-03-10,2024-09-06,0.2917,3
+708,Roxx Communication Group AB,6550,Trycksaker,Kommunstyrelsen,800148.0,30,30,2023-03-21,2025-05-28,0.2447,18
+709,Bonnier News Local AB,7491,Övriga främmande tjänster,Kultur-Fritidsnämnden,800000.0,3,2,2025-03-06,2026-03-31,0.3291,7
+710,Unisport Sverige AB,6466,"Järn, trä, el materiel, färger, kemisk/tekniska produkter",Järna kommundel,799744.47,8,7,2023-04-05,2026-07-02,0.0633,22
+711,LEB System AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Tekniska nämnden,798253.3,14,13,2025-03-26,2026-10-07,0.3353,6
+712,Telge Fastigheter AB,6174,Elarbeten (Investering),Kultur-Fritidsnämnden,795621.0,2,2,2023-12-22,2024-12-30,0.0002,89
+713,Pulsen Omsorg AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Omsorgsnämnden,789700.47,30,30,2023-03-07,2025-01-13,0.0329,11
+714,Blinkfyrar AB,6466,"Järn, trä, el materiel, färger, kemisk/tekniska produkter",Tekniska nämnden,787006.97,26,26,2023-02-13,2026-10-06,0.3966,10
+715,BEESAB Bröderna Erikssons Entreprenad på Singö AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,786733.6,2,2,2024-09-30,2024-10-10,0.2175,4
+716,Prenax AB,6432,Facklitteratur och tidningar,Kultur-Fritidsnämnden,786663.43,61,47,2024-01-31,2026-07-02,0.4383,5
+717,Telge Tillväxt AB,7453,Konsultarvoden,Utbildningsnämnden,784857.0,25,21,2023-01-16,2024-12-13,0.0465,45
+718,Svarking AB,7453,Konsultarvoden,Stadsbyggnadsnämnden,780140.0,4,4,2023-02-24,2023-04-24,1.0,1
+719,Atea Sverige AB,6412,Inköp av Mobiltelefoner (Förbrukningsinventarier),Utbildningsnämnden,778885.0,74,51,2026-03-24,2026-10-06,0.006,31
+720,One Nordic AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Tekniska nämnden,775912.26,75,75,2023-10-20,2024-12-06,0.2106,6
+721,Kommanditbolaget Maren,7453,Konsultarvoden,Tekniska nämnden,775222.5,1,1,2024-06-05,2024-06-05,0.9933,3
+722,Acceptus AB c/o WeWork,7511,"Vård och omsorg, (bemanningstjänster)",Äldreomsorgsnämnden,770480.0,6,6,2023-01-30,2024-02-13,0.3958,3
+723,NT Skolmateriel AB,6463,Hobby lekmateriel & idrott,Utbildningsnämnden,769618.42,1,1,2025-12-22,2025-12-22,0.2585,6
+724,Coaching & Motivation Scandinavia AB,7651,Avgifter kurser,Socialnämnd SK-IFO,769270.0,22,22,2023-02-17,2026-08-31,0.5151,10
+725,Södertörns Brandförsvarsförbund,7334,Larmabonnemang,Socialnämnd SK-IFO,768680.0,49,49,2023-08-30,2026-07-17,0.0106,29
+726,Telge Nät AB,6173,VVS-arbeten (Investering),Tekniska nämnden,764614.74,9,9,2023-01-31,2025-03-06,0.0094,42
+727,Ensolution AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Omsorgsnämnden,762550.0,5,5,2025-02-17,2026-04-29,0.376,6
+728,Månsbro Kontorscenter AB,6464,"Hygienartiklar (blöjor, toapapper våtservetter odyl)",Kultur-Fritidsnämnden,754657.91,30,30,2023-02-07,2025-02-06,0.7522,17
+729,Bisnode Sverige AB / Dun & Bradstreet Sweden AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Socialnämnd SK-IFO,753911.55,53,24,2023-02-07,2025-01-07,0.4135,6
+730,Stockholms Stadsbyggare Entreprenad AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Miljönämnden,751697.88,6,6,2023-01-17,2026-01-20,0.1137,29
+731,Telge Tillväxt AB,7010,Frakt och flytt av varor och inventarier,Utbildningsnämnden,749602.35,124,124,2023-02-15,2026-09-28,0.0444,45
+732,Arla Foods AB,6441,Livsmedel,Järna kommundel,748737.11,395,395,2024-01-12,2026-10-02,0.0567,3
+733,Teneliusgruppen AB,6600,Reparation och underhåll av maskiner och inventarier,Tekniska nämnden,747134.39,250,212,2023-02-06,2026-09-26,0.7793,14
+734,Ida Infront AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Kommunstyrelsen,746537.66,29,29,2023-01-25,2024-12-13,0.4888,6
+735,Agito Sverige AB,7511,"Vård och omsorg, (bemanningstjänster)",Äldreomsorgsnämnden,746481.01,65,64,2023-01-16,2024-03-08,0.9866,2
+736,Unisport Sverige AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Kultur-Fritidsnämnden,745367.15,3,3,2024-09-06,2026-08-27,0.059,22
+737,Miljöpalatset AB,6159,Övriga reparationer och underhåll av fastigheter,Socialnämnd SK-IFO,743811.55,93,93,2023-05-04,2026-07-15,0.3673,10
+738,Unisport Sverige AB,4110,Byggnads- och anläggningsmaterial (Investering),Kultur-Fritidsnämnden,742500.0,2,2,2023-10-28,2023-11-20,0.0588,22
+739,Bonnier News Local AB,7233,"Reklam och marknadsföringsåtgärder, sponsring",Kultur-Fritidsnämnden,735416.0,180,180,2023-01-19,2026-09-22,0.3025,7
+740,Tele2 Sverige AB,6811,Datakommunikation/Bredband,Kommunstyrelsen,731228.12,36,36,2023-02-09,2026-09-30,0.0358,22
+741,Umeå Release Finans AB,6310,Operationell leasing/hyra maskiner,Kultur-Fritidsnämnden,731124.73,54,52,2023-01-19,2026-09-18,0.7629,7
+742,FORIA AB (publ),6014,Korttidshyra med moms (t ex tillfälliga möteslokaler),Tekniska nämnden,729540.0,5,5,2023-06-12,2026-06-24,0.0345,34
+743,GOTHIA FORTBILDNING AB,7654,"Föreläsare, personalutbildning",Utbildningsnämnden,729268.0,5,5,2023-08-16,2025-09-29,0.7383,6
+744,Södertörns Brandförsvarsförbund,6812,Telefonitjänster,Kommunstyrelsen,729042.12,18,18,2023-02-10,2026-09-28,0.0101,29
+745,[Kan inneh?lla personuppgifter],7430,Support- underhållsavgifter för applikationer (licensavgifter),Kommunstyrelsen,728039.38,16,16,2023-02-24,2024-11-04,0.0817,49
+746,Martin & Servera Restauranghandel AB,6440,Livsmedel,Vårdinge kommundel,727188.93,98,97,2023-01-17,2023-12-18,0.0032,47
+747,SYSTRA AB,7453,Konsultarvoden,Stadsbyggnadsnämnden,726142.0,26,26,2023-01-24,2025-10-14,0.1238,3
+748,Projektledarteam1 AB,7510,Administrativa tjänster (bemanningstjänster),Tekniska nämnden,722300.0,6,6,2026-06-05,2026-09-07,0.3055,2
+749,Broddson AB,4025,Inköp maskiner (Investering),Tekniska nämnden,722200.0,2,2,2023-05-03,2023-05-03,0.7839,4
+750,STATISTISKA CENTRALBYRÅN,7436,Övriga administrativa tjänster,Kommunstyrelsen,720400.0,65,65,2023-06-12,2026-05-28,0.65,7
+751,Saltex AB,4114,Övrigt anläggnings och underhållsmaterial (Investering),Kultur-Fritidsnämnden,720045.75,3,3,2025-08-22,2026-09-03,0.0245,15
+752,ABet Styrhytten,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Miljönämnden,719866.6,4,4,2024-10-04,2025-05-14,0.0917,9
+753,Axiell Media AB,6430,Böcker och läroböcker,Kultur-Fritidsnämnden,719780.92,6,5,2023-02-22,2024-01-10,0.9242,2
+754,[innehåller personuppgifter],7453,Konsultarvoden,Kultur-Fritidsnämnden,718660.0,7,7,2026-06-10,2026-07-28,0.0926,92
+755,Tieto Sweden AB,6320,Operationell leasing/hyra IT-utrustning,Socialnämnd SK-IFO,718064.25,309,263,2023-01-13,2024-01-09,0.0106,28
+756,Advania Sverige AB,6412,Inköp av Mobiltelefoner (Förbrukningsinventarier),Kommunstyrelsen,717530.9,87,79,2024-01-18,2026-03-12,0.0055,41
+757,Lekolar AB,6463,Hobby lekmateriel & idrott,Järna kommundel,716347.44,570,347,2023-01-17,2026-10-07,0.0222,31
+758,Meetly AB,7112,Intern representation,Utbildningsnämnden,714923.49,58,38,2023-11-13,2026-08-07,0.0382,34
+759,Hidden in Grains AB,7453,Konsultarvoden,Kommunstyrelsen,714840.68,11,11,2023-02-01,2023-12-18,0.8115,3
+760,Advania Sverige AB,6412,Mobiltelefoner (Förbrukningsinventarier),Kommunstyrelsen,713836.41,122,119,2023-01-20,2024-01-05,0.0055,41
+761,Securitas Direct Sverige AB,7334,Larmabonnemang,Kommunstyrelsen,712023.68,94,94,2023-01-30,2026-09-28,0.8842,3
+762,Lingmerths Resebyrå AB,7054,"Hotell och logi, Sverige, anställda och förtroendevalda",Socialnämnd SK-IFO,711101.64,339,274,2023-01-18,2025-06-09,0.1401,37
+763,TEXTILHUSET SWELOGENT HANDELSBOLAG,6463,Hobby lekmateriel & idrott,Utbildningsnämnden,710639.46,138,109,2023-01-17,2026-09-30,0.3799,15
+764,Telge  AB (I Södertälje),7010,Frakt och flytt av varor och inventarier,Kultur-Fritidsnämnden,704125.19,65,65,2023-02-28,2026-08-31,0.0041,38
+765,Rekal Svenska AB,6465,Rengöringsmateriel,Äldreomsorgsnämnden,700655.0,498,282,2023-01-14,2026-09-30,0.1184,15
+766,Danfors&Co AB,6152,Byggnadsarbeten (mindre rep o u-håll fastgh o lokaler),Tekniska nämnden,700000.0,1,1,2025-08-19,2025-08-19,0.8534,3
+767,Magnus PG Josephson AB,7453,Konsultarvoden,Kommunstyrelsen,700000.0,5,5,2025-10-29,2025-12-10,1.0,1
+768,STIFTELSEN BIODYNAMISKA PRODUKTER,7453,Konsultarvoden,Kommunstyrelsen,700000.0,1,1,2026-06-15,2026-06-15,0.3746,6
+769,Byggkollektivet i Stockholm AB,6171,Byggnation (Investering),Tekniska nämnden,699930.03,3,3,2024-11-08,2025-01-13,1.0,1
+770,L V R Lindings VåtmarksRestaurering AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Miljönämnden,698800.0,1,1,2024-12-20,2024-12-20,1.0,1
+771,Lööfs Gasol AB,6419,Inköp av Övriga förbrukningsinventarier,Kommunstyrelsen,695300.0,1,1,2025-12-16,2025-12-16,1.0,1
+772,SGV Bygg AB,6171,Byggnation (Investering),Kultur-Fritidsnämnden,694796.41,5,5,2024-02-23,2024-03-28,0.1341,24
+773,Telge Bostäder AB,6011,Hyra för verksamhetslokaler utan moms,Utbildningsnämnden,694331.0,149,149,2023-01-30,2026-09-21,0.0177,28
+774,Samhall AB,6650,Reparation och underhåll av förbrukningsinventarier,Äldreomsorgsnämnden,693237.54,203,194,2023-02-09,2026-03-05,0.9625,5
+775,Lyreco Advantage Sweden AB,6510,Kontorsmaterial,Äldreomsorgsnämnden,692691.65,3237,1160,2023-01-12,2026-10-06,0.0527,31
+776,AU Utbildning AB,7656,Övriga kostnader (Utbildning av personal),Äldreomsorgsnämnden,690229.0,4,4,2025-01-23,2026-02-24,0.0662,4
+777,Ekologigruppen Ekoplan AB,7453,Konsultarvoden,Stadsbyggnadsnämnden,689408.54,38,38,2023-01-31,2026-07-01,0.534,2
+778,Telge Återvinning AB,6130,"Yttre renhållning inkl sotning, återvinning",Utbildningsnämnden,689238.53,273,250,2023-01-17,2026-09-21,0.0327,36
+779,Kompetensutvecklingsinstitutet Sverige AB,7651,Avgifter kurser,Omsorgsnämnden,686350.0,9,9,2024-05-03,2026-01-27,0.3354,3
+780,Pontarius AB,7453,Konsultarvoden,Järna kommundel,685578.2,37,37,2024-01-04,2026-08-18,0.0541,14
+781,LäroMedia Bokhandel Örebro AB,6430,Böcker och läroböcker,Arbets- och näringslivsnämnden,685451.14,133,92,2024-01-19,2026-10-06,0.0165,29
+782,Parlametric AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Kommunstyrelsen,684000.0,2,2,2025-09-04,2026-03-19,0.8334,4
+783,SVEAB Järnväg AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Järna kommundel,683995.2,6,6,2024-12-16,2025-01-02,0.0208,3
+784,Södertälje kommun,6011,Hyra för verksamhetslokaler utan moms,Hölö/Mörkö kommundel,683515.26,3,3,2023-12-20,2026-01-13,0.0595,62
+785,[inneh?ller personuppgifter],7453,Konsultarvoden,Arbets- och näringslivsnämnden,682115.36,7,7,2024-05-20,2025-01-13,0.058,96
+786,Wiktorson Hjälpmedel AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Omsorgsnämnden,681980.0,4,2,2024-01-04,2024-01-04,0.2466,22
+787,TerraTec Sweden AB,7431,Anskaffning av licenser/applikationer,Stadsbyggnadsnämnden,680675.0,3,3,2023-12-18,2024-01-10,1.0,1
+788,Telge Tillväxt AB,7454,"Handledning, extern konsulthandledare",Tekniska nämnden,679874.0,1,1,2026-09-18,2026-09-18,0.0403,45
+789,Beijer Byggmaterial AB,6466,"Järn, trä, el materiel, färger, kemisk/tekniska produkter",Tekniska nämnden,679083.27,369,363,2023-01-13,2026-10-07,0.4701,22
+790,Tenant & Partner AB,7453,Konsultarvoden,Kommunstyrelsen,675000.0,9,9,2023-02-06,2023-12-30,1.0,1
+791,Almedahls Alingsås AB,6480,"Arbetskläder, skyddskläder, skyddsmaterial",Omsorgsnämnden,674484.54,642,307,2023-01-13,2026-10-07,0.1423,12
+792,FORSMAN TEMA MARKMILJÖ AB,7453,Konsultarvoden,Miljönämnden,672460.0,8,7,2025-07-09,2026-07-09,1.0,1
+793,Mashie FoodTech Solutions AB,7431,Anskaffning av licenser/applikationer,Äldreomsorgsnämnden,670049.11,31,31,2023-01-17,2026-09-15,0.4256,3
+794,Menigo Foodservice AB,6441,Livsmedel,Vårdinge kommundel,670019.72,217,215,2025-11-26,2026-10-07,0.01,25
+795,Allytec AB,6450,"Laboratoriematerial, läkemedel och sjukvårdsartiklar",Äldreomsorgsnämnden,670000.0,1,1,2023-12-07,2023-12-07,0.9011,4
+796,Psykoterapigruppen Orion AB,7454,"Handledning, extern konsulthandledare",Socialnämnd SK-IFO,666187.25,168,168,2023-01-17,2026-09-10,0.6486,1
+797,Advania Sverige AB,6413,"Inköp av Datorer, skrivare och tillbehör - (förbrukningsinventarier)",Järna kommundel,661780.41,64,64,2024-03-04,2026-08-17,0.0051,41
+798,FORIA AB (publ),6182,VA-ledningstjänster (Investering),Tekniska nämnden,661039.41,39,39,2023-01-19,2026-10-06,0.0313,34
+799,B & M Systemutveckling AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Tekniska nämnden,660750.0,7,7,2025-04-02,2026-10-05,0.464,5
+800,Telia Sverige AB,6812,Telefonitjänster,Äldreomsorgsnämnden,659645.16,1046,1017,2023-01-14,2026-10-06,0.3851,19
+801,[inneh?ller personuppgifter],4026,Inköp konst (Investering),Kultur-Fritidsnämnden,659040.0,3,3,2024-01-04,2024-12-05,0.056,96
+802,Ernst & Young AB,7453,Konsultarvoden,Kommunstyrelsen,655664.0,3,3,2024-02-07,2024-08-08,0.0686,2
+803,Vinstaverksta´n AB,6600,Reparation och underhåll av maskiner och inventarier,Kultur-Fritidsnämnden,655158.39,55,55,2023-01-30,2026-09-25,0.9777,2
+804,G:ssons El AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Tekniska nämnden,652780.37,26,26,2023-02-06,2026-07-07,0.0319,41
+805,BERGKVARABUSS AB,7015,Buss Badresor,Utbildningsnämnden,652748.0,126,125,2023-02-01,2026-10-07,0.4486,6
+806,Micro Data Skandinavien AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Kommunstyrelsen,652300.05,20,20,2025-02-07,2026-09-03,0.5003,2
+807,Lekolar AB,6510,Kontorsmaterial,Utbildningsnämnden,650500.39,549,338,2023-01-20,2026-10-06,0.0201,31
+808,Grafikkvinnan AB,6175,Byggkonsultationer (Investering),Tekniska nämnden,648094.92,10,9,2023-05-04,2023-12-18,0.8546,3
+809,NCC Industry AB,6180,Asfaltbeläggningar (Investering),Hölö/Mörkö kommundel,647991.0,2,2,2023-10-02,2025-09-04,0.0093,14
+810,Procurator AB,6464,"Hygienartiklar (blöjor, toapapper våtservetter odyl)",Socialnämnd SK-IFO,647133.94,470,252,2023-01-18,2026-10-07,0.0107,31
+811,Sundhpartner AB,7454,"Handledning, extern konsulthandledare",Äldreomsorgsnämnden,646398.0,38,38,2023-02-13,2026-09-21,0.7709,4
+812,Precio Fishbone AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Kommunstyrelsen,646365.0,15,15,2025-02-27,2026-03-06,0.0981,10
+813,Inredningshuset Södertörn AB /Kinnarps Södertörn AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Socialnämnd SK-IFO,643887.98,5,5,2023-06-05,2024-05-17,0.049,14
+814,ABet Gårdscisterner (ABG),4025,Inköp maskiner (Investering),Tekniska nämnden,643785.0,1,1,2026-03-18,2026-03-18,1.0,1
+815,Atea Sverige AB,6412,Inköp av Mobiltelefoner (Förbrukningsinventarier),Omsorgsnämnden,642901.0,30,29,2026-03-30,2026-10-06,0.0049,31
+816,Kontigo Care AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Socialnämnd SK-IFO,642807.22,18,18,2025-03-13,2026-09-21,0.4759,2
+817,SGV Bygg AB,6159,Övriga reparationer och underhåll av fastigheter,Tekniska nämnden,642658.91,7,7,2025-01-07,2026-08-27,0.124,24
+818,Coaching & Motivation Scandinavia AB,7654,"Föreläsare, personalutbildning",Socialnämnd SK-IFO,641325.0,13,13,2024-11-21,2026-05-27,0.4294,10
+819,Micro Data Skandinavien AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Kommunstyrelsen,641000.0,11,11,2024-02-07,2025-01-09,0.4917,2
+820,ÅF-Infrastructure AB,7453,Konsultarvoden,Stadsbyggnadsnämnden,639941.0,19,19,2023-03-07,2026-08-06,0.342,4
+821,BJÖRKS BUSSTRAFIK HANDELSBOLAG,7016,Buss Skolskjutsar,Utbildningsnämnden,639447.52,68,53,2023-10-03,2026-09-22,0.2752,15
+822,Fujitsu Sweden AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Kommunstyrelsen,636004.5,49,30,2025-01-29,2026-10-07,0.005,32
+823,Reflex Arkitekter AB,7453,Konsultarvoden,Kommunstyrelsen,629700.0,7,7,2023-02-28,2023-07-10,1.0,1
+824,Roux Healthcare AB,6600,Reparation och underhåll av maskiner och inventarier,Äldreomsorgsnämnden,628319.93,250,184,2023-01-12,2026-10-02,0.4483,11
+825,Telge Fastigheter AB,6600,Reparation och underhåll av maskiner och inventarier,Äldreomsorgsnämnden,627374.0,51,48,2023-02-15,2026-09-11,0.0002,89
+826,Varsego Sverige AB,6441,Livsmedel,Utbildningsnämnden,626695.42,147,141,2023-02-15,2026-10-06,0.9054,7
+827,Procurator AB,6468,Övrigt förbrukningsmaterial,Omsorgsnämnden,625974.26,1209,743,2023-01-12,2026-10-02,0.0103,31
+828,G:ssons El AB,4112,El-material (Investering),Tekniska nämnden,623439.06,10,10,2023-05-08,2026-06-04,0.0305,41
+829,Advania Sverige AB,6414,"Inköp av Möbler, textilier, inredningar m m (förbrukningsinventarier)",Utbildningsnämnden,623341.02,18,18,2024-10-16,2026-04-21,0.0048,41
+830,BTJ Sverige AB,6430,Böcker och läroböcker,Utbildningsnämnden,622803.46,28,27,2023-01-20,2026-01-29,0.1335,14
+831,AJ Produkter AB,6414,"Möbler, textilier, inredningar m m (förbrukningsinventarier)",Utbildningsnämnden,622456.12,25,21,2023-02-21,2024-01-05,0.2887,16
+832,Coop Butiker & Stormarknader AB,6441,Livsmedel,Kultur-Fritidsnämnden,622406.09,454,316,2024-01-05,2026-10-06,0.0898,48
+833,Swedlock AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Äldreomsorgsnämnden,621756.0,21,21,2025-02-05,2026-09-28,0.0471,9
+834,AddSecure Smart Rescue Nordic AB,7339,Övrig larm och bevakning,Socialnämnd SK-IFO,621350.13,30,27,2023-01-23,2023-09-07,0.515,12
+835,Geografisk Information,5811,Kostnadsfördelning timmar i investeringsprojekt,Stadsbyggnadsnämnden,620800.0,1,1,2023-05-05,2023-05-05,1.0,1
+836,Ivarsson Bostäder i Södertälje AB,6011,Hyra för verksamhetslokaler utan moms,Omsorgsnämnden,620183.75,96,96,2023-02-06,2026-10-02,0.4039,5
+837,Geelmuyden.Kiese AB,7519,Övriga bemanningstjänster,Kommunstyrelsen,615500.0,9,9,2025-10-31,2026-06-22,0.186,14
+838,Rejlers Sverige AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,614836.98,11,9,2024-11-12,2025-09-03,0.095,9
+839,Lestra Entrepenad Sverige AB,6180,Asfaltbeläggningar (Investering),Enhörna kommundel,614320.0,1,1,2025-08-28,2025-08-28,0.0084,11
+840,Bygg- & Markplanering i Mariefred AB,6130,"Yttre renhållning inkl sotning, återvinning",Tekniska nämnden,614320.0,1,1,2023-12-15,2023-12-15,0.0321,16
+841,Etac Sverige AB,6450,"Laboratoriematerial, läkemedel och sjukvårdsartiklar",Äldreomsorgsnämnden,613974.2,358,284,2023-01-16,2026-10-01,0.1167,20
+842,Advania Sverige AB,6412,Mobiltelefoner (Förbrukningsinventarier),Äldreomsorgsnämnden,613305.03,107,107,2023-01-30,2024-01-02,0.0047,41
+843,Akvarie-Leasing AB,6321,Operationell leasing/hyra möbler och inredning,Äldreomsorgsnämnden,613275.22,187,164,2023-02-03,2026-10-07,0.7281,8
+844,InExchange Factorum AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Kommunstyrelsen,613073.01,24,24,2023-02-06,2025-01-05,0.5058,1
+845,FÖRENINGEN SVENSKA TONSÄTTARES INTERNATIONELLA M,7612,"Avgifter,  tillsynsavgifter, betalning grundad på taxa o dyl",Kommunstyrelsen,611644.0,2,2,2023-11-27,2024-12-05,0.5037,6
+846,Berendsen Textil Service AB,6321,Operationell leasing/hyra möbler och inredning,Kultur-Fritidsnämnden,611438.98,879,853,2023-02-03,2026-10-05,0.1644,21
+847,CORECODE International Kommanditbolag,7654,"Föreläsare, personalutbildning",Omsorgsnämnden,609683.38,21,20,2023-04-12,2024-10-17,0.8948,3
+848,Axiell Sverige AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Kultur-Fritidsnämnden,607302.3,19,19,2025-02-18,2026-09-09,0.2769,10
+849,Meetly AB,6441,Livsmedel,Utbildningsnämnden,606012.08,20,20,2023-11-21,2026-09-07,0.0324,34
+850,Saltex AB,6187,Transporttjänst lastbil (Investering),Järna kommundel,605085.0,1,1,2026-08-12,2026-08-12,0.0206,15
+851,Rentunder AB,6600,Reparation och underhåll av maskiner och inventarier,Tekniska nämnden,602954.5,4,4,2023-10-06,2025-09-17,0.9621,2
+852,"Innocode, IC Sverige AB",7431,Anskaffning av licenser/applikationer,Kommunstyrelsen,602600.0,17,16,2023-05-04,2026-04-02,0.8825,4
+853,Colivia Sweden AB,7511,"Vård och omsorg, (bemanningstjänster)",Äldreomsorgsnämnden,602373.02,87,87,2023-01-31,2024-08-05,1.0,1
+854,LäroMedia Bokhandel Örebro AB,6468,Övrigt förbrukningsmaterial,Utbildningsnämnden,602033.18,308,235,2023-01-13,2026-09-24,0.0145,29
+855,Bake My Day AB,6441,Livsmedel,Utbildningsnämnden,601061.42,687,672,2023-03-01,2026-04-27,0.3024,12
+856,ADCURIS AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Kommunstyrelsen,601000.0,1,1,2026-09-14,2026-09-14,1.0,1
+857,VRV AB,7651,Avgifter kurser,Kommunstyrelsen,600000.0,1,1,2025-03-25,2025-03-25,0.8495,2
+858,InExchange Factorum AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Kommunstyrelsen,599020.32,20,20,2025-02-04,2026-09-16,0.4942,1
+859,AB Storstockholms Lokaltrafik,7018,"SL-kort, ej anställda och förtroendevalda",Socialnämnd SK-IFO,598564.79,792,791,2023-03-17,2026-10-05,0.0523,18
+860,Swedlock AB,6159,Övriga reparationer och underhåll av fastigheter,Omsorgsnämnden,598502.0,9,9,2023-02-04,2023-12-01,0.0453,9
+861,Mathem i Sverige AB,6441,Livsmedel,Äldreomsorgsnämnden,598099.81,7,7,2024-05-06,2024-11-13,0.1866,3
+862,Hiak AB,7453,Konsultarvoden,Kassaföretaget,597750.0,1,1,2023-06-05,2023-06-05,0.2218,2
+863,Coop Butiker & Stormarknader AB,6441,Livsmedel,Omsorgsnämnden,597235.38,743,336,2024-01-04,2026-10-07,0.0862,48
+864,Oriola Sweden AB,6450,"Laboratoriematerial, läkemedel och sjukvårdsartiklar",Utbildningsnämnden,596307.56,272,267,2023-01-17,2026-10-06,0.9704,7
+865,Sydpoolen Actic AB,6011,Hyra för verksamhetslokaler utan moms,Kultur-Fritidsnämnden,596260.69,1,1,2024-07-04,2024-07-04,0.2104,7
+866,Prospero Samhällssäkerhet AB,7453,Konsultarvoden,Kommunstyrelsen,596014.21,18,18,2025-10-06,2026-09-28,0.2708,4
+867,Nordea Finans Sverige AB,6320,Operationell leasing/hyra IT-utrustning,Utbildningsnämnden,595909.72,31,20,2023-02-10,2023-12-21,0.0085,8
+868,Bröderna Hanssons i Göteborg export AB,6440,Livsmedel,Utbildningsnämnden,595387.62,155,155,2023-01-13,2023-12-22,0.2177,5
+869,Fujitsu Sweden AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Kommunstyrelsen,594737.0,26,6,2023-02-02,2025-01-08,0.0047,32
+870,IKEA Svenska Försäljnings AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Omsorgsnämnden,593885.22,168,28,2023-06-05,2026-10-07,0.064,27
+871,Stockholms Stadsbyggare Entreprenad AB,6159,Övriga reparationer och underhåll av fastigheter,Tekniska nämnden,593005.14,15,15,2023-02-28,2026-10-06,0.0897,29
+872,Lyreco Advantage Sweden AB,6510,Kontorsmaterial,Järna kommundel,592871.25,1324,428,2023-01-17,2026-10-05,0.0451,31
+873,Compass Group AB,7656,Övriga kostnader (Utbildning av personal),Utbildningsnämnden,592547.69,6,5,2025-05-09,2026-06-12,0.2408,16
+874,[inneh?ller personuppgifter],6468,Övrigt förbrukningsmaterial,Kultur-Fritidsnämnden,591350.82,42,40,2023-01-18,2025-01-13,0.0502,96
+875,Ekologigruppen Ekoplan AB,7453,Konsultarvoden,Miljönämnden,589599.25,20,20,2023-02-14,2025-11-14,0.4567,2
+876,Telge Fastigheter AB,6154,"Målning, tapetsering (mindre rep o u-håll fastgh o lokaler)",Kommunstyrelsen,589285.0,1,1,2024-05-06,2024-05-06,0.0002,89
+877,The Cloud Networks Nordic AB,6811,Datakommunikation/Bredband,Kommunstyrelsen,587490.0,49,49,2023-02-10,2026-09-30,1.0,1
+878,STIFTELSEN BIODYNAMISKA PRODUKTER,6441,Livsmedel,Utbildningsnämnden,587289.69,308,248,2026-02-12,2026-10-07,0.3143,6
+879,Infracontrol AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Tekniska nämnden,586656.8,51,36,2023-02-03,2025-01-12,0.3758,4
+880,Procurator AB,6468,Övrigt förbrukningsmaterial,Tekniska nämnden,586283.44,92,66,2023-02-24,2026-09-30,0.0097,31
+881,[Kan inneh?lla personuppgifter],7431,Anskaffning av licenser/applikationer,Utbildningsnämnden,585910.44,19,19,2023-03-28,2024-12-19,0.0657,49
+882,Rengörare Näslund AB,6131,Lokalvård,Utbildningsnämnden,584492.55,150,134,2023-05-02,2026-10-05,0.278,9
+883,Lantmäteriet,7430,Support- underhållsavgifter för applikationer (licensavgifter),Miljönämnden,584415.0,3,3,2023-01-18,2024-03-17,0.2126,8
+884,[innehåller personuppgifter],6468,Övrigt förbrukningsmaterial,Kultur-Fritidsnämnden,583805.61,53,52,2025-02-12,2026-09-22,0.0753,92
+885,Comfort System Scandinavia AB,6419,Inköp av Övriga förbrukningsinventarier,Äldreomsorgsnämnden,583717.5,15,12,2024-05-23,2026-10-02,0.1357,11
+886,Telge Tillväxt AB,7491,Övriga främmande tjänster,Utbildningsnämnden,578680.0,13,13,2023-06-20,2026-08-03,0.0343,45
+887,Humly Edtech AB,7519,Övriga bemanningstjänster,Järna kommundel,577758.22,48,48,2023-09-20,2025-12-12,0.0436,11
+888,Seka Miljöteknik AB,7613,"Avgift, behandling omhändertagande av avfall",Äldreomsorgsnämnden,577604.4,213,188,2023-02-15,2026-10-06,0.9863,2
+889,Swedol AB,6466,"Järn, trä, el materiel, färger, kemisk/tekniska produkter",Utbildningsnämnden,575697.01,370,365,2023-01-12,2026-10-06,0.031,53
+890,Advania Sverige AB,6419,Inköp av Övriga förbrukningsinventarier,Utbildningsnämnden,575263.08,102,86,2024-01-16,2026-06-25,0.0044,41
+891,"Nordea Bank Abp, filial i Sverige",7437,Bankkostnader,Kommunstyrelsen,575255.87,451,29,2023-02-07,2025-01-03,0.2074,62
+892,Ticket Privatresor AB,7112,Intern representation,Kommunstyrelsen,575000.0,5,5,2023-03-08,2026-03-27,0.8948,2
+893,Projektfas sverige AB,7453,Konsultarvoden,Tekniska nämnden,573000.0,24,24,2023-04-28,2025-07-14,1.0,1
+894,EducateIT Nordic AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Utbildningsnämnden,572650.0,2,2,2023-09-05,2023-12-11,0.3796,1
+895,Qlosr AB,6321,Operationell leasing/hyra möbler och inredning,Utbildningsnämnden,568429.0,50,50,2023-02-09,2024-12-12,0.1843,15
+896,Blinkfyrar AB,4111,"Järn-, stål - och metallvaror (Investering)",Tekniska nämnden,566997.17,22,22,2023-02-13,2026-08-03,0.2857,10
+897,Södertörns Brandförsvarsförbund,7654,"Föreläsare, personalutbildning",Socialnämnd SK-IFO,566865.0,2,2,2024-07-12,2025-06-04,0.0078,29
+898,APD Fastighetsutveckling AB,7510,Administrativa tjänster (bemanningstjänster),Tekniska nämnden,566200.0,7,7,2026-01-09,2026-10-05,0.5982,4
+899,Arla Foods AB,6441,Livsmedel,Äldreomsorgsnämnden,566006.21,338,180,2024-01-12,2026-10-07,0.0428,3
+900,Sodexo AB,6321,Operationell leasing/hyra möbler och inredning,Utbildningsnämnden,565939.49,181,181,2023-02-03,2026-10-07,0.0164,25
+901,Rikshem Fågeln AB,6011,Hyra för verksamhetslokaler utan moms,Socialnämnd SK-IFO,565688.0,84,84,2023-01-20,2026-07-02,0.8726,5
+902,Waade Consulting AB,6175,Byggkonsultationer (Investering),Kassaföretaget,564422.0,10,10,2023-02-09,2023-12-21,0.0411,3
+903,InfraCom Connect AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Utbildningsnämnden,564355.0,6,6,2023-05-08,2024-06-25,0.0399,29
+904,Junnifast Fastighetsförvaltning AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Tekniska nämnden,564339.21,36,17,2023-01-16,2026-06-29,0.1359,27
+905,IT Consulting Network Nordic AB,7454,"Handledning, extern konsulthandledare",Kommunstyrelsen,563845.25,10,10,2023-04-17,2024-02-05,0.0076,11
+906,Täckdikningstjänst Johansson & Söner AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Tekniska nämnden,563734.25,1,1,2026-07-06,2026-07-06,0.1801,2
+907,[Kan innehålla personuppgifter],4031,Inköp av mark,Kassaföretaget,562500.0,1,1,2026-03-25,2026-03-25,0.1006,36
+908,AstraZenica AB,4031,Inköp av mark,Kassaföretaget,562500.0,1,1,2026-03-23,2026-03-23,1.0,1
+909,ETTELVA Arkitekter AB,7453,Konsultarvoden,Kassaföretaget,562441.0,9,9,2025-12-05,2026-08-06,1.0,1
+910,Telge  AB (I Södertälje),6850,Porto,Kultur-Fritidsnämnden,559600.32,105,105,2023-02-03,2026-10-02,0.0033,38
+911,Meetly AB,7652,Konferenser och informationsträffar,Stadsbyggnadsnämnden,558142.0,42,24,2023-10-31,2026-07-07,0.0298,34
+912,Ricoh Sverige AB,7453,Konsultarvoden,Kommunstyrelsen,557175.0,2,2,2024-01-10,2024-03-20,0.545,6
+913,Storköksinnovationer i Alingsås AB,6419,Inköp av Övriga förbrukningsinventarier,Kommunstyrelsen,557000.0,1,1,2025-12-10,2025-12-10,0.3202,5
+914,Lektus Projekt- och Byggledning i Stockholm AB,7453,Konsultarvoden,Tekniska nämnden,553400.0,3,3,2023-06-07,2023-08-07,1.0,1
+915,Dedicare Sverige AB,7519,Övriga bemanningstjänster,Utbildningsnämnden,553299.6,4,4,2026-02-06,2026-04-16,0.1531,5
+916,AMA Maskin o Teknik AB,6600,Reparation och underhåll av maskiner och inventarier,Tekniska nämnden,552481.27,22,22,2023-01-26,2024-06-20,1.0,1
+917,Event City Sweden KB,7491,Övriga främmande tjänster,Kommunstyrelsen,551970.0,5,5,2024-05-24,2026-09-23,0.0626,22
+918,Scania Sverige AB,6600,Reparation och underhåll av maskiner och inventarier,Tekniska nämnden,551316.9,252,182,2023-01-19,2026-09-26,0.059,9
+919,WAADE Holding AB,6186,Anläggningsentreprenader (Investering),Kassaföretaget,550698.0,7,7,2026-02-26,2026-09-25,0.1533,4
+920,Bergvikstvätten AB,6650,Reparation och underhåll av förbrukningsinventarier,Utbildningsnämnden,550567.0,246,216,2023-01-17,2026-10-01,0.5663,11
+921,Björnlundagården Hereford AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Tekniska nämnden,550550.5,17,17,2023-06-30,2026-10-06,0.7577,4
+922,Atea Sverige AB,6413,"Inköp av Datorer, skrivare och tillbehör - (förbrukningsinventarier)",Järna kommundel,550072.01,10,9,2026-03-30,2026-08-25,0.0042,31
+923,G:ssons El AB,4110,Byggnads- och anläggningsmaterial (Investering),Kultur-Fritidsnämnden,550000.0,1,1,2023-04-27,2023-04-27,0.0269,41
+924,Coop Sverige AB,6440,Livsmedel,Äldreomsorgsnämnden,547787.72,317,304,2023-01-17,2024-01-08,0.0545,32
+925,E-Schakt Entreprenad AB,6171,Byggnation (Investering),Tekniska nämnden,546029.8,8,4,2023-02-07,2023-06-02,0.1053,3
+926,Alla Tiders Matlagare Lindius AB,6441,Livsmedel,Utbildningsnämnden,545676.04,149,137,2023-01-12,2026-10-01,0.1928,15
+927,Mariekällgårdens kök,6441,Livsmedel,Äldreomsorgsnämnden,545272.0,7,7,2025-06-10,2025-12-05,1.0,1
+928,Qlok Uppsala AB c/o IOFFICE,7493,"Föreläsare, artister mfl (gager, arvoden till egna företagare)",Arbets- och näringslivsnämnden,543900.0,10,10,2024-01-09,2024-11-08,0.4388,4
+929,NIRAS Sweden AB,7453,Konsultarvoden,Miljönämnden,543198.81,4,4,2025-10-14,2026-08-21,0.9035,1
+930,Schakt och transport i Sörmland Aktiebolag,6174,Elarbeten (Investering),Tekniska nämnden,542901.0,1,1,2026-09-07,2026-09-07,0.0965,6
+931,Waade Consulting AB,6175,Byggkonsultationer (Investering),Järna kommundel,541980.0,12,12,2023-02-02,2024-07-05,0.0394,3
+932,Saltex AB,6172,Rivning och sanering,Kultur-Fritidsnämnden,541000.0,2,2,2025-07-10,2026-06-02,0.0184,15
+933,Qlok Uppsala AB c/o IOFFICE,7493,"Föreläsare, artister mfl (gager, arvoden till egna företagare)",Utbildningsnämnden,540750.0,9,9,2023-03-17,2023-12-13,0.4363,4
+934,Nordea Bank Abp [Lon],6850,Porto,Kommunstyrelsen,540137.5,32,32,2024-02-12,2026-09-10,1.0,1
+935,Byggteknik i Tumba Produktion AB,6179,Övriga husbyggnadsentreprenader (Investering),Tekniska nämnden,540000.0,1,1,2023-10-31,2023-10-31,0.0848,3
+936,Telge Nät AB,6186,Anläggningsentreprenader (Investering),Tekniska nämnden,539125.0,13,13,2023-03-06,2026-06-03,0.0066,42
+937,Stockholms kommun,7656,Övriga kostnader (Utbildning av personal),Omsorgsnämnden,536691.0,11,11,2023-05-08,2026-05-08,0.1144,20
+938,Nobina Sverige AB,7453,Konsultarvoden,Kultur-Fritidsnämnden,536650.0,35,34,2023-03-22,2026-07-02,0.4751,18
+939,Securitas Sverige AB,7339,Övrig larm och bevakning,Tekniska nämnden,536408.6,16,16,2025-07-25,2026-08-24,0.0154,19
+940,Ida Infront AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Kommunstyrelsen,536171.61,24,24,2025-01-22,2026-09-10,0.3511,6
+941,Telge Fastigheter AB,7331,Larminstallationer som ej ingår i husbyggn.entreprenader,Utbildningsnämnden,535719.0,1,1,2026-01-27,2026-01-27,0.0001,89
+942,DHL Presentreklam AB,6468,Övrigt förbrukningsmaterial,Utbildningsnämnden,535617.74,20,19,2025-02-17,2026-06-23,0.5238,14
+943,Stockholms Rörexpress AB,6159,Övriga reparationer och underhåll av fastigheter,Tekniska nämnden,535451.43,15,15,2025-12-03,2026-09-22,0.6984,14
+944,Sigma Civil AB,7453,Konsultarvoden,Stadsbyggnadsnämnden,534605.5,12,6,2023-01-18,2023-06-19,0.1943,3
+945,Zamboni Europe AB,6600,Reparation och underhåll av maskiner och inventarier,Järna kommundel,533855.74,18,18,2023-02-15,2026-09-24,0.5715,3
+946,Procurator AB,6480,"Arbetskläder, skyddskläder, skyddsmaterial",Omsorgsnämnden,533510.68,768,521,2023-01-13,2026-10-02,0.0088,31
+947,Menigo Foodservice AB,6441,Livsmedel,Arbets- och näringslivsnämnden,533121.45,96,96,2025-11-28,2026-09-30,0.0079,25
+948,ÅF-Infrastructure AB,7453,Konsultarvoden,Kassaföretaget,532631.19,19,19,2023-03-10,2026-07-17,0.2846,4
+949,Tele2 Sverige AB,7430,Support- underhållsavgifter för applikationer - licensavgifter,Kommunstyrelsen,532241.9,24,15,2025-03-06,2026-03-17,0.026,22
+950,Procurator AB,6464,"Hygienartiklar (blöjor, toapapper våtservetter odyl)",Enhörna kommundel,531544.5,390,87,2023-01-23,2026-10-02,0.0087,31
+951,Allards Cityblommor i Södertälje AB,6467,Blommor,Utbildningsnämnden,530515.7,442,420,2023-01-17,2026-10-07,0.3616,8
+952,WSP Sverige AB,7453,Konsultarvoden,Tekniska nämnden,529767.81,30,30,2023-02-28,2026-10-02,0.0594,7
+953,Södertörns Brandförsvarsförbund,7334,Larmabonnemang,Äldreomsorgsnämnden,529490.75,30,30,2023-08-31,2026-08-17,0.0073,29
+954,Kontigo Care AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Socialnämnd SK-IFO,529040.23,17,17,2023-01-31,2024-08-15,0.3917,2
+955,iBinder Sverige AB,7431,Anskaffning av licenser/applikationer,Kommunstyrelsen,528936.0,9,9,2024-10-16,2026-05-04,0.6716,7
+956,Presto Brandsäkerhet AB,7342,Brandsyner,Utbildningsnämnden,528754.33,190,184,2023-01-18,2026-09-01,0.1436,32
+957,Appbolaget Sverige AB,7431,Anskaffning av licenser/applikationer,Omsorgsnämnden,526700.0,24,24,2024-01-10,2026-09-10,0.9569,2
+958,Roux Healthcare AB,6650,Reparation och underhåll av förbrukningsinventarier,Äldreomsorgsnämnden,526681.85,194,165,2023-01-13,2026-09-16,0.3758,11
+959,Public Partner Kommanditbolag,7453,Konsultarvoden,Kommunstyrelsen,526350.0,5,5,2025-11-17,2026-03-13,0.8528,3
+960,Arena Personal Sverige AB,7519,Övriga bemanningstjänster,Kommunstyrelsen,523098.5,7,7,2026-04-27,2026-09-15,1.0,1
+961,Holgers Stugmaterial AB,6466,"Järn, trä, el materiel, färger, kemisk/tekniska produkter",Utbildningsnämnden,522548.8,47,45,2023-02-23,2026-09-25,0.4944,10
+962,[innehåller personuppgifter],7491,Övriga främmande tjänster,Miljönämnden,522306.0,5,5,2025-09-30,2026-08-04,0.0673,92
+963,[inneh?ller personuppgifter],7453,Konsultarvoden,Kommunstyrelsen,521990.0,17,17,2023-01-20,2024-01-08,0.0444,96
+964,LP Byggentreprenad AB,6159,Övriga reparationer och underhåll av fastigheter,Utbildningsnämnden,521816.97,135,131,2023-01-31,2026-10-06,0.1435,20
+965,Friska fötter av Agnes AB,7476,Övrig sjuk och hälsovård,Äldreomsorgsnämnden,520800.0,46,8,2023-01-19,2024-03-06,0.9914,2
+966,Compass Group AB,7453,Konsultarvoden,Arbets- och näringslivsnämnden,520045.4,38,37,2024-01-17,2026-09-20,0.2113,16
+967,Boodla AB,7453,Konsultarvoden,Tekniska nämnden,519657.44,21,21,2024-04-09,2026-06-18,0.9899,2
+968,Nordströms Bygghandel AB,6466,"Järn, trä, el materiel, färger, kemisk/tekniska produkter",Utbildningsnämnden,517784.77,150,150,2023-01-12,2026-09-17,0.6622,11
+969,Martin & Servera Restauranghandel AB,6468,Övrigt förbrukningsmaterial,Kultur-Fritidsnämnden,517301.14,644,598,2023-01-18,2026-09-28,0.0023,47
+970,Norconsult AB,7453,Konsultarvoden,Kommunstyrelsen,517100.0,7,7,2023-07-04,2023-12-06,0.0616,7
+971,Inera AB,7430,Support- underhållsavgifter för applikationer (licensavgifter),Omsorgsnämnden,515845.54,26,26,2023-04-11,2025-01-13,0.4039,2
+972,Adlibris AB,6430,Böcker och läroböcker,Järna kommundel,515034.41,70,68,2023-02-14,2026-09-03,0.044,11
+973,Telge Fastigheter AB,6014,Korttidshyra med moms (t ex tillfälliga möteslokaler),Politisk ledning,514140.0,33,33,2024-02-27,2026-09-22,0.0001,89
+974,WSP Sverige AB,6175,Byggkonsultationer (Investering),Kassaföretaget,509620.11,13,9,2023-01-31,2023-11-07,0.0571,7
+975,G:ssons El AB,6157,Elarbeten (mindre rep o u-håll fastgh o lokaler),Utbildningsnämnden,508757.3,131,130,2023-01-17,2026-09-02,0.0249,41
+976,Nordisk Larm & Teleteknik AB,7339,Övrig larm och bevakning,Utbildningsnämnden,508175.01,113,113,2023-06-26,2026-09-23,0.2003,35
+977,Dahl Sverige AB,6466,"Järn, trä, el materiel, färger, kemisk/tekniska produkter",Utbildningsnämnden,507986.9,163,163,2023-01-12,2026-10-06,0.6559,19
+978,Lyreco Advantage Sweden AB,6510,Kontorsmaterial,Socialnämnd SK-IFO,507828.17,1890,706,2023-01-12,2026-10-05,0.0386,31
+979,STIFTELSEN SVERIGES KATOLSKA FOLKHÖGSKOLA,4643,Interna köp av huvudverksamhet,Socialnämnd SK-IFO,507635.0,10,10,2023-10-18,2024-06-17,0.9477,2
+980,WiLLY:S AB,6441,Livsmedel,Socialnämnd SK-IFO,506592.17,636,608,2023-01-13,2024-11-11,0.5019,19
+981,Inspirationskraft AB,7453,Konsultarvoden,Arbets- och näringslivsnämnden,506340.0,18,18,2024-03-07,2026-01-05,1.0,1
+982,Loxtore RFID Systems AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Omsorgsnämnden,505895.75,1,1,2024-12-02,2024-12-02,0.1956,20
+983,Pontarius AB,6175,Byggkonsultationer (Investering),Järna kommundel,505802.0,27,27,2024-07-18,2026-06-29,0.0399,14
+984,EnSuCon AB,7453,Konsultarvoden,Tekniska nämnden,503776.0,23,23,2023-02-07,2026-01-23,0.418,2
+985,Medema Physio AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Äldreomsorgsnämnden,503639.0,13,13,2025-09-04,2026-06-16,0.9748,3
+986,Agrodynamik AB,6189,Övriga anläggnings- och underhållsentreprenader (Investering),Tekniska nämnden,502826.2,5,5,2024-09-30,2026-07-29,0.5974,3
+987,AU Utbildning AB,7431,Anskaffning av licenser/applikationer,Äldreomsorgsnämnden,502005.9,4,4,2024-01-25,2026-02-04,0.0482,4
+988,Bianca Brandon-Cox Productions AB,7453,Konsultarvoden,Arbets- och näringslivsnämnden,501500.0,20,19,2024-12-19,2026-10-07,1.0,1
+989,FUZED AB,7491,Övriga främmande tjänster,Kultur-Fritidsnämnden,500000.0,2,2,2025-04-11,2025-09-05,1.0,1
+990,Storköksinnovationer i Alingsås AB,6419,Inköp av Övriga förbrukningsinventarier,Utbildningsnämnden,498678.0,8,7,2024-11-22,2026-01-05,0.2867,5
+991,INSTITUTE FOR TRANSITION SWEDEN AB  Factoringgruppen AB,6174,Elarbeten (Investering),Järna kommundel,497991.6,1,1,2025-01-02,2025-01-02,0.7335,4
+992,Tom Tits Experiment AB,7112,Intern representation,Utbildningsnämnden,497851.46,34,25,2023-06-28,2026-09-02,0.0281,15
+993,WASA Industrier Aktiebolag,7491,Övriga främmande tjänster,Miljönämnden,497599.6,2,2,2026-09-11,2026-09-11,1.0,1
+994,Romme Alpin AB,7497,"Studiebesök, kulturaktiviteter mm",Utbildningsnämnden,496979.34,65,49,2023-02-15,2026-09-01,0.2815,19
+995,Lantmäteriet,7430,Support- underhållsavgifter för applikationer - licensavgifter,Miljönämnden,496909.0,4,4,2025-01-14,2026-04-29,0.1808,8
+996,Kinnarps AB,6414,"Inköp av Möbler, textilier, inredningar m m (förbrukningsinventarier)",Socialnämnd SK-IFO,496719.03,18,17,2024-05-22,2026-09-24,0.0108,24
+997,Ivarsson Hyresbostäder i Södertälje AB,6011,Hyra för verksamhetslokaler utan moms,Socialnämnd SK-IFO,496505.49,59,57,2023-01-19,2026-09-17,0.9937,5
+998,Telge Fastigheter AB,4022,"Inköp möbler, textilier, inredning, övriga inventarier (Investering)",Äldreomsorgsnämnden,495642.0,10,10,2025-03-18,2026-08-28,0.0001,89
+999,Crisp Film AB,7453,Konsultarvoden,Kommunstyrelsen,495600.0,17,17,2023-02-19,2024-01-08,0.3687,5
+1000,Anticimex AB,6130,"Yttre renhållning inkl sotning, återvinning",Tekniska nämnden,494849.86,18,18,2023-03-02,2025-02-07,0.8501,5
