@@ -35,7 +35,7 @@ details.info summary{list-style:none;cursor:pointer;width:22px;height:22px;borde
 details.info summary::-webkit-details-marker{display:none}
 details.info summary:focus-visible{outline:2px solid var(--cob);outline-offset:2px}
 details.info[open] summary{background:var(--cob);color:#fff}
-details.info>div{position:absolute;z-index:5;top:28px;left:-8px;width:min(320px,80vw);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--cob);padding:10px 12px;box-shadow:0 6px 24px #0003;font-weight:400;text-align:left}
+details.info>div{position:absolute;z-index:5;top:28px;left:-8px;width:min(320px,80vw);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--cob);padding:10px 12px;box-shadow:0 6px 24px #0003;font-weight:400;text-align:left;white-space:normal;font-size:14px;line-height:1.5;color:var(--ink);text-transform:none}
 th details.info>div,.right>div{left:auto;right:-8px}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -239,7 +239,7 @@ document.addEventListener('click',e=>{
  for(const d of document.querySelectorAll('details.info[open]'))d.open=false;
  const tr=e.target.closest('tr.rad');if(tr)oppna(tr.dataset.id);
 });
-document.addEventListener('toggle',e=>{if(e.target.matches?.('details.info')&&e.target.open)for(const d of document.querySelectorAll('details.info[open]'))if(d!==e.target)d.open=false},true);
+document.addEventListener('toggle',e=>{if(e.target.matches?.('details.info')&&e.target.open&&innerWidth>600){const d=e.target.lastElementChild;d.style.left=d.style.right='';d.style.left='-8px';d.style.right='auto';const r=d.getBoundingClientRect(),vw=document.documentElement.clientWidth;let dx=0;if(r.right>vw-8)dx=vw-8-r.right;if(r.left+dx<8)dx=8-r.left;d.style.left=(-8+dx)+'px'}if(e.target.matches?.('details.info')&&e.target.open)for(const d of document.querySelectorAll('details.info[open]'))if(d!==e.target)d.open=false},true);
 
 // Diagram
 const svg=document.getElementById('svg');
