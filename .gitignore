@@ -9,5 +9,3 @@ data/raw/
 __pycache__/
 .venv/
 
-# Mock-/testresultat
-cache/*.jsonl
