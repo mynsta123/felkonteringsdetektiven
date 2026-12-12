@@ -1,0 +1,44 @@
+{
+ "per_ar": [
+  {
+   "period": "2023",
+   "rader": 153837,
+   "fakturor": 101658,
+   "leverantorer": 2326,
+   "belopp": 2379088806
+  },
+  {
+   "period": "2024",
+   "rader": 155205,
+   "fakturor": 97859,
+   "leverantorer": 2302,
+   "belopp": 2315524321
+  },
+  {
+   "period": "2025",
+   "rader": 161852,
+   "fakturor": 97966,
+   "leverantorer": 2229,
+   "belopp": 2460570839
+  },
+  {
+   "period": "2026 jan–sep",
+   "rader": 125895,
+   "fakturor": 77588,
+   "leverantorer": 1983,
+   "belopp": 1865680518
+  }
+ ],
+ "senaste_datum": "2026-10-08",
+ "totalt": {
+  "rader_fore": 630943,
+  "rader": 596789,
+  "dubbletter": 34154,
+  "fakturor": 374956,
+  "leverantorer": 4034,
+  "leverantorsnamn": 4205,
+  "konton": 236,
+  "forvaltningar": 17,
+  "belopp": 9020864483
+ }
+}

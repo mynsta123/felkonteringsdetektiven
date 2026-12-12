@@ -70,6 +70,8 @@ button{font:inherit}
 .dumb .sk{position:relative;height:22px;background:linear-gradient(var(--line),var(--line)) center/100% 1px no-repeat}
 .dumb .sk i{position:absolute;top:4px;width:14px;height:14px;border-radius:50%;margin-left:-7px;box-sizing:border-box}
 .dumb .sk .l{position:absolute;top:10px;height:2px}
+#omtab td:first-child{white-space:nowrap}
+@media(max-width:600px){#omtab th:last-child,#omtab td:last-child{display:none}}
 .lev{border-left:4px solid var(--granska);background:var(--zone);padding:12px 14px;margin:14px 0}
 .varning{background:#fff4ce;color:#5a4300;padding:10px 14px}
 footer{margin:48px 0 0;padding:18px 0 30px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
@@ -106,8 +108,15 @@ footer{margin:48px 0 0;padding:18px 0 30px;border-top:1px solid var(--line);colo
 <p class="mut">Sorterat på lägst konfidens, därefter belopp.</p>
 <div id=t2></div>
 
+<section id=om hidden>
+<h2>Om datan <details class=info><summary aria-label="Om datan">i</summary><div>Källa: Södertälje kommuns öppna data över leverantörsfakturor, fyra filer: helåren 2023–2025 och januari–september 2026. Åren räknas på fakturadatum; några få fakturor i 2026-filen är daterade i början av oktober. Exakta dubbletter (rader som är identiska i alla fält) är borttagna. En faktura kan vara konterad på flera rader, till exempel på olika konton. Fakturor räknas som unika kombinationer av leverantörens organisationsnummer och fakturanummer, leverantörer som unika organisationsnummer.</div></details></h2>
+<div class=jstat id=omtot></div>
+<div class=scroll><table id=omtab><thead><tr><th>Period</th><th class=n>Fakturor</th><th class=n>Fakturarader</th><th class=n>Leverantörer</th><th class=n>Belopp</th><th style="width:30%">Fakturor per period</th></tr></thead><tbody></tbody></table></div>
+<p class=mut style="font-size:14px">Fakturor och leverantörer räknas per år. Summan av leverantörer över åren blir större än totalen eftersom de flesta leverantörer fakturerar flera år.</p>
+</section>
+
 <footer>
-<p><b>Så här är rapporten gjord.</b> Fakturorna (630 943 rader) rensades från 34 154 exakta dubbletter och summerades per leverantör, konto och förvaltning. De 1 000 största kombinationerna, 92 % av beloppet, skickades till Jev med två frågor: är konteringen rimlig, och hur sannolik är en felkontering på en skala 1–5. För flaggade och osäkra kombinationer ställdes två följdfrågor: vilken typ av fel det troligen är, och vilket av leverantörens konton Jev väljer när den inte ser det nuvarande. Jev skriver ingen fritext. Motiveringarna är meningar som byggts av dessa val och sannolikheter.</p>
+<p><b>Så här är rapporten gjord.</b> Fakturaraderna (630 943 st) rensades från 34 154 exakta dubbletter och summerades per leverantör, konto och förvaltning. De 1 000 största kombinationerna, 92 % av beloppet, skickades till Jev med två frågor: är konteringen rimlig, och hur sannolik är en felkontering på en skala 1–5. För flaggade och osäkra kombinationer ställdes två följdfrågor: vilken typ av fel det troligen är, och vilket av leverantörens konton Jev väljer när den inte ser det nuvarande. Jev skriver ingen fritext. Motiveringarna är meningar som byggts av dessa val och sannolikheter.</p>
 <p>Verksamhetsbeskrivningarna togs fram genom att en språkmodell (Claude Haiku via OpenRouter) sökte upp leverantörens hemsida och sammanfattade den i en till två meningar. Beskrivningar där modellen inte var säker på att den hittat rätt bolag användes inte. SNI-koder från SCB:s företagsregister kan läggas till när en API-nyckel finns.</p>
 <p id=fot></p>
 </footer>
@@ -255,6 +264,12 @@ function rita(){
  svg.innerHTML=s;
 }
 svg.addEventListener('click',e=>{const c=e.target.closest('circle[data-id]');if(c)oppna(c.dataset.id)});
+if(D.om){
+ const O=D.om,T=O.totalt,n=x=>x.toLocaleString('sv-SE'),mx=Math.max(...O.per_ar.map(p=>p.fakturor));
+ document.getElementById('om').hidden=false;
+ document.getElementById('omtot').innerHTML=[[n(T.fakturor),'fakturor'],[n(T.rader),'fakturarader'],[n(T.leverantorer),'leverantörer'],[mkr(T.belopp),'totalt belopp']].map(([v,t])=>`<div><b>${v}</b>${t}</div>`).join('');
+ document.querySelector('#omtab tbody').innerHTML=O.per_ar.map(p=>`<tr><td><b>${esc(p.period)}</b></td><td class=n>${n(p.fakturor)}</td><td class=n>${n(p.rader)}</td><td class=n>${n(p.leverantorer)}</td><td class=n>${mkr(p.belopp)}</td><td><div class=bar style="height:10px;margin-top:6px"><i style="height:10px;width:${p.fakturor/mx*100}%"></i></div></td></tr>`).join('');
+}
 vy();
 const ro=new ResizeObserver(rita);ro.observe(svg);
 }

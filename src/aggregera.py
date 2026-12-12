@@ -33,6 +33,39 @@ def las_in(mapp: str) -> pd.DataFrame:
     return df
 
 
+def om_datan(mapp: str) -> dict:
+    """Nyckeltal om underlaget per kalenderår (fakturadatum) och totalt, efter att exakta dubbletter tagits bort.
+
+    rader       : fakturarader (en faktura kan vara konterad på flera rader)
+    fakturor    : unika (leverantörens orgnr, fakturanummer)
+    leverantorer: unika leverantörs-orgnr
+    """
+    alla = [las_in_fil(f) for f in sorted(glob.glob(os.path.join(mapp, "*.csv")))]
+    a = pd.concat(alla)
+    fore = len(a)
+    a = a.drop_duplicates()
+    a["ar"] = a["datum"].str[:4]
+    nyckel = ["leverantor_id", "fakturanummer"]
+    per_ar = []
+    for ar, d in a.groupby("ar"):
+        per_ar.append({"period": f"{ar} jan–sep" if ar == "2026" else ar, "rader": len(d),
+                       "fakturor": int(d.drop_duplicates(nyckel).shape[0]),
+                       "leverantorer": int(d["leverantor_id"].nunique()), "belopp": round(d["belopp"].sum())})
+    return {"per_ar": per_ar, "senaste_datum": a["datum"].max(), "totalt": {
+        "rader_fore": fore, "rader": len(a), "dubbletter": fore - len(a),
+        "fakturor": int(a.drop_duplicates(nyckel).shape[0]),
+        "leverantorer": int(a["leverantor_id"].nunique()), "leverantorsnamn": int(a["leverantor"].nunique()),
+        "konton": int(a["konto_nr"].nunique()), "forvaltningar": int(a["forvaltning"].nunique()),
+        "belopp": round(a["belopp"].sum())}}
+
+
+def las_in_fil(f: str) -> pd.DataFrame:
+    d = pd.read_csv(f, sep=";", dtype=str, encoding="utf-8-sig")
+    d["belopp"] = d["belopp"].str.replace(",", ".", regex=False).astype(float)
+    d["forvaltning"] = d["forvaltning"].str.split().str.join(" ")
+    return d
+
+
 def aggregera(df: pd.DataFrame, topp: int) -> pd.DataFrame:
     agg = (
         df.groupby(NYCKEL, dropna=False)
@@ -78,6 +111,10 @@ def main():
     os.makedirs(os.path.dirname(a.utdata) or ".", exist_ok=True)
     agg.to_csv(a.utdata, index=False, encoding="utf-8")
     print(f"Skrev {a.utdata}")
+    import json
+    json.dump(om_datan(a.indata), open(os.path.join(os.path.dirname(a.utdata) or ".", "om_datan.json"), "w",
+                                       encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("Skrev om_datan.json")
 
 
 if __name__ == "__main__":
