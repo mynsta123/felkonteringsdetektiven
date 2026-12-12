@@ -9,3 +9,4 @@ data/raw/
 __pycache__/
 .venv/
 
+!data/jamforelse.csv
