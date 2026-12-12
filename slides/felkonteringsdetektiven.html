@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><title>Felkonteringsdetektiven – för business controllers</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
+<style>
+:root{--dark:#15233B;--light:#F6F4EE;--card:#FFFFFF;--soft:#4A5568;--softd:#C4D0DF;--acc:#9A570C;--accd:#F2B544;--line:#DCD6C8}
+section{padding:128px;background:var(--light);color:var(--dark);font-family:'Inter',Arial,sans-serif;display:flex;flex-direction:column}
+section.dark{background:var(--dark);color:var(--light)}
+section.amber{background:var(--accd);color:var(--dark)}
+h1,h2,h3{font-family:'Space Grotesk',Arial,sans-serif;margin:0}
+h1{font-size:120px;line-height:1.0;font-weight:700;letter-spacing:-2px}
+h2{font-size:64px;line-height:1.1;font-weight:700}
+h3{font-size:36px;line-height:1.2;font-weight:600}
+p{margin:0;font-size:28px;line-height:1.4;color:var(--soft)}
+.dark p{color:var(--softd)}
+.eyebrow{font-size:26px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--acc);margin-bottom:24px}
+.dark .eyebrow{color:var(--accd)}
+.lead{font-size:40px;line-height:1.3;margin-top:40px;width:1300px}
+.dark .lead{color:var(--light)}
+.stats{display:flex;gap:32px;margin-top:auto}
+.stat{flex:1;border-top:4px solid var(--accd);padding-top:24px}
+.stat .num{font-family:'Space Grotesk',Arial,sans-serif;font-size:72px;font-weight:700;color:var(--light);line-height:1.1}
+.stat .lbl{font-size:26px;color:var(--softd);margin-top:8px}
+.steps{display:flex;gap:32px;margin-top:56px;flex:1}
+.step{flex:1;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:40px;display:flex;flex-direction:column;gap:20px}
+.step .n{font-family:'Space Grotesk',Arial,sans-serif;font-size:32px;font-weight:700;color:var(--dark);background:var(--accd);width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center}
+.step p{font-size:26px}
+.step .q{color:var(--dark);font-weight:600}
+.foot{font-size:26px;color:var(--soft);margin-top:32px}
+.foot b{color:var(--dark)}
+.split{display:flex;gap:64px;margin-top:48px;flex:1}
+.big{width:460px;display:flex;flex-direction:column;gap:16px}
+.big .num{font-family:'Space Grotesk',Arial,sans-serif;font-size:120px;font-weight:700;line-height:1;color:var(--dark)}
+.big .unit{font-size:28px;color:var(--soft)}
+.big .num2{font-family:'Space Grotesk',Arial,sans-serif;font-size:72px;font-weight:700;line-height:1;color:var(--acc);margin-top:32px}
+table.finds{flex:1;border-collapse:collapse;font-size:24px;align-self:flex-start}
+table.finds th{text-align:left;font-weight:600;color:var(--soft);border-bottom:3px solid var(--dark);padding:12px 16px}
+table.finds td{padding:14px 16px;border-bottom:1px solid var(--line);color:var(--dark);vertical-align:top}
+table.finds td.r,table.finds th.r{text-align:right;white-space:nowrap}
+.cols{display:flex;gap:32px;margin-top:48px}
+.col{flex:1;border-radius:16px;padding:40px;display:flex;flex-direction:column;gap:16px}
+.col.act{background:var(--dark)}
+.col.act h3{color:var(--accd)}
+.col.act p{color:var(--light)}
+.col.rev{background:var(--card);border:2px solid var(--line)}
+.col .tag{font-size:24px;font-weight:600;letter-spacing:2px;text-transform:uppercase}
+.col.act .tag{color:var(--softd)}
+.col.rev .tag{color:var(--acc)}
+.note{margin-top:40px;font-size:30px;color:var(--dark);border-left:6px solid var(--accd);padding-left:28px;width:1500px}
+.amber h2{color:var(--dark)}
+.amber .eyebrow{color:var(--dark)}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:32px 48px;margin-top:56px}
+.item{border-top:3px solid var(--dark);padding-top:20px;display:flex;flex-direction:column;gap:10px}
+.amber .item p{color:var(--dark)}
+.linkrow{margin-top:auto;font-size:26px;color:var(--dark)}
+.linkrow a{color:var(--dark);font-weight:600}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.step,.col,.item,.stat{animation:rise .5s ease-out both}
+.step:nth-child(2),.col:nth-child(2),.item:nth-child(2),.stat:nth-child(2){animation-delay:.15s}
+.step:nth-child(3),.item:nth-child(3),.stat:nth-child(3){animation-delay:.3s}
+.item:nth-child(4),.stat:nth-child(4){animation-delay:.45s}
+.right{flex:1;display:flex;flex-direction:column;gap:32px}
+.right table.finds{flex:none;width:100%}
+.callout{font-size:26px;color:var(--dark);background:var(--card);border-left:6px solid var(--accd);padding:24px 28px}
+.callout b{font-weight:600}
+.big .num{font-size:96px}
+.kpis4{display:flex;gap:32px;margin-top:40px}
+.kpis4 .k{flex:1;border-top:4px solid var(--accd);padding-top:16px}
+.kpis4 .kv{font-family:'Space Grotesk',Arial,sans-serif;font-size:56px;font-weight:700;color:var(--dark);line-height:1.1}
+.kpis4 .kl{font-size:24px;margin-top:6px}
+#verksamhet .cols{margin-top:40px}
+#verksamhet .col{padding:32px}
+#verksamhet .col p{font-size:26px}
+#verksamhet .foot{margin-top:auto}
+.two{display:flex;gap:64px;margin-top:40px}
+.half{flex:1;display:flex;flex-direction:column;gap:20px}
+.pts{margin:0;padding-left:28px;display:flex;flex-direction:column;gap:10px}
+.pts li{font-size:25px;line-height:1.35;color:var(--dark)}
+.pts b{font-weight:600}
+.amber .linkrow{margin-top:auto}
+
+html,body{margin:0;background:#2a2f38}
+section{width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;position:relative;margin:0 auto 24px;transform-origin:top left}
+section *{box-sizing:border-box}
+ul{list-style:disc}
+@media print{@page{size:1920px 1080px;margin:0} body{background:none} section{margin:0;page-break-after:always;break-after:page} *{animation:none!important}}
+</style></head><body>
+<section id="cover" class="dark">
+<p class="eyebrow">Södertälje kommun · leverantörsfakturor 2023–sep 2026</p>
+<h1>Felkonterings&shy;detektiven</h1>
+<p class="lead">630 000 fakturarader. Ingen hinner granska alla. Jev pekar ut var granskningen gör mest nytta.</p>
+<div class="stats">
+<div class="stat"><p class="num">630 000</p><p class="lbl">fakturarader i underlaget</p></div>
+<div class="stat"><p class="num">24 000</p><p class="lbl">kombinationer av leverantör, konto och förvaltning</p></div>
+<div class="stat"><p class="num">92 %</p><p class="lbl">av beloppet ligger i de 1 000 största</p></div>
+</div>
+
+</section>
+
+<!-- Talarmanus bild 1: Problemet: vi bokför hundratusentals leverantörsfakturor per år, och granskningen bygger i dag på stickprov och erfarenhet. Felkonteringar ger fel uppföljning per konto och förvaltning, och syns ofta först vid bokslut eller revision. Frågan vi ställde: kan AI hjälpa oss att peka ut var vi ska titta först? Underlaget är Södertälje kommuns publicerade leverantörsfakturor från januari 2023 till september 2026. 34 000 exakta dubbletter är borttagna. -->
+<section id="losning">
+<p class="eyebrow">Lösningen</p>
+<h2>Jev bedömer varje kombination, inte varje faktura</h2>
+<div class="steps">
+<div class="step"><p class="n">1</p><h3>Samla</h3><p>Fakturaraderna slås ihop per leverantör, konto och förvaltning. De 1 000 största kombinationerna täcker 92 % av beloppet.</p></div>
+<div class="step"><p class="n">2</p><h3>Fråga Jev</h3><p class="q">Är det rimligt att leverantören fakturerar på kontot?</p><p class="q">Hur stark är misstanken om felkontering, 1–5?</p><p>Jev svarar också hur säker den är på varje bedömning.</p></div>
+<div class="step"><p class="n">3</p><h3>Prioritera</h3><p>En rapport med två listor: fall att åtgärda och fall att granska manuellt. Varje fall har en motivering från Jev och går att följa ner till fakturaraden.</p></div>
+</div>
+<p class="foot"><b>1 000 kombinationer på 3,5 minuter, för under 30 öre.</b> Jev är en beslutsmodell från Typesafe AI.</p>
+
+</section>
+
+<!-- Talarmanus bild 2: Jev är byggd för beslut: den ger ett ja eller nej och en skala, och talar om hur säker den är. Vi ställer två frågor i samma anrop för varje kombination. Det handlar inte om att ersätta granskaren, utan om att ge granskaren en prioriterad lista. Kostnaden är försumbar: hela körningen kostade under 30 öre. -->
+<section id="fynd">
+<p class="eyebrow">Fynden · Jev ser bara leverantörens namn</p>
+<h2>19 kombinationer är sannolikt felkonterade</h2>
+<div class="split">
+<div class="big"><p class="num">65,6 Mkr</p><p class="unit">sannolikt felkonterat, 19 kombinationer</p><p class="num2">1,2 mdkr</p><p class="unit">att granska manuellt, 143 kombinationer där Jev är osäker</p></div>
+<div class="right">
+<table class="finds">
+<tr><th>Leverantör</th><th>Konto</th><th>Förvaltning</th><th class="r">Belopp</th></tr>
+<tr><td>Södertälje Guldsmedsaffär</td><td>Intern representation</td><td>Kommunstyrelsen</td><td class="r">0,86 Mkr</td></tr>
+<tr><td>Loxtore RFID Systems</td><td>Möbler och inredning</td><td>Äldreomsorgsnämnden</td><td class="r">1,11 Mkr</td></tr>
+<tr><td>AstraZeneca</td><td>Inköp av mark</td><td>Kassaföretaget</td><td class="r">0,56 Mkr</td></tr>
+<tr><td>Skandikon Administration</td><td>Avgångsvederlag</td><td>Kassaföretaget</td><td class="r">0,93 Mkr</td></tr>
+</table>
+<p class="callout"><b>Beloppen är vad som fakturerats</b> på kombinationerna, inte bekräftade fel. Varje fall har en motivering och kan följas ner till fakturaraden.</p>
+</div>
+</div>
+
+</section>
+
+<!-- Talarmanus bild 3: Rapporten delar in fallen i tre nivåer. 19 kombinationer, sammanlagt 65,6 Mkr, är sannolikt felkonterade: hög misstanke och tillräcklig säkerhet. 143 kombinationer, 1,2 miljarder kronor, är flaggade men Jev är osäker, så de går till manuell granskning. Resten bedöms rimliga. Beloppen är det som fakturerats på kombinationerna, inte bekräftade fel. I rapporten finns en motivering per fall och man kan klicka sig ner till fakturaraderna. -->
+<section id="verksamhet">
+<p class="eyebrow">När Jev även ser verksamheten</p>
+<h2>Med verksamheten blir Jev säkrare</h2>
+<div class="kpis4">
+<div class="k"><p class="kv">8 % → 31 %</p><p class="kl">medelkonfidens för de 176 flaggade och osäkra kombinationerna</p></div>
+<div class="k"><p class="kv">52</p><p class="kl">larm avskrivs när verksamheten är känd</p></div>
+<div class="k"><p class="kv">9</p><p class="kl">larm skärps</p></div>
+<div class="k"><p class="kv">143 → 74</p><p class="kl">kombinationer kvar att granska manuellt</p></div>
+</div>
+<div class="cols">
+<div class="col rev"><p class="tag">Avskrivs · misstanke 4,3 → 1,4</p><h3>Humly Edtech på Övriga bemanningstjänster</h3><p>Namnet låter som en mjukvaruleverantör. Beskrivningen visar att bolaget förmedlar vikarier till skolor och förskolor, så kontot är rimligt.</p></div>
+<div class="col act"><p class="tag">Skärps · misstanke 3,4 → 4,6</p><h3>OneMed Sverige på Livsmedel</h3><p>OneMed levererar medicintekniska produkter och förbrukningsmaterial till vården, inte livsmedel. 1,49 Mkr hos Äldreomsorgsnämnden.</p></div>
+</div>
+<p class="foot">Beskrivningarna hämtades från leverantörernas hemsidor: 95 leverantörer för cirka 25 kr.</p>
+
+</section>
+
+<!-- Talarmanus bild 4: I första körningen ser Jev bara leverantörens namn, kontot och förvaltningen. Då gissar den utifrån namnet, och är därför ofta osäker. I andra körningen gav vi Jev en kort beskrivning av vad leverantören gör, hämtad från hemsidan. Resultatet: konfidensen steg från i snitt 8 till 31 procent för de 176 kombinationer vi berikade. 52 larm försvann, till exempel Humly Edtech, som låter som IT men förmedlar skolvikarier. 9 larm blev skarpare, till exempel OneMed på livsmedel. Listan för manuell granskning halverades, från 143 till 74 kombinationer. Det betyder färre timmar på falsklarm. Kostnaden för beskrivningarna var cirka 2,3 dollar. -->
+<section id="arbetssatt">
+<p class="eyebrow">Arbetssättet</p>
+<h2>Konfidensen avgör vad som händer med varje fall</h2>
+<div class="cols">
+<div class="col act"><p class="tag">Lista 1 · 19 fall · 65,6 Mkr</p><h3>Högst sannolik felkontering</h3><p>Hög misstanke och tydligt svar från Jev. Controllern kontrollerar fakturan och bokar om vid behov.</p></div>
+<div class="col rev"><p class="tag">Lista 2 · 143 fall · 1,2 mdkr</p><h3>Mest osäkra fall</h3><p>Jev är osäker på om konteringen stämmer. Fallen går till manuell granskning hos den som känner verksamheten.</p></div>
+</div>
+<p class="note">Jev är ofta osäker, även på toppfynden (konfidens 0,3–0,5). Listan är därför ett underlag för att prioritera granskningen, inte ett facit.</p>
+
+</section>
+
+<!-- Talarmanus bild 5: Det här är kärnan för oss som controllers. En vanlig regelmotor säger bara ja eller nej. Jev säger också hur säker den är. Två tredjedelar av de 1 000 kombinationerna har en konfidens under 0,5, och 143 flaggade fall är så osäkra att de går till manuell granskning, så verktyget är ärligt med sina begränsningar. Vi använder det för att lägga våra timmar där nyttan är störst: tydliga fall åtgärdas direkt, osäkra fall går till den som kan verksamheten. -->
+<section id="nasta" class="amber">
+<p class="eyebrow">Nästa steg</p>
+<h2>Bättre leverantörsunderlag, sedan pilot</h2>
+<div class="two">
+<div class="half">
+<h3>Beskriv verksamheten mer detaljerat</h3>
+<ul class="pts">
+<li><b>SNI-kod från SCB:</b> officiell branschkod per organisationsnummer.</li>
+<li><b>Årsredovisningen:</b> bolagets egen beskrivning av verksamheten.</li>
+<li><b>Produktkategorier:</b> vad leverantören faktiskt säljer, inte bara branschen.</li>
+<li><b>Historisk kontofördelning:</b> var leverantören brukar bokföras hos oss.</li>
+<li><b>Upphandlat avtal:</b> avtalsområdet anger vad vi har köpt.</li>
+<li><b>Artikelrader på fakturan:</b> den mest exakta källan, rad för rad.</li>
+</ul>
+</div>
+<div class="half">
+<h3>Ta det i drift</h3>
+<ul class="pts">
+<li><b>Pilot med en förvaltning:</b> granska topp 20 och mät träffsäkerheten.</li>
+<li><b>Facit-test:</b> plantera kända felkonteringar och se hur många Jev hittar.</li>
+<li><b>Månadskörning:</b> före periodstängning, så att fel rättas före bokslutet.</li>
+<li><b>Hela registret:</b> alla 24 000 kombinationer, under 10 kr per körning.</li>
+</ul>
+</div>
+</div>
+<p class="linkrow">Rapporten: <a href="https://mynsta123.github.io/felkonteringsdetektiven/">mynsta123.github.io/felkonteringsdetektiven</a></p>
+
+</section>
+
+<!-- Talarmanus bild 6: Hemsidan räckte för att halvera den manuella listan. Nästa steg är att ge Jev ännu bättre underlag. SNI-koden från SCB ger en officiell bransch. Årsredovisningen beskriver verksamheten med bolagets egna ord. Produktkategorier visar vad som faktiskt säljs. Den historiska kontofördelningen visar hur vi själva brukar bokföra leverantören, så att avvikelser syns. Avtalsfältet kopplar fakturan till det upphandlade avtalsområdet. Artikelraderna på fakturan är den mest exakta källan, men kräver data från e-fakturan. Parallellt föreslår vi att börja litet: en förvaltning, en månad, och mät träffsäkerheten. -->
+</body></html>
