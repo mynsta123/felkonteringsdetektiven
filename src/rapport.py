@@ -3,6 +3,7 @@
 Innehåll:
   * Nyckeltal i kronor: sannolikt felkonterat, att granska manuellt, bedömt rimligt.
   * Kalibreringsbild: misstanke mot konfidens för alla 1000 kombinationer.
+  * Växling: Jev med bara namnet, eller även leverantörens verksamhet (berika.py).
   * Två listor (högst sannolik felkontering, mest osäkra) där varje rad kan
     fällas ut till Jevs motivering och de underliggande fakturaraderna.
   * "i"-knappar som förklarar varje del.
@@ -34,7 +35,8 @@ def main():
     p.add_argument("--indata", default="data/resultat.csv")
     p.add_argument("--fordjupning", default="data/fordjupning.json")
     p.add_argument("--utdata", default="docs/index.html")
-    p.add_argument("--antal", type=int, default=30)
+    p.add_argument("--jamforelse", default="data/jamforelse.csv")
+    p.add_argument("--leverantorer", default="data/leverantorer.json")
     a = p.parse_args()
 
     df = pd.read_csv(a.indata)
@@ -46,14 +48,22 @@ def main():
     df["prio"] = (df["misstanke"] + 2 * df["orimlig"]) * df["konfidens"] * df["totalbelopp"].abs()
     fordj = json.load(open(a.fordjupning, encoding="utf-8")) if os.path.exists(a.fordjupning) else {}
 
-    misstankta = df[df["niva"] != "ok"].sort_values("prio", ascending=False).head(a.antal)["id"].tolist()
-    osakra = df.sort_values(["konfidens", "totalbelopp"], ascending=[True, False]).head(25)["id"].tolist()
 
+    jamf = pd.read_csv(a.jamforelse).set_index("id") if os.path.exists(a.jamforelse) else pd.DataFrame()
+    lev = json.load(open(a.leverantorer, encoding="utf-8")) if os.path.exists(a.leverantorer) else {"orgnr": {}, "info": {}}
+    lev["orgnr"] = {k.replace("[Kan inneh?lla", "[Kan innehålla"): v for k, v in lev["orgnr"].items()}
+
+    def efter(i):
+        if i not in jamf.index:
+            return [None, None, None]
+        j = jamf.loc[i]
+        return [round(j.misstanke_efter, 2), round(j.konfidens_efter, 3), round(j.rimlig_efter, 3)]
+
+    # [id, lev, konto, text, förv, belopp, fakturor, m, konf, rimlig, p, m2, konf2, p2]
     komb = [[int(r.id), r.leverantor, int(r.konto_nr), r.konto_text, r.forvaltning, round(r.totalbelopp),
              int(r.antal_fakturor), round(r.misstanke, 2), round(r.konfidens, 3), bool(not r.orimlig),
-             round(r.rimlig_sannolikhet, 3), r.niva] for r in df.itertuples()]
-    summa = {n: [int((df.niva == n).sum()), float(df.totalbelopp[df.niva == n].sum())] for n in ("fel", "granska", "ok")}
-    data = {"komb": komb, "fordj": fordj, "misstankta": misstankta, "osakra": osakra, "summa": summa,
+             round(r.rimlig_sannolikhet, 3), *efter(r.id)] for r in df.itertuples()]
+    data = {"komb": komb, "fordj": fordj, "lev": lev,
             "total": float(df.totalbelopp.sum()), "mock": bool((df.get("kalla") == "mock").any()),
             "datum": str(date.today()),
             "granser": [GRANS_FLAGGA, GRANS_SANNOLIK, GRANS_KONFIDENS]}
