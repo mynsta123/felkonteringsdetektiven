@@ -23,7 +23,7 @@ En faktura från en städfirma bokförd som *Datorer och IT-utrustning* ser kons
 pip install -r requirements.txt
 mkdir -p data/raw && cp /sökväg/till/Sodertalje_lev_*.csv data/raw/   # rådata committas inte
 python src/aggregera.py                 # -> data/kombinationer_top1000.csv
-cp .env.example .env                    # fyll i JEV_API_KEY och JEV_API_URL
+cp .env.example .env                    # fyll i OPENROUTER_API_KEY
 python src/analysera.py --antal 50      # eller --mock för låtsassvar utan nyckel
 python src/rapport.py                   # -> docs/index.html
 ```
@@ -33,7 +33,7 @@ python src/rapport.py                   # -> docs/index.html
 | Fil | Vad |
 |---|---|
 | `src/aggregera.py` | Läser CSV (semikolon, decimalkomma), tar bort dubbletter, aggregerar |
-| `src/jev_client.py` | JEV-klient med cache. Nyckel från `JEV_API_KEY`, committas aldrig |
+| `src/jev_client.py` | JEV-klient med cache. Anropar JEV via OpenRouter, nyckel från `OPENROUTER_API_KEY`, committas aldrig |
 | `src/analysera.py` | Ställer noul- och score-frågorna, skriver `data/resultat.csv` |
 | `src/rapport.py` | Bygger HTML-rapporten för GitHub Pages |
 | `DEMO.md` | Manus för demon |
@@ -42,7 +42,8 @@ python src/rapport.py                   # -> docs/index.html
 
 - [x] Aggregering fungerar på datan
 - [x] Hela kedjan körbar med `--mock`
-- [ ] Koppla riktiga JEV-anrop (väntar på API-dokumentation)
+- [x] JEV kopplat via OpenRouters Decisions API (typesafe/jev-1.14)
+- [ ] Köra mot riktiga JEV med nyckel
 - [ ] Publicera rapporten via GitHub Pages
 
 > Rådatan (CSV) ligger inte i repot. Bara aggregerade resultat publiceras.

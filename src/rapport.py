@@ -30,7 +30,7 @@ def tabell(df: pd.DataFrame) -> str:
             f"<td>{r.konto_nr} {html.escape(r.konto_text)}</td>"
             f"<td>{html.escape(r.forvaltning)}</td>"
             f"<td class=num>{kr(r.totalbelopp)}</td>"
-            f"<td class='num m{int(r.misstanke)}'>{int(r.misstanke)}</td>"
+            f"<td class='num m{round(r.misstanke)}'>{r.misstanke:.1f}</td>"
             f"<td>{'Ja' if str(r.rimlig).lower() == 'true' else '<b>Nej</b>'}</td>"
             f"<td class=num>{r.konfidens:.0%}</td>"
             "</tr>"
