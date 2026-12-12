@@ -4,6 +4,8 @@ Ett hack (2 h) som visar hur **JEV** från Typesafe AI kan hitta troliga **felko
 
 Underlag: Södertälje kommuns leverantörsutbetalningar 2023-01 till 2026-09 (~630 000 fakturarader).
 
+**Slidedeck för business controllers:** [slides/felkonteringsdetektiven.pdf](slides/felkonteringsdetektiven.pdf) (även som [HTML](slides/felkonteringsdetektiven.html)).
+
 ## Idé
 
 En faktura från en städfirma bokförd som *Datorer och IT-utrustning* ser konstig ut. En människa ser det direkt, men inte i 630 000 rader. Vi låter JEV göra bedömningen per kombination av **leverantör × konto × förvaltning**:
@@ -41,6 +43,7 @@ python src/rapport.py                   # -> docs/index.html
 | `src/berika.py` | Hämtar leverantörens verksamhet från hemsidan (LLM med webbsök via OpenRouter), frågar Jev igen och skriver `data/jamforelse.csv` och `data/leverantorer.json` |
 | `src/rapport.py` + `src/rapport_mall.html` | Bygger HTML-rapporten för GitHub Pages (nyckeltal i kronor, diagram, fakturavy, i-knappar) |
 | `DEMO.md` | Manus för demon |
+| `slides/` | Slidedeck för business controllers (PDF och HTML) |
 
 ## Status
 
